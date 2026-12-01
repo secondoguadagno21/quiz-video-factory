@@ -1,0 +1,104 @@
+{
+  "titolo": "IL 90% SBAGLIA QUESTI INTRUSI",
+  "sottotitolo": "TU LI TROVI?",
+  "_nota": "Short estratto da quiz/trova-intruso.json (domande [2, 9, 19, 29, 33]): rimanda al video lungo https://youtu.be/SI-L2CsJr3w",
+  "voce": {
+    "hook": "Il novanta per cento delle persone sbaglia questi cinque intrusi. Tu li trovi?",
+    "cta": "Ti è piaciuto? Prova il quiz completo: quarantadue domande! Lo trovi qui sotto!",
+    "solo_registrate": true
+  },
+  "durata_intro": 2.5,
+  "cta_finale": "PROVA IL QUIZ COMPLETO!",
+  "cta_sotto": "42 DOMANDE - TOCCA IL LINK QUI SOTTO",
+  "durata_cta": 4.0,
+  "domande": [
+    {
+      "q": "Quale non c'entra?",
+      "opzioni": [
+        "Rosso",
+        "Verde",
+        "Blu",
+        "Tavolo"
+      ],
+      "giusta": 3,
+      "spiegazione": "TAVOLO - NON È UN COLORE",
+      "voce_domanda": "Rosso, Verde, Blu, Tavolo. Trovate l'intruso! Pensateci bene!",
+      "voce_risposta": "Era... Tavolo! Non è un colore!"
+    },
+    {
+      "q": "Qual è quello diverso?",
+      "opzioni": [
+        "Scarpa",
+        "Forchetta",
+        "Cucchiaio",
+        "Coltello"
+      ],
+      "giusta": 0,
+      "spiegazione": "SCARPA - NON SI USA A TAVOLA",
+      "voce_domanda": "Scarpa, Forchetta, Cucchiaio, Coltello. Qual è quello diverso? Cinque secondi... via!",
+      "voce_risposta": "Ed ecco la risposta... Scarpa! Non si usa a tavola! Quante ne avete già fatte?"
+    },
+    {
+      "q": "Qual è quello diverso?",
+      "opzioni": [
+        "Po",
+        "Garda",
+        "Tevere",
+        "Arno"
+      ],
+      "giusta": 1,
+      "spiegazione": "GARDA - È UN LAGO, GLI ALTRI SONO FIUMI",
+      "voce_domanda": "Po, Garda, Tevere, Arno. Qual è quello diverso? Il tempo parte adesso!",
+      "voce_risposta": "La risposta giusta è... Garda! È un lago, gli altri sono fiumi. Avete indovinato? Complimenti!"
+    },
+    {
+      "q": "Qual è quello diverso?",
+      "opzioni": [
+        "2",
+        "3",
+        "9",
+        "5"
+      ],
+      "giusta": 2,
+      "spiegazione": "9 - NON È UN NUMERO PRIMO",
+      "voce_domanda": "2, 3, 9, 5. Qual è quello diverso? Cinque secondi... via!",
+      "voce_risposta": "Ed ecco la risposta... 9! Non è un numero primo: si divide per tre."
+    },
+    {
+      "q": "Chi non fa parte del gruppo?",
+      "opzioni": [
+        "Pinguino",
+        "Balena",
+        "Pipistrello",
+        "Ornitorinco"
+      ],
+      "giusta": 0,
+      "spiegazione": "PINGUINO - È UN UCCELLO, GLI ALTRI SONO MAMMIFERI",
+      "voce_domanda": "Pinguino, Balena, Pipistrello, Ornitorinco. Quale non c'entra? Cinque secondi... via!",
+      "voce_risposta": "Ed ecco la risposta... Pinguino! È un uccello, gli altri sono mammiferi. Sì, anche l'ornitorinco!"
+    }
+  ],
+  "youtube": {
+    "titolo": "Il 90% sbaglia l'ultimo intruso! 😱 Test di logica #trovalintruso #quiz #shorts",
+    "descrizione": "Le prime sono facili... l'ultima inganna quasi tutti! Tu l'hai trovata? 😱\n\n▶ Prova il quiz completo con 42 domande in 3 livelli: https://youtu.be/SI-L2CsJr3w\n\nQuiz di logica di Quiz Divertenti Italia: iscriviti per un quiz nuovo ogni settimana!",
+    "tag": [
+      "trova l'intruso",
+      "quiz trova l'intruso",
+      "trova l'intruso difficile",
+      "quiz di logica",
+      "giochi di logica",
+      "test di intelligenza",
+      "indovinelli",
+      "quiz italiano",
+      "quiz",
+      "shorts",
+      "quiz shorts",
+      "allena la mente"
+    ],
+    "categoria": 24,
+    "video_lungo": "https://youtu.be/SI-L2CsJr3w"
+  },
+  "cta_immagine": "out/trova-intruso-miniatura-b.jpg",
+  "emoji_intro": "assets/brand/emoji3d/1f631.png",
+  "emoji_testo": "AAAAH!"
+}

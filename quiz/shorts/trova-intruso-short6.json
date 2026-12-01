@@ -1,0 +1,104 @@
+{
+  "titolo": "5 SU 5? SEI UN GENIO!",
+  "sottotitolo": "SOLO I GENI CI RIESCONO",
+  "_nota": "Short estratto da quiz/trova-intruso.json (domande [3, 6, 24, 26, 28]): rimanda al video lungo https://youtu.be/SI-L2CsJr3w",
+  "voce": {
+    "hook": "Se trovi tutti e cinque gli intrusi, sei un vero genio!",
+    "cta": "Ti è piaciuto? Prova il quiz completo: quarantadue domande! Lo trovi qui sotto!",
+    "solo_registrate": true
+  },
+  "durata_intro": 2.5,
+  "cta_finale": "PROVA IL QUIZ COMPLETO!",
+  "cta_sotto": "42 DOMANDE - TOCCA IL LINK QUI SOTTO",
+  "durata_cta": 4.0,
+  "domande": [
+    {
+      "q": "Chi non fa parte del gruppo?",
+      "opzioni": [
+        "Lunedì",
+        "Gennaio",
+        "Martedì",
+        "Venerdì"
+      ],
+      "giusta": 1,
+      "spiegazione": "GENNAIO - È UN MESE, GLI ALTRI SONO GIORNI",
+      "voce_domanda": "Lunedì, Gennaio, Martedì, Venerdì. Quale non c'entra? Il tempo parte adesso!",
+      "voce_risposta": "La risposta giusta è... Gennaio! È un mese, gli altri sono giorni della settimana."
+    },
+    {
+      "q": "Chi è l'intruso?",
+      "opzioni": [
+        "Tromba",
+        "Chitarra",
+        "Violino",
+        "Arpa"
+      ],
+      "giusta": 0,
+      "spiegazione": "TROMBA - È A FIATO, GLI ALTRI HANNO LE CORDE",
+      "voce_domanda": "Tromba, Chitarra, Violino, Arpa. Chi non fa parte del gruppo? Pensateci bene!",
+      "voce_risposta": "Era... Tromba! Si suona soffiando, gli altri hanno le corde."
+    },
+    {
+      "q": "Qual è quello diverso?",
+      "opzioni": [
+        "Napoli",
+        "Palermo",
+        "Torino",
+        "Bari"
+      ],
+      "giusta": 2,
+      "spiegazione": "TORINO - È AL NORD, LE ALTRE SONO AL SUD",
+      "voce_domanda": "Napoli, Palermo, Torino, Bari. Qual è quello diverso? Avete cinque secondi!",
+      "voce_risposta": "L'intruso è... Torino! È al Nord, le altre sono al Sud."
+    },
+    {
+      "q": "Chi è l'intruso?",
+      "opzioni": [
+        "Leone",
+        "Tigre",
+        "Ghepardo",
+        "Lupo"
+      ],
+      "giusta": 3,
+      "spiegazione": "LUPO - NON È UN FELINO",
+      "voce_domanda": "Leone, Tigre, Ghepardo, Lupo. Chi non fa parte del gruppo? Pensateci bene!",
+      "voce_risposta": "Era... Lupo! Non è un felino!"
+    },
+    {
+      "q": "Chi non fa parte del gruppo?",
+      "opzioni": [
+        "Marte",
+        "Giove",
+        "Saturno",
+        "Urano"
+      ],
+      "giusta": 0,
+      "spiegazione": "MARTE - È ROCCIOSO, GLI ALTRI SONO GIGANTI GASSOSI",
+      "voce_domanda": "Marte, Giove, Saturno, Urano. Quale non c'entra? Avete cinque secondi!",
+      "voce_risposta": "L'intruso è... Marte! È roccioso, gli altri sono pianeti giganti."
+    }
+  ],
+  "youtube": {
+    "titolo": "Trova l'intruso: 5 su 5 solo per i geni! 🧠 #trovalintruso #quizdilogica #shorts",
+    "descrizione": "Se trovi tutti e 5 gli intrusi sei un genio! Scrivi il tuo punteggio nei commenti 🧠\n\n▶ Prova il quiz completo con 42 domande in 3 livelli: https://youtu.be/SI-L2CsJr3w\n\nQuiz di logica di Quiz Divertenti Italia: iscriviti per un quiz nuovo ogni settimana!",
+    "tag": [
+      "trova l'intruso",
+      "quiz trova l'intruso",
+      "trova l'intruso difficile",
+      "quiz di logica",
+      "giochi di logica",
+      "test di intelligenza",
+      "indovinelli",
+      "quiz italiano",
+      "quiz",
+      "shorts",
+      "quiz shorts",
+      "allena la mente"
+    ],
+    "categoria": 24,
+    "video_lungo": "https://youtu.be/SI-L2CsJr3w"
+  },
+  "cta_immagine": "out/trova-intruso-miniatura-b.jpg",
+  "emoji_intro": "assets/brand/emoji3d/1f9e0.png",
+  "emoji_testo": "CERVELLONE?"
+}

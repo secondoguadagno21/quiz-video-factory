@@ -1,0 +1,104 @@
+{
+  "titolo": "TI SFIDO: TROVA L'INTRUSO",
+  "sottotitolo": "5 DOMANDE DI LOGICA",
+  "_nota": "Short estratto da quiz/trova-intruso.json (domande [16, 20, 22, 23, 35]): rimanda al video lungo https://youtu.be/SI-L2CsJr3w",
+  "voce": {
+    "hook": "Ti sfido! Cinque gruppi di parole: trova l'intruso in ognuno!",
+    "cta": "Ti è piaciuto? Prova il quiz completo: quarantadue domande! Lo trovi qui sotto!",
+    "solo_registrate": true
+  },
+  "durata_intro": 2.5,
+  "cta_finale": "PROVA IL QUIZ COMPLETO!",
+  "cta_sotto": "42 DOMANDE - TOCCA IL LINK QUI SOTTO",
+  "durata_cta": 4.0,
+  "domande": [
+    {
+      "q": "Chi è l'intruso?",
+      "opzioni": [
+        "Giotto",
+        "Dante",
+        "Petrarca",
+        "Boccaccio"
+      ],
+      "giusta": 0,
+      "spiegazione": "GIOTTO - È UN PITTORE, GLI ALTRI SONO SCRITTORI",
+      "voce_domanda": "Giotto, Dante, Petrarca, Boccaccio. Chi non fa parte del gruppo? Avete cinque secondi!",
+      "voce_risposta": "L'intruso è... Giotto! È un pittore, gli altri sono scrittori."
+    },
+    {
+      "q": "Trova l'intruso!",
+      "opzioni": [
+        "Spagna",
+        "Portogallo",
+        "Svizzera",
+        "Francia"
+      ],
+      "giusta": 2,
+      "spiegazione": "SVIZZERA - NON HA IL MARE",
+      "voce_domanda": "Spagna, Portogallo, Svizzera, Francia. Chi è l'intruso? Avete cinque secondi!",
+      "voce_risposta": "L'intruso è... Svizzera! Non ha il mare, gli altri sì."
+    },
+    {
+      "q": "Quale non c'entra?",
+      "opzioni": [
+        "Cuore",
+        "Gomito",
+        "Fegato",
+        "Polmone"
+      ],
+      "giusta": 1,
+      "spiegazione": "GOMITO - NON È UN ORGANO INTERNO",
+      "voce_domanda": "Cuore, Gomito, Fegato, Polmone. Trovate l'intruso! Pensateci bene!",
+      "voce_risposta": "Era... Gomito! Non è un organo interno."
+    },
+    {
+      "q": "Chi non fa parte del gruppo?",
+      "opzioni": [
+        "Fiat",
+        "Ferrari",
+        "Lamborghini",
+        "Peugeot"
+      ],
+      "giusta": 3,
+      "spiegazione": "PEUGEOT - È FRANCESE, LE ALTRE SONO ITALIANE",
+      "voce_domanda": "Fiat, Ferrari, Lamborghini, Peugeot. Quale non c'entra? Il tempo parte adesso!",
+      "voce_risposta": "La risposta giusta è... Peugeot! È francese, le altre sono italiane."
+    },
+    {
+      "q": "Trova l'intruso!",
+      "opzioni": [
+        "Cammello",
+        "Cavallo",
+        "Lama",
+        "Alpaca"
+      ],
+      "giusta": 1,
+      "spiegazione": "CAVALLO - NON È UN CAMELIDE",
+      "voce_domanda": "Cammello, Cavallo, Lama, Alpaca. Chi è l'intruso? Il tempo parte adesso!",
+      "voce_risposta": "La risposta giusta è... Cavallo! Non è un camelide, gli altri sì."
+    }
+  ],
+  "youtube": {
+    "titolo": "Ti sfido: trova l'intruso in 5 secondi! 🔍 Quiz di logica #trovalintruso #quiz #shorts",
+    "descrizione": "Ti sfido: 5 gruppi di parole, in ognuno c'è un intruso. Riesci a trovarli tutti? Scrivi il tuo punteggio nei commenti! 💬\n\n▶ Prova il quiz completo con 42 domande in 3 livelli: https://youtu.be/SI-L2CsJr3w\n\nQuiz di logica di Quiz Divertenti Italia: iscriviti per un quiz nuovo ogni settimana!",
+    "tag": [
+      "trova l'intruso",
+      "quiz trova l'intruso",
+      "trova l'intruso difficile",
+      "quiz di logica",
+      "giochi di logica",
+      "test di intelligenza",
+      "indovinelli",
+      "quiz italiano",
+      "quiz",
+      "shorts",
+      "quiz shorts",
+      "allena la mente"
+    ],
+    "categoria": 24,
+    "video_lungo": "https://youtu.be/SI-L2CsJr3w"
+  },
+  "cta_immagine": "out/trova-intruso-miniatura-b.jpg",
+  "emoji_intro": "assets/brand/emoji3d/1f914.png",
+  "emoji_testo": "MMM..."
+}

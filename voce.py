@@ -132,7 +132,7 @@ def audio_unico(quiz, dest):
     il piano gratuito ne concede 10 al giorno. Le frasi vanno poi tagliate da importa_voce.py."""
     cfg = config()
     modello = cfg.get("modello", "gemini-2.5-flash-preview-tts")
-    righe, liv = copione(quiz), {frase_livello(n) for _, n in quiz.get("capitoli") or []}
+    righe, liv = copione(quiz), {frase_livello_di(quiz, i, n) for i, n in quiz.get("capitoli") or []}
     blocchi = [[]]
     for r in righe:
         if r in liv and len(blocchi[-1]) > 1:      # un blocco per livello (il gancio va col primo)
@@ -194,14 +194,34 @@ def frase_risposta(opzioni, giusta):
     return f"Risposta {'ABCD'[giusta]}: {opzioni[giusta]}!"
 
 
+# Testo parlato da presentatore (facoltativo): se il quiz lo scrive, la voce dice quello
+# al posto delle frasi automatiche. Campi: domanda "voce_domanda" / "voce_risposta",
+# quiz "voce": {"livelli": {"14": "..."}, "finale": "..."}
+def frase_domanda_di(d):
+    return d.get("voce_domanda") or d["q"]
+
+
+def frase_risposta_di(d):
+    return d.get("voce_risposta") or frase_risposta(d["opzioni"], d["giusta"])
+
+
+def frase_livello_di(quiz, i, nome):
+    return (quiz.get("voce", {}).get("livelli") or {}).get(str(i)) or frase_livello(nome)
+
+
+def frase_finale(quiz):
+    """Saluto finale dei video lunghi (punteggio, like, condividi), prima dell'outro QDI."""
+    return quiz.get("voce", {}).get("finale")
+
+
 def copione(quiz):
     """Tutte le frasi, nell'ordine in cui le dice il video."""
     cap = {i: nome for i, nome in quiz.get("capitoli") or []}
     righe = [frase_hook(quiz)]
     for i, d in enumerate(quiz["domande"]):
-        if i in cap: righe.append(frase_livello(cap[i]))
-        righe += [d["q"], frase_risposta(d["opzioni"], d["giusta"])]
-    if frase_cta(quiz): righe.append(frase_cta(quiz))
+        if i in cap: righe.append(frase_livello_di(quiz, i, cap[i]))
+        righe += [frase_domanda_di(d), frase_risposta_di(d)]
+    righe += [frase_finale(quiz), frase_cta(quiz)]
     return [r for r in righe if r]
 
 

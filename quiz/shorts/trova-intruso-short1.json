@@ -1,0 +1,104 @@
+{
+  "titolo": "IL 90% SBAGLIA QUESTI 5 INTRUSI",
+  "sottotitolo": "TU LI TROVI?",
+  "_nota": "Short estratto da quiz/trova-intruso.json (domande [14, 30, 31, 33, 40]): rimanda al video lungo https://youtu.be/SI-L2CsJr3w",
+  "voce": {
+    "hook": "Il novanta per cento delle persone sbaglia questi cinque intrusi. Tu li trovi?",
+    "cta": "Ti è piaciuto? Prova il quiz completo: quarantadue domande! Lo trovi qui sotto!",
+    "solo_registrate": true
+  },
+  "durata_intro": 2.5,
+  "cta_finale": "PROVA IL QUIZ COMPLETO!",
+  "cta_sotto": "42 DOMANDE - TOCCA IL LINK QUI SOTTO",
+  "durata_cta": 4.0,
+  "domande": [
+    {
+      "q": "Qual è quello diverso?",
+      "opzioni": [
+        "Pinguino",
+        "Aquila",
+        "Struzzo",
+        "Emù"
+      ],
+      "giusta": 1,
+      "spiegazione": "AQUILA - VOLA, GLI ALTRI UCCELLI NO",
+      "voce_domanda": "Pinguino, Aquila, Struzzo, Emù. Qual è quello diverso? Pensateci bene!",
+      "voce_risposta": "Era... Aquila! Vola! Gli altri uccelli invece no."
+    },
+    {
+      "q": "Trova l'intruso!",
+      "opzioni": [
+        "Ragno",
+        "Scorpione",
+        "Zecca",
+        "Formica"
+      ],
+      "giusta": 3,
+      "spiegazione": "FORMICA - È UN INSETTO, GLI ALTRI SONO ARACNIDI",
+      "voce_domanda": "Ragno, Scorpione, Zecca, Formica. Chi è l'intruso? Pensateci bene!",
+      "voce_risposta": "Era... Formica! È un insetto, gli altri sono aracnidi."
+    },
+    {
+      "q": "Chi è l'intruso?",
+      "opzioni": [
+        "Canberra",
+        "Sydney",
+        "Ottawa",
+        "Brasilia"
+      ],
+      "giusta": 1,
+      "spiegazione": "SYDNEY - NON È UNA CAPITALE",
+      "voce_domanda": "Canberra, Sydney, Ottawa, Brasilia. Chi non fa parte del gruppo? Il tempo parte adesso!",
+      "voce_risposta": "La risposta giusta è... Sydney! Non è una capitale! La capitale dell'Australia è Canberra."
+    },
+    {
+      "q": "Chi non fa parte del gruppo?",
+      "opzioni": [
+        "Pinguino",
+        "Balena",
+        "Pipistrello",
+        "Ornitorinco"
+      ],
+      "giusta": 0,
+      "spiegazione": "PINGUINO - È UN UCCELLO, GLI ALTRI SONO MAMMIFERI",
+      "voce_domanda": "Pinguino, Balena, Pipistrello, Ornitorinco. Quale non c'entra? Cinque secondi... via!",
+      "voce_risposta": "Ed ecco la risposta... Pinguino! È un uccello, gli altri sono mammiferi. Sì, anche l'ornitorinco!"
+    },
+    {
+      "q": "Trova l'intruso!",
+      "opzioni": [
+        "Settembre",
+        "Ottobre",
+        "Luglio",
+        "Novembre"
+      ],
+      "giusta": 2,
+      "spiegazione": "LUGLIO - VIENE DA GIULIO CESARE, GLI ALTRI DAI NUMERI LATINI",
+      "voce_domanda": "Settembre, Ottobre, Luglio, Novembre. Chi è l'intruso? Avete cinque secondi!",
+      "voce_risposta": "L'intruso è... Luglio! Prende il nome da Giulio Cesare, gli altri dai numeri latini."
+    }
+  ],
+  "youtube": {
+    "titolo": "Il 90% sbaglia questi 5 intrusi! 😱 Tu li trovi? #trovalintruso #quiz #shorts",
+    "descrizione": "Il 90% delle persone sbaglia questi 5 intrusi. Tu quanti ne hai trovati? Scrivilo nei commenti! 🤔\n\n▶ Prova il quiz completo con 42 domande in 3 livelli: https://youtu.be/SI-L2CsJr3w\n\nQuiz di logica di Quiz Divertenti Italia: iscriviti per un quiz nuovo ogni settimana!",
+    "tag": [
+      "trova l'intruso",
+      "quiz trova l'intruso",
+      "trova l'intruso difficile",
+      "quiz di logica",
+      "giochi di logica",
+      "test di intelligenza",
+      "indovinelli",
+      "quiz italiano",
+      "quiz",
+      "shorts",
+      "quiz shorts",
+      "allena la mente"
+    ],
+    "categoria": 24,
+    "video_lungo": "https://youtu.be/SI-L2CsJr3w"
+  },
+  "cta_immagine": "out/trova-intruso-miniatura-b.jpg",
+  "emoji_intro": "assets/brand/emoji3d/1f631.png",
+  "emoji_testo": "AAAAH!"
+}

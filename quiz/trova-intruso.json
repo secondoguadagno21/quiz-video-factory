@@ -1,0 +1,624 @@
+{
+ "titolo": "TROVA L'INTRUSO!",
+ "sottotitolo": "42 DOMANDE - 3 LIVELLI",
+ "tema": "indovinelli",
+ "voce": {
+  "hook": "Benvenuti su Quiz Divertenti Italia! Oggi giochiamo a Trova l'intruso: in ogni gruppo di quattro parole ce n'è una che non c'entra. Tre livelli, dal facile al difficilissimo, e cinque secondi per ogni domanda. Tenete il conto dei punti... siete pronti? Si comincia!",
+  "livelli": {
+   "0": "Livello uno: facile! Si parte col riscaldamento!",
+   "14": "Se il quiz vi sta piacendo, lasciate un like e iscrivetevi a Quiz Divertenti Italia! E adesso... livello due: medio! Qui si fa sul serio!",
+   "28": "Prima dell'ultimo livello, scrivete nei commenti quante ne avete indovinate finora! Livello tre: difficile! Solo per veri geni!"
+  },
+  "finale": "E siamo arrivati alla fine della sfida! Allora, quante ne avete indovinate? Fino a venti: buon inizio! Da ventuno a trentacinque: bravissimi! Più di trentacinque: siete dei geni! Scrivete il vostro punteggio nei commenti, lasciate un like e condividete il quiz con chi pensa di essere più bravo di voi! Ci vediamo al prossimo quiz!"
+ },
+ "capitoli": [
+  [
+   0,
+   "Livello 1 - Facile"
+  ],
+  [
+   14,
+   "Livello 2 - Medio"
+  ],
+  [
+   28,
+   "Livello 3 - Difficile"
+  ]
+ ],
+ "youtube": {
+  "titolo": "TROVA L'INTRUSO 🔍 42 Domande di Logica: Solo i Geni le Trovano Tutte! 🧠",
+  "descrizione": "Trova l'intruso: in ogni gruppo di quattro parole ce n'è una che non c'entra! 🔍🧠\nUn quiz di logica in italiano con 42 domande e 3 livelli: facile, medio e difficile. Hai 5 secondi per ogni risposta: quante ne trovi?\n\n✍️ Tieni il conto e scrivi il tuo punteggio nei commenti!\n👥 Sfida amici e parenti: condividi il quiz con chi pensa di essere più bravo di te.\n🔔 Iscriviti a Quiz Divertenti Italia: ogni settimana un quiz nuovo di logica, indovinelli e cultura generale per allenare la mente.\n\n#trovalintruso #quizdilogica #quizitaliano",
+  "tag": [
+   "trova l'intruso",
+   "quiz trova l'intruso",
+   "trova l'intruso difficile",
+   "trova l intruso",
+   "quiz di logica",
+   "quiz logica",
+   "giochi di logica",
+   "test di logica",
+   "indovinelli",
+   "indovinelli difficili",
+   "test di intelligenza",
+   "quiz difficile",
+   "quiz italiano",
+   "quiz cultura generale",
+   "quiz per anziani",
+   "allenamento mentale",
+   "allena la mente",
+   "trova l'elemento diverso",
+   "individua l'intruso",
+   "rompicapo",
+   "enigmi logici",
+   "quiz divertenti italia",
+   "quiz divertenti"
+  ],
+  "categoria": 24,
+  "miniatura": {
+   "riga1": "TROVA",
+   "riga2": "L'INTRUSO!",
+   "badge": "42 DOMANDE",
+   "righe_c": [
+    "TROVA",
+    "L'INTRUSO!",
+    "SOLO I GENI",
+    "CI RIESCONO"
+   ],
+   "sfida_b": "SOLO I GENI LA INDOVINANO!",
+   "domanda": 40,
+   "espressione": "detective"
+  }
+ },
+ "domande": [
+  {
+   "q": "Trova l'intruso!",
+   "opzioni": [
+    "Mela",
+    "Banana",
+    "Carota",
+    "Pera"
+   ],
+   "giusta": 2,
+   "spiegazione": "CAROTA - È UN ORTAGGIO, GLI ALTRI SONO FRUTTI",
+   "voce_domanda": "Domanda 1! Si parte facile! Mela, Banana, Carota, Pera. Chi è l'intruso? Avete cinque secondi!",
+   "voce_risposta": "L'intruso è... Carota! È un ortaggio, gli altri sono frutti."
+  },
+  {
+   "q": "Chi è l'intruso?",
+   "opzioni": [
+    "Aquila",
+    "Cane",
+    "Gatto",
+    "Cavallo"
+   ],
+   "giusta": 0,
+   "spiegazione": "AQUILA - È UN UCCELLO, GLI ALTRI SONO MAMMIFERI",
+   "voce_domanda": "Ecco la domanda 2! Aquila, Cane, Gatto, Cavallo. Chi non fa parte del gruppo? Cinque secondi... via!",
+   "voce_risposta": "Ed ecco la risposta... Aquila! È un uccello, gli altri sono mammiferi."
+  },
+  {
+   "q": "Quale non c'entra?",
+   "opzioni": [
+    "Rosso",
+    "Verde",
+    "Blu",
+    "Tavolo"
+   ],
+   "giusta": 3,
+   "spiegazione": "TAVOLO - NON È UN COLORE",
+   "voce_domanda": "Domanda numero 3! Rosso, Verde, Blu, Tavolo. Trovate l'intruso! Pensateci bene!",
+   "voce_risposta": "Era... Tavolo! Non è un colore!"
+  },
+  {
+   "q": "Chi non fa parte del gruppo?",
+   "opzioni": [
+    "Lunedì",
+    "Gennaio",
+    "Martedì",
+    "Venerdì"
+   ],
+   "giusta": 1,
+   "spiegazione": "GENNAIO - È UN MESE, GLI ALTRI SONO GIORNI",
+   "voce_domanda": "Andiamo con la 4! Lunedì, Gennaio, Martedì, Venerdì. Quale non c'entra? Il tempo parte adesso!",
+   "voce_risposta": "La risposta giusta è... Gennaio! È un mese, gli altri sono giorni della settimana."
+  },
+  {
+   "q": "Qual è quello diverso?",
+   "opzioni": [
+    "Roma",
+    "Italia",
+    "Parigi",
+    "Madrid"
+   ],
+   "giusta": 1,
+   "spiegazione": "ITALIA - È UNO STATO, LE ALTRE SONO CITTÀ",
+   "voce_domanda": "Pronti per la 5? Roma, Italia, Parigi, Madrid. Qual è quello diverso? Avete cinque secondi!",
+   "voce_risposta": "L'intruso è... Italia! È uno Stato, le altre sono città. Fin qui tutto facile, vero?"
+  },
+  {
+   "q": "Trova l'intruso!",
+   "opzioni": [
+    "2",
+    "4",
+    "8",
+    "7"
+   ],
+   "giusta": 3,
+   "spiegazione": "7 - È DISPARI, GLI ALTRI SONO PARI",
+   "voce_domanda": "Domanda 6! 2, 4, 8, 7. Chi è l'intruso? Cinque secondi... via!",
+   "voce_risposta": "Ed ecco la risposta... 7! È dispari, gli altri sono numeri pari."
+  },
+  {
+   "q": "Chi è l'intruso?",
+   "opzioni": [
+    "Tromba",
+    "Chitarra",
+    "Violino",
+    "Arpa"
+   ],
+   "giusta": 0,
+   "spiegazione": "TROMBA - È A FIATO, GLI ALTRI HANNO LE CORDE",
+   "voce_domanda": "Ecco la domanda 7! Tromba, Chitarra, Violino, Arpa. Chi non fa parte del gruppo? Pensateci bene!",
+   "voce_risposta": "Era... Tromba! Si suona soffiando, gli altri hanno le corde."
+  },
+  {
+   "q": "Quale non c'entra?",
+   "opzioni": [
+    "Estate",
+    "Inverno",
+    "Domenica",
+    "Autunno"
+   ],
+   "giusta": 2,
+   "spiegazione": "DOMENICA - È UN GIORNO, LE ALTRE SONO STAGIONI",
+   "voce_domanda": "Domanda numero 8! Estate, Inverno, Domenica, Autunno. Trovate l'intruso! Il tempo parte adesso!",
+   "voce_risposta": "La risposta giusta è... Domenica! È un giorno, le altre sono stagioni."
+  },
+  {
+   "q": "Chi non fa parte del gruppo?",
+   "opzioni": [
+    "Squalo",
+    "Tonno",
+    "Pesce rosso",
+    "Mucca"
+   ],
+   "giusta": 3,
+   "spiegazione": "MUCCA - NON VIVE NELL'ACQUA",
+   "voce_domanda": "Andiamo con la 9! Squalo, Tonno, Pesce rosso, Mucca. Quale non c'entra? Avete cinque secondi!",
+   "voce_risposta": "L'intruso è... Mucca! Non vive nell'acqua!"
+  },
+  {
+   "q": "Qual è quello diverso?",
+   "opzioni": [
+    "Scarpa",
+    "Forchetta",
+    "Cucchiaio",
+    "Coltello"
+   ],
+   "giusta": 0,
+   "spiegazione": "SCARPA - NON SI USA A TAVOLA",
+   "voce_domanda": "Pronti per la 10? Scarpa, Forchetta, Cucchiaio, Coltello. Qual è quello diverso? Cinque secondi... via!",
+   "voce_risposta": "Ed ecco la risposta... Scarpa! Non si usa a tavola! Quante ne avete già fatte?"
+  },
+  {
+   "q": "Trova l'intruso!",
+   "opzioni": [
+    "Triangolo",
+    "Quadrato",
+    "Cubo",
+    "Cerchio"
+   ],
+   "giusta": 2,
+   "spiegazione": "CUBO - È UN SOLIDO, LE ALTRE SONO FIGURE PIANE",
+   "voce_domanda": "Domanda 11! Triangolo, Quadrato, Cubo, Cerchio. Chi è l'intruso? Pensateci bene!",
+   "voce_risposta": "Era... Cubo! È un solido, le altre sono figure piane."
+  },
+  {
+   "q": "Chi è l'intruso?",
+   "opzioni": [
+    "Latte",
+    "Pane",
+    "Acqua",
+    "Succo"
+   ],
+   "giusta": 1,
+   "spiegazione": "PANE - NON È UNA BEVANDA",
+   "voce_domanda": "Ecco la domanda 12! Latte, Pane, Acqua, Succo. Chi non fa parte del gruppo? Il tempo parte adesso!",
+   "voce_risposta": "La risposta giusta è... Pane! Non è una bevanda!"
+  },
+  {
+   "q": "Quale non c'entra?",
+   "opzioni": [
+    "Frigorifero",
+    "Treno",
+    "Aereo",
+    "Autobus"
+   ],
+   "giusta": 0,
+   "spiegazione": "FRIGORIFERO - NON È UN MEZZO DI TRASPORTO",
+   "voce_domanda": "Domanda numero 13! Frigorifero, Treno, Aereo, Autobus. Trovate l'intruso! Avete cinque secondi!",
+   "voce_risposta": "L'intruso è... Frigorifero! Non è un mezzo di trasporto!"
+  },
+  {
+   "q": "Chi non fa parte del gruppo?",
+   "opzioni": [
+    "Rosa",
+    "Tulipano",
+    "Margherita",
+    "Quercia"
+   ],
+   "giusta": 3,
+   "spiegazione": "QUERCIA - È UN ALBERO, GLI ALTRI SONO FIORI",
+   "voce_domanda": "Andiamo con la 14! Rosa, Tulipano, Margherita, Quercia. Quale non c'entra? Cinque secondi... via!",
+   "voce_risposta": "Ed ecco la risposta... Quercia! È un albero, gli altri sono fiori."
+  },
+  {
+   "q": "Qual è quello diverso?",
+   "opzioni": [
+    "Pinguino",
+    "Aquila",
+    "Struzzo",
+    "Emù"
+   ],
+   "giusta": 1,
+   "spiegazione": "AQUILA - VOLA, GLI ALTRI UCCELLI NO",
+   "voce_domanda": "Pronti per la 15? Qui comincia a farsi difficile! Pinguino, Aquila, Struzzo, Emù. Qual è quello diverso? Pensateci bene!",
+   "voce_risposta": "Era... Aquila! Vola! Gli altri uccelli invece no."
+  },
+  {
+   "q": "Trova l'intruso!",
+   "opzioni": [
+    "Mercurio",
+    "Venere",
+    "Marte",
+    "Luna"
+   ],
+   "giusta": 3,
+   "spiegazione": "LUNA - È UN SATELLITE, GLI ALTRI SONO PIANETI",
+   "voce_domanda": "Domanda 16! Mercurio, Venere, Marte, Luna. Chi è l'intruso? Il tempo parte adesso!",
+   "voce_risposta": "La risposta giusta è... Luna! È un satellite, gli altri sono pianeti."
+  },
+  {
+   "q": "Chi è l'intruso?",
+   "opzioni": [
+    "Giotto",
+    "Dante",
+    "Petrarca",
+    "Boccaccio"
+   ],
+   "giusta": 0,
+   "spiegazione": "GIOTTO - È UN PITTORE, GLI ALTRI SONO SCRITTORI",
+   "voce_domanda": "Ecco la domanda 17! Giotto, Dante, Petrarca, Boccaccio. Chi non fa parte del gruppo? Avete cinque secondi!",
+   "voce_risposta": "L'intruso è... Giotto! È un pittore, gli altri sono scrittori."
+  },
+  {
+   "q": "Quale non c'entra?",
+   "opzioni": [
+    "Balena",
+    "Delfino",
+    "Squalo",
+    "Foca"
+   ],
+   "giusta": 2,
+   "spiegazione": "SQUALO - È UN PESCE, GLI ALTRI SONO MAMMIFERI",
+   "voce_domanda": "Domanda numero 18! Balena, Delfino, Squalo, Foca. Trovate l'intruso! Cinque secondi... via!",
+   "voce_risposta": "Ed ecco la risposta... Squalo! È un pesce, gli altri sono mammiferi."
+  },
+  {
+   "q": "Chi non fa parte del gruppo?",
+   "opzioni": [
+    "Ferro",
+    "Rame",
+    "Oro",
+    "Diamante"
+   ],
+   "giusta": 3,
+   "spiegazione": "DIAMANTE - NON È UN METALLO",
+   "voce_domanda": "Andiamo con la 19! Ferro, Rame, Oro, Diamante. Quale non c'entra? Pensateci bene!",
+   "voce_risposta": "Era... Diamante! Non è un metallo!"
+  },
+  {
+   "q": "Qual è quello diverso?",
+   "opzioni": [
+    "Po",
+    "Garda",
+    "Tevere",
+    "Arno"
+   ],
+   "giusta": 1,
+   "spiegazione": "GARDA - È UN LAGO, GLI ALTRI SONO FIUMI",
+   "voce_domanda": "Pronti per la 20? Po, Garda, Tevere, Arno. Qual è quello diverso? Il tempo parte adesso!",
+   "voce_risposta": "La risposta giusta è... Garda! È un lago, gli altri sono fiumi. Avete indovinato? Complimenti!"
+  },
+  {
+   "q": "Trova l'intruso!",
+   "opzioni": [
+    "Spagna",
+    "Portogallo",
+    "Svizzera",
+    "Francia"
+   ],
+   "giusta": 2,
+   "spiegazione": "SVIZZERA - NON HA IL MARE",
+   "voce_domanda": "Domanda 21! Spagna, Portogallo, Svizzera, Francia. Chi è l'intruso? Avete cinque secondi!",
+   "voce_risposta": "L'intruso è... Svizzera! Non ha il mare, gli altri sì."
+  },
+  {
+   "q": "Chi è l'intruso?",
+   "opzioni": [
+    "Golf",
+    "Calcio",
+    "Rugby",
+    "Pallanuoto"
+   ],
+   "giusta": 0,
+   "spiegazione": "GOLF - NON È UNO SPORT DI SQUADRA",
+   "voce_domanda": "Ecco la domanda 22! Golf, Calcio, Rugby, Pallanuoto. Chi non fa parte del gruppo? Cinque secondi... via!",
+   "voce_risposta": "Ed ecco la risposta... Golf! Non è uno sport di squadra."
+  },
+  {
+   "q": "Quale non c'entra?",
+   "opzioni": [
+    "Cuore",
+    "Gomito",
+    "Fegato",
+    "Polmone"
+   ],
+   "giusta": 1,
+   "spiegazione": "GOMITO - NON È UN ORGANO INTERNO",
+   "voce_domanda": "Domanda numero 23! Cuore, Gomito, Fegato, Polmone. Trovate l'intruso! Pensateci bene!",
+   "voce_risposta": "Era... Gomito! Non è un organo interno."
+  },
+  {
+   "q": "Chi non fa parte del gruppo?",
+   "opzioni": [
+    "Fiat",
+    "Ferrari",
+    "Lamborghini",
+    "Peugeot"
+   ],
+   "giusta": 3,
+   "spiegazione": "PEUGEOT - È FRANCESE, LE ALTRE SONO ITALIANE",
+   "voce_domanda": "Andiamo con la 24! Attenzione, questa è furba! Fiat, Ferrari, Lamborghini, Peugeot. Quale non c'entra? Il tempo parte adesso!",
+   "voce_risposta": "La risposta giusta è... Peugeot! È francese, le altre sono italiane."
+  },
+  {
+   "q": "Qual è quello diverso?",
+   "opzioni": [
+    "Napoli",
+    "Palermo",
+    "Torino",
+    "Bari"
+   ],
+   "giusta": 2,
+   "spiegazione": "TORINO - È AL NORD, LE ALTRE SONO AL SUD",
+   "voce_domanda": "Pronti per la 25? Napoli, Palermo, Torino, Bari. Qual è quello diverso? Avete cinque secondi!",
+   "voce_risposta": "L'intruso è... Torino! È al Nord, le altre sono al Sud."
+  },
+  {
+   "q": "Trova l'intruso!",
+   "opzioni": [
+    "Picasso",
+    "Mozart",
+    "Beethoven",
+    "Bach"
+   ],
+   "giusta": 0,
+   "spiegazione": "PICASSO - È UN PITTORE, GLI ALTRI SONO MUSICISTI",
+   "voce_domanda": "Domanda 26! Picasso, Mozart, Beethoven, Bach. Chi è l'intruso? Cinque secondi... via!",
+   "voce_risposta": "Ed ecco la risposta... Picasso! È un pittore, gli altri sono musicisti."
+  },
+  {
+   "q": "Chi è l'intruso?",
+   "opzioni": [
+    "Leone",
+    "Tigre",
+    "Ghepardo",
+    "Lupo"
+   ],
+   "giusta": 3,
+   "spiegazione": "LUPO - NON È UN FELINO",
+   "voce_domanda": "Ecco la domanda 27! Leone, Tigre, Ghepardo, Lupo. Chi non fa parte del gruppo? Pensateci bene!",
+   "voce_risposta": "Era... Lupo! Non è un felino!"
+  },
+  {
+   "q": "Quale non c'entra?",
+   "opzioni": [
+    "9",
+    "30",
+    "16",
+    "25"
+   ],
+   "giusta": 1,
+   "spiegazione": "30 - NON È UN QUADRATO: 3x3, 4x4, 5x5",
+   "voce_domanda": "Domanda numero 28! 9, 30, 16, 25. Trovate l'intruso! Il tempo parte adesso!",
+   "voce_risposta": "La risposta giusta è... 30! Non è un quadrato perfetto: nove, sedici e venticinque sono tre per tre, quattro per quattro e cinque per cinque."
+  },
+  {
+   "q": "Chi non fa parte del gruppo?",
+   "opzioni": [
+    "Marte",
+    "Giove",
+    "Saturno",
+    "Urano"
+   ],
+   "giusta": 0,
+   "spiegazione": "MARTE - È ROCCIOSO, GLI ALTRI SONO GIGANTI GASSOSI",
+   "voce_domanda": "Andiamo con la 29! Livello difficile: concentrazione! Marte, Giove, Saturno, Urano. Quale non c'entra? Avete cinque secondi!",
+   "voce_risposta": "L'intruso è... Marte! È roccioso, gli altri sono pianeti giganti."
+  },
+  {
+   "q": "Qual è quello diverso?",
+   "opzioni": [
+    "2",
+    "3",
+    "9",
+    "5"
+   ],
+   "giusta": 2,
+   "spiegazione": "9 - NON È UN NUMERO PRIMO",
+   "voce_domanda": "Pronti per la 30? 2, 3, 9, 5. Qual è quello diverso? Cinque secondi... via!",
+   "voce_risposta": "Ed ecco la risposta... 9! Non è un numero primo: si divide per tre."
+  },
+  {
+   "q": "Trova l'intruso!",
+   "opzioni": [
+    "Ragno",
+    "Scorpione",
+    "Zecca",
+    "Formica"
+   ],
+   "giusta": 3,
+   "spiegazione": "FORMICA - È UN INSETTO, GLI ALTRI SONO ARACNIDI",
+   "voce_domanda": "Domanda 31! Ragno, Scorpione, Zecca, Formica. Chi è l'intruso? Pensateci bene!",
+   "voce_risposta": "Era... Formica! È un insetto, gli altri sono aracnidi."
+  },
+  {
+   "q": "Chi è l'intruso?",
+   "opzioni": [
+    "Canberra",
+    "Sydney",
+    "Ottawa",
+    "Brasilia"
+   ],
+   "giusta": 1,
+   "spiegazione": "SYDNEY - NON È UNA CAPITALE",
+   "voce_domanda": "Ecco la domanda 32! Canberra, Sydney, Ottawa, Brasilia. Chi non fa parte del gruppo? Il tempo parte adesso!",
+   "voce_risposta": "La risposta giusta è... Sydney! Non è una capitale! La capitale dell'Australia è Canberra."
+  },
+  {
+   "q": "Quale non c'entra?",
+   "opzioni": [
+    "Ossigeno",
+    "Azoto",
+    "Acqua",
+    "Elio"
+   ],
+   "giusta": 2,
+   "spiegazione": "ACQUA - È UN COMPOSTO, GLI ALTRI SONO ELEMENTI",
+   "voce_domanda": "Domanda numero 33! Ossigeno, Azoto, Acqua, Elio. Trovate l'intruso! Avete cinque secondi!",
+   "voce_risposta": "L'intruso è... Acqua! È un composto, gli altri sono elementi chimici. Questa ha ingannato in tanti!"
+  },
+  {
+   "q": "Chi non fa parte del gruppo?",
+   "opzioni": [
+    "Pinguino",
+    "Balena",
+    "Pipistrello",
+    "Ornitorinco"
+   ],
+   "giusta": 0,
+   "spiegazione": "PINGUINO - È UN UCCELLO, GLI ALTRI SONO MAMMIFERI",
+   "voce_domanda": "Andiamo con la 34! Pinguino, Balena, Pipistrello, Ornitorinco. Quale non c'entra? Cinque secondi... via!",
+   "voce_risposta": "Ed ecco la risposta... Pinguino! È un uccello, gli altri sono mammiferi. Sì, anche l'ornitorinco!"
+  },
+  {
+   "q": "Qual è quello diverso?",
+   "opzioni": [
+    "Gioconda",
+    "Ultima Cena",
+    "Dama con l'ermellino",
+    "Nascita di Venere"
+   ],
+   "giusta": 3,
+   "spiegazione": "NASCITA DI VENERE - È DI BOTTICELLI, LE ALTRE DI LEONARDO",
+   "voce_domanda": "Pronti per la 35? Gioconda, Ultima Cena, Dama con l'ermellino, Nascita di Venere. Qual è quello diverso? Pensateci bene!",
+   "voce_risposta": "Era... Nascita di Venere! È di Botticelli, le altre sono di Leonardo."
+  },
+  {
+   "q": "Trova l'intruso!",
+   "opzioni": [
+    "Cammello",
+    "Cavallo",
+    "Lama",
+    "Alpaca"
+   ],
+   "giusta": 1,
+   "spiegazione": "CAVALLO - NON È UN CAMELIDE",
+   "voce_domanda": "Domanda 36! Cammello, Cavallo, Lama, Alpaca. Chi è l'intruso? Il tempo parte adesso!",
+   "voce_risposta": "La risposta giusta è... Cavallo! Non è un camelide, gli altri sì."
+  },
+  {
+   "q": "Chi è l'intruso?",
+   "opzioni": [
+    "Pomodoro",
+    "Patata",
+    "Mais",
+    "Melanzana"
+   ],
+   "giusta": 2,
+   "spiegazione": "MAIS - NON È UNA SOLANACEA",
+   "voce_domanda": "Ecco la domanda 37! Questa la sanno in pochi! Pomodoro, Patata, Mais, Melanzana. Chi non fa parte del gruppo? Avete cinque secondi!",
+   "voce_risposta": "L'intruso è... Mais! Non è una solanacea, a differenza degli altri tre."
+  },
+  {
+   "q": "Quale non c'entra?",
+   "opzioni": [
+    "30",
+    "8",
+    "13",
+    "21"
+   ],
+   "giusta": 0,
+   "spiegazione": "30 - GLI ALTRI SONO NUMERI DI FIBONACCI",
+   "voce_domanda": "Domanda numero 38! 30, 8, 13, 21. Trovate l'intruso! Cinque secondi... via!",
+   "voce_risposta": "Ed ecco la risposta... 30! Gli altri sono numeri di Fibonacci. Se l'avete presa, siete dei geni!"
+  },
+  {
+   "q": "Chi non fa parte del gruppo?",
+   "opzioni": [
+    "Everest",
+    "Kilimangiaro",
+    "K2",
+    "Lhotse"
+   ],
+   "giusta": 1,
+   "spiegazione": "KILIMANGIARO - È IN AFRICA, GLI ALTRI IN ASIA",
+   "voce_domanda": "Andiamo con la 39! Everest, Kilimangiaro, K2, Lhotse. Quale non c'entra? Pensateci bene!",
+   "voce_risposta": "Era... Kilimangiaro! È in Africa, le altre montagne sono in Asia."
+  },
+  {
+   "q": "Qual è quello diverso?",
+   "opzioni": [
+    "Danubio",
+    "Reno",
+    "Volga",
+    "Nilo"
+   ],
+   "giusta": 3,
+   "spiegazione": "NILO - NON SCORRE IN EUROPA",
+   "voce_domanda": "Pronti per la 40? Danubio, Reno, Volga, Nilo. Qual è quello diverso? Il tempo parte adesso!",
+   "voce_risposta": "La risposta giusta è... Nilo! Non scorre in Europa!"
+  },
+  {
+   "q": "Trova l'intruso!",
+   "opzioni": [
+    "Settembre",
+    "Ottobre",
+    "Luglio",
+    "Novembre"
+   ],
+   "giusta": 2,
+   "spiegazione": "LUGLIO - VIENE DA GIULIO CESARE, GLI ALTRI DAI NUMERI LATINI",
+   "voce_domanda": "Domanda 41! Questa è la mia preferita! Settembre, Ottobre, Luglio, Novembre. Chi è l'intruso? Avete cinque secondi!",
+   "voce_risposta": "L'intruso è... Luglio! Prende il nome da Giulio Cesare, gli altri dai numeri latini."
+  },
+  {
+   "q": "Chi è l'intruso?",
+   "opzioni": [
+    "Aragosta",
+    "Polpo",
+    "Granchio",
+    "Gambero"
+   ],
+   "giusta": 1,
+   "spiegazione": "POLPO - È UN MOLLUSCO, GLI ALTRI SONO CROSTACEI",
+   "voce_domanda": "Ecco la domanda 42! Ultima domanda! Aragosta, Polpo, Granchio, Gambero. Chi non fa parte del gruppo? Cinque secondi... via!",
+   "voce_risposta": "Ed ecco la risposta... Polpo! È un mollusco, gli altri sono crostacei."
+  }
+ ],
+ "finale": {
+  "titolo": "QUANTE NE HAI INDOVINATE?",
+  "sotto": "SCRIVILO NEI COMMENTI!"
+ }
+}

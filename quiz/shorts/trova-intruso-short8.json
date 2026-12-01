@@ -1,0 +1,104 @@
+{
+  "titolo": "TI SFIDO: TROVA L'INTRUSO",
+  "sottotitolo": "5 DOMANDE DI LOGICA",
+  "_nota": "Short estratto da quiz/trova-intruso.json (domande [5, 10, 11, 25, 23]): rimanda al video lungo https://youtu.be/SI-L2CsJr3w",
+  "voce": {
+    "hook": "Ti sfido! Cinque gruppi di parole: trova l'intruso in ognuno!",
+    "cta": "Ti è piaciuto? Prova il quiz completo: quarantadue domande! Lo trovi qui sotto!",
+    "solo_registrate": true
+  },
+  "durata_intro": 2.5,
+  "cta_finale": "PROVA IL QUIZ COMPLETO!",
+  "cta_sotto": "42 DOMANDE - TOCCA IL LINK QUI SOTTO",
+  "durata_cta": 4.0,
+  "domande": [
+    {
+      "q": "Trova l'intruso!",
+      "opzioni": [
+        "2",
+        "4",
+        "8",
+        "7"
+      ],
+      "giusta": 3,
+      "spiegazione": "7 - È DISPARI, GLI ALTRI SONO PARI",
+      "voce_domanda": "2, 4, 8, 7. Chi è l'intruso? Cinque secondi... via!",
+      "voce_risposta": "Ed ecco la risposta... 7! È dispari, gli altri sono numeri pari."
+    },
+    {
+      "q": "Trova l'intruso!",
+      "opzioni": [
+        "Triangolo",
+        "Quadrato",
+        "Cubo",
+        "Cerchio"
+      ],
+      "giusta": 2,
+      "spiegazione": "CUBO - È UN SOLIDO, LE ALTRE SONO FIGURE PIANE",
+      "voce_domanda": "Triangolo, Quadrato, Cubo, Cerchio. Chi è l'intruso? Pensateci bene!",
+      "voce_risposta": "Era... Cubo! È un solido, le altre sono figure piane."
+    },
+    {
+      "q": "Chi è l'intruso?",
+      "opzioni": [
+        "Latte",
+        "Pane",
+        "Acqua",
+        "Succo"
+      ],
+      "giusta": 1,
+      "spiegazione": "PANE - NON È UNA BEVANDA",
+      "voce_domanda": "Latte, Pane, Acqua, Succo. Chi non fa parte del gruppo? Il tempo parte adesso!",
+      "voce_risposta": "La risposta giusta è... Pane! Non è una bevanda!"
+    },
+    {
+      "q": "Trova l'intruso!",
+      "opzioni": [
+        "Picasso",
+        "Mozart",
+        "Beethoven",
+        "Bach"
+      ],
+      "giusta": 0,
+      "spiegazione": "PICASSO - È UN PITTORE, GLI ALTRI SONO MUSICISTI",
+      "voce_domanda": "Picasso, Mozart, Beethoven, Bach. Chi è l'intruso? Cinque secondi... via!",
+      "voce_risposta": "Ed ecco la risposta... Picasso! È un pittore, gli altri sono musicisti."
+    },
+    {
+      "q": "Chi non fa parte del gruppo?",
+      "opzioni": [
+        "Fiat",
+        "Ferrari",
+        "Lamborghini",
+        "Peugeot"
+      ],
+      "giusta": 3,
+      "spiegazione": "PEUGEOT - È FRANCESE, LE ALTRE SONO ITALIANE",
+      "voce_domanda": "Fiat, Ferrari, Lamborghini, Peugeot. Quale non c'entra? Il tempo parte adesso!",
+      "voce_risposta": "La risposta giusta è... Peugeot! È francese, le altre sono italiane."
+    }
+  ],
+  "youtube": {
+    "titolo": "Quale parola non c'entra? 🤔 Trova l'intruso #quiz #giochidilogica #shorts",
+    "descrizione": "Quale parola non c'entra? Trova l'intruso in ogni gruppo e scrivi il tuo punteggio nei commenti! 🤔\n\n▶ Prova il quiz completo con 42 domande in 3 livelli: https://youtu.be/SI-L2CsJr3w\n\nQuiz di logica di Quiz Divertenti Italia: iscriviti per un quiz nuovo ogni settimana!",
+    "tag": [
+      "trova l'intruso",
+      "quiz trova l'intruso",
+      "trova l'intruso difficile",
+      "quiz di logica",
+      "giochi di logica",
+      "test di intelligenza",
+      "indovinelli",
+      "quiz italiano",
+      "quiz",
+      "shorts",
+      "quiz shorts",
+      "allena la mente"
+    ],
+    "categoria": 24,
+    "video_lungo": "https://youtu.be/SI-L2CsJr3w"
+  },
+  "cta_immagine": "out/trova-intruso-miniatura-b.jpg",
+  "emoji_intro": "assets/brand/emoji3d/1f914.png",
+  "emoji_testo": "MMM..."
+}

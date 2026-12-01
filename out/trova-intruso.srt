@@ -1,0 +1,1268 @@
+1
+00:00:04,400 --> 00:00:07,090
+Benvenuti su Quiz Divertenti Italia!
+
+2
+00:00:07,320 --> 00:00:09,980
+Oggi giochiamo a Trova l'intruso: in ogni
+
+3
+00:00:09,980 --> 00:00:12,060
+gruppo di quattro parole ce n'è una che
+
+4
+00:00:12,060 --> 00:00:15,080
+non c'entra. Tre livelli, dal facile al
+
+5
+00:00:15,080 --> 00:00:17,500
+difficilissimo, e cinque secondi per ogni
+
+6
+00:00:17,500 --> 00:00:19,890
+domanda. Tenete il conto dei punti...
+
+7
+00:00:20,080 --> 00:00:20,770
+siete pronti?
+
+8
+00:00:21,060 --> 00:00:21,910
+Si comincia!
+
+9
+00:00:24,140 --> 00:00:25,710
+Livello uno: facile!
+
+10
+00:00:25,960 --> 00:00:27,290
+Si parte col riscaldamento!
+
+11
+00:00:27,660 --> 00:00:29,750
+Domanda 1! Si parte facile!
+
+12
+00:00:30,220 --> 00:00:33,490
+Mela, Banana, Carota, Pera.
+
+13
+00:00:33,980 --> 00:00:34,930
+Chi è l'intruso?
+
+14
+00:00:35,140 --> 00:00:36,220
+Avete cinque secondi!
+
+15
+00:00:41,340 --> 00:00:42,900
+L'intruso è...
+
+16
+00:00:43,290 --> 00:00:45,650
+Carota! È un ortaggio, gli altri sono
+
+17
+00:00:45,650 --> 00:00:46,320
+frutti.
+
+18
+00:00:46,890 --> 00:00:47,900
+Ecco la domanda 2!
+
+19
+00:00:48,390 --> 00:00:51,300
+Aquila, Cane, Gatto, Cavallo.
+
+20
+00:00:51,610 --> 00:00:53,000
+Chi non fa parte del gruppo?
+
+21
+00:00:53,190 --> 00:00:54,200
+Cinque secondi...
+
+22
+00:00:54,270 --> 00:00:54,670
+via!
+
+23
+00:01:00,050 --> 00:01:01,220
+Ed ecco la risposta...
+
+24
+00:01:01,390 --> 00:01:03,690
+Aquila! È un uccello, gli altri sono
+
+25
+00:01:03,690 --> 00:01:04,440
+mammiferi.
+
+26
+00:01:04,670 --> 00:01:06,100
+Domanda numero 3!
+
+27
+00:01:06,510 --> 00:01:09,100
+Rosso, Verde, Blu, Tavolo.
+
+28
+00:01:09,170 --> 00:01:10,280
+Trovate l'intruso!
+
+29
+00:01:10,370 --> 00:01:10,970
+Pensateci bene!
+
+30
+00:01:15,420 --> 00:01:16,980
+Era... Tavolo!
+
+31
+00:01:16,980 --> 00:01:18,390
+Non è un colore!
+
+32
+00:01:18,920 --> 00:01:20,290
+Andiamo con la 4!
+
+33
+00:01:20,500 --> 00:01:23,510
+Lunedì, Gennaio, Martedì, Venerdì.
+
+34
+00:01:23,640 --> 00:01:24,790
+Quale non c'entra?
+
+35
+00:01:24,900 --> 00:01:26,330
+Il tempo parte adesso!
+
+36
+00:01:31,820 --> 00:01:33,150
+La risposta giusta è...
+
+37
+00:01:33,500 --> 00:01:36,140
+Gennaio! È un mese, gli altri sono giorni
+
+38
+00:01:36,140 --> 00:01:37,050
+della settimana.
+
+39
+00:01:37,520 --> 00:01:38,970
+Pronti per la 5?
+
+40
+00:01:39,100 --> 00:01:42,170
+Roma, Italia, Parigi, Madrid.
+
+41
+00:01:42,580 --> 00:01:43,740
+Qual è quello diverso?
+
+42
+00:01:43,740 --> 00:01:45,140
+Avete cinque secondi!
+
+43
+00:01:49,350 --> 00:01:50,910
+L'intruso è...
+
+44
+00:01:51,160 --> 00:01:54,290
+Italia! È uno Stato, le altre sono città.
+
+45
+00:01:54,520 --> 00:01:55,950
+Fin qui tutto facile, vero?
+
+46
+00:01:56,560 --> 00:02:00,450
+Domanda 6! 2, 4, 8, 7.
+
+47
+00:02:00,740 --> 00:02:01,750
+Chi è l'intruso?
+
+48
+00:02:01,940 --> 00:02:02,950
+Cinque secondi...
+
+49
+00:02:03,040 --> 00:02:03,450
+via!
+
+50
+00:02:08,910 --> 00:02:10,020
+Ed ecco la risposta...
+
+51
+00:02:10,250 --> 00:02:13,380
+7! È dispari, gli altri sono numeri pari.
+
+52
+00:02:13,730 --> 00:02:14,960
+Ecco la domanda 7!
+
+53
+00:02:15,530 --> 00:02:18,980
+Tromba, Chitarra, Violino, Arpa.
+
+54
+00:02:19,250 --> 00:02:20,390
+Chi non fa parte del gruppo?
+
+55
+00:02:20,390 --> 00:02:21,640
+Pensateci bene!
+
+56
+00:02:27,150 --> 00:02:28,660
+Era... Tromba!
+
+57
+00:02:28,810 --> 00:02:30,790
+Si suona soffiando, gli altri hanno le
+
+58
+00:02:30,790 --> 00:02:31,440
+corde.
+
+59
+00:02:32,130 --> 00:02:33,100
+Domanda numero 8!
+
+60
+00:02:33,390 --> 00:02:36,780
+Estate, Inverno, Domenica, Autunno.
+
+61
+00:02:36,910 --> 00:02:37,960
+Trovate l'intruso!
+
+62
+00:02:38,350 --> 00:02:39,580
+Il tempo parte adesso!
+
+63
+00:02:43,570 --> 00:02:45,420
+La risposta giusta è...
+
+64
+00:02:45,790 --> 00:02:48,210
+Domenica! È un giorno, le altre sono
+
+65
+00:02:48,210 --> 00:02:48,820
+stagioni.
+
+66
+00:02:49,370 --> 00:02:50,710
+Andiamo con la 9!
+
+67
+00:02:50,710 --> 00:02:54,200
+Squalo, Tonno, Pesce rosso, Mucca.
+
+68
+00:02:54,290 --> 00:02:55,310
+Quale non c'entra?
+
+69
+00:02:55,310 --> 00:02:56,350
+Avete cinque secondi!
+
+70
+00:03:01,420 --> 00:03:02,980
+L'intruso è...
+
+71
+00:03:03,610 --> 00:03:04,770
+Mucca! Non vive nell'acqua!
+
+72
+00:03:04,770 --> 00:03:07,360
+Pronti per la 10?
+
+73
+00:03:07,370 --> 00:03:10,960
+Scarpa, Forchetta, Cucchiaio, Coltello.
+
+74
+00:03:11,210 --> 00:03:12,380
+Qual è quello diverso?
+
+75
+00:03:12,610 --> 00:03:13,500
+Cinque secondi...
+
+76
+00:03:13,570 --> 00:03:13,970
+via!
+
+77
+00:03:19,360 --> 00:03:20,530
+Ed ecco la risposta...
+
+78
+00:03:20,800 --> 00:03:22,910
+Scarpa! Non si usa a tavola!
+
+79
+00:03:23,340 --> 00:03:24,710
+Quante ne avete già fatte?
+
+80
+00:03:25,180 --> 00:03:29,010
+Domanda 11! Triangolo, Quadrato, Cubo,
+
+81
+00:03:29,240 --> 00:03:30,930
+Cerchio. Chi è l'intruso?
+
+82
+00:03:31,140 --> 00:03:32,290
+Pensateci bene!
+
+83
+00:03:37,240 --> 00:03:41,080
+Era... Cubo! È un solido, le altre sono
+
+84
+00:03:41,080 --> 00:03:41,970
+figure piane.
+
+85
+00:03:42,060 --> 00:03:43,850
+Ecco la domanda 12!
+
+86
+00:03:44,400 --> 00:03:47,210
+Latte, Pane, Acqua, Succo.
+
+87
+00:03:47,520 --> 00:03:49,010
+Chi non fa parte del gruppo?
+
+88
+00:03:49,180 --> 00:03:50,530
+Il tempo parte adesso!
+
+89
+00:03:56,010 --> 00:03:57,400
+La risposta giusta è...
+
+90
+00:03:57,890 --> 00:03:59,580
+Pane! Non è una bevanda!
+
+91
+00:04:00,370 --> 00:04:01,420
+Domanda numero 13!
+
+92
+00:04:01,970 --> 00:04:05,200
+Frigorifero, Treno, Aereo, Autobus.
+
+93
+00:04:05,530 --> 00:04:06,680
+Trovate l'intruso!
+
+94
+00:04:06,830 --> 00:04:07,870
+Avete cinque secondi!
+
+95
+00:04:13,150 --> 00:04:14,710
+L'intruso è...
+
+96
+00:04:15,120 --> 00:04:17,709
+Frigorifero! Non è un mezzo di trasporto!
+
+97
+00:04:17,980 --> 00:04:19,769
+Andiamo con la 14!
+
+98
+00:04:20,620 --> 00:04:22,580
+Rosa, Tulipano, Margherita, Quercia.
+
+99
+00:04:22,580 --> 00:04:24,870
+Quale non c'entra?
+
+100
+00:04:25,180 --> 00:04:26,150
+Cinque secondi...
+
+101
+00:04:26,360 --> 00:04:26,760
+via!
+
+102
+00:04:32,230 --> 00:04:33,330
+Ed ecco la risposta...
+
+103
+00:04:33,330 --> 00:04:35,990
+Quercia! È un albero, gli altri sono
+
+104
+00:04:35,990 --> 00:04:36,390
+fiori.
+
+105
+00:04:41,130 --> 00:04:44,970
+Se il quiz vi sta piacendo, lasciate un
+
+106
+00:04:44,970 --> 00:04:47,370
+like e iscrivetevi a Quiz Divertenti
+
+107
+00:04:47,370 --> 00:04:49,030
+Italia! E adesso...
+
+108
+00:04:49,030 --> 00:04:51,100
+livello due: medio!
+
+109
+00:04:51,150 --> 00:04:52,260
+Qui si fa sul serio!
+
+110
+00:04:52,750 --> 00:04:53,760
+Pronti per la 15?
+
+111
+00:04:54,090 --> 00:04:55,720
+Qui comincia a farsi difficile!
+
+112
+00:04:56,170 --> 00:04:59,020
+Pinguino, Aquila, Struzzo, Emù.
+
+113
+00:04:59,410 --> 00:05:00,700
+Qual è quello diverso?
+
+114
+00:05:00,890 --> 00:05:01,900
+Pensateci bene!
+
+115
+00:05:07,280 --> 00:05:08,370
+Era... Aquila!
+
+116
+00:05:09,160 --> 00:05:10,950
+Vola! Gli altri uccelli invece no.
+
+117
+00:05:11,520 --> 00:05:15,770
+Domanda 16! Mercurio, Venere, Marte, Luna.
+
+118
+00:05:16,100 --> 00:05:17,070
+Chi è l'intruso?
+
+119
+00:05:17,280 --> 00:05:18,650
+Il tempo parte adesso!
+
+120
+00:05:24,190 --> 00:05:25,380
+La risposta giusta è...
+
+121
+00:05:25,590 --> 00:05:28,230
+Luna! È un satellite, gli altri sono
+
+122
+00:05:28,230 --> 00:05:28,920
+pianeti.
+
+123
+00:05:29,350 --> 00:05:30,860
+Ecco la domanda 17!
+
+124
+00:05:31,470 --> 00:05:34,680
+Giotto, Dante, Petrarca, Boccaccio.
+
+125
+00:05:34,990 --> 00:05:36,460
+Chi non fa parte del gruppo?
+
+126
+00:05:36,570 --> 00:05:37,790
+Avete cinque secondi!
+
+127
+00:05:42,820 --> 00:05:44,380
+L'intruso è...
+
+128
+00:05:44,770 --> 00:05:46,930
+Giotto! È un pittore, gli altri sono
+
+129
+00:05:46,930 --> 00:05:47,660
+scrittori.
+
+130
+00:05:48,370 --> 00:05:49,430
+Domanda numero 18!
+
+131
+00:05:51,040 --> 00:05:53,360
+Balena, Delfino, Squalo, Foca.
+
+132
+00:05:53,570 --> 00:05:53,970
+Trovate l'intruso!
+
+133
+00:05:53,970 --> 00:05:55,920
+Cinque secondi...
+
+134
+00:05:55,930 --> 00:05:56,340
+via!
+
+135
+00:06:01,790 --> 00:06:02,920
+Ed ecco la risposta...
+
+136
+00:06:03,210 --> 00:06:05,450
+Squalo! È un pesce, gli altri sono
+
+137
+00:06:05,450 --> 00:06:06,240
+mammiferi.
+
+138
+00:06:06,510 --> 00:06:07,960
+Andiamo con la 19!
+
+139
+00:06:08,510 --> 00:06:11,220
+Ferro, Rame, Oro, Diamante.
+
+140
+00:06:11,610 --> 00:06:12,700
+Quale non c'entra?
+
+141
+00:06:12,790 --> 00:06:13,840
+Pensateci bene!
+
+142
+00:06:19,340 --> 00:06:20,690
+Era... Diamante!
+
+143
+00:06:20,860 --> 00:06:21,540
+Non è un metallo!
+
+144
+00:06:21,540 --> 00:06:23,650
+Pronti per la 20?
+
+145
+00:06:23,720 --> 00:06:26,630
+Po, Garda, Tevere, Arno.
+
+146
+00:06:26,820 --> 00:06:28,090
+Qual è quello diverso?
+
+147
+00:06:28,400 --> 00:06:29,830
+Il tempo parte adesso!
+
+148
+00:06:35,400 --> 00:06:36,630
+La risposta giusta è...
+
+149
+00:06:36,800 --> 00:06:39,290
+Garda! È un lago, gli altri sono fiumi.
+
+150
+00:06:39,460 --> 00:06:40,450
+Avete indovinato?
+
+151
+00:06:40,620 --> 00:06:41,530
+Complimenti!
+
+152
+00:06:42,000 --> 00:06:46,070
+Domanda 21! Spagna, Portogallo, Svizzera,
+
+153
+00:06:46,120 --> 00:06:48,050
+Francia. Chi è l'intruso?
+
+154
+00:06:48,160 --> 00:06:49,300
+Avete cinque secondi!
+
+155
+00:06:53,370 --> 00:06:54,930
+L'intruso è...
+
+156
+00:06:55,140 --> 00:06:57,490
+Svizzera! Non ha il mare, gli altri sì.
+
+157
+00:06:58,040 --> 00:06:59,330
+Ecco la domanda 22!
+
+158
+00:06:59,660 --> 00:07:03,010
+Golf, Calcio, Rugby, Pallanuoto.
+
+159
+00:07:03,400 --> 00:07:04,660
+Chi non fa parte del gruppo?
+
+160
+00:07:04,660 --> 00:07:05,970
+Cinque secondi...
+
+161
+00:07:06,160 --> 00:07:06,730
+via!
+
+162
+00:07:12,080 --> 00:07:13,270
+Ed ecco la risposta...
+
+163
+00:07:13,520 --> 00:07:15,810
+Golf! Non è uno sport di squadra.
+
+164
+00:07:16,320 --> 00:07:17,630
+Domanda numero 23!
+
+165
+00:07:18,420 --> 00:07:21,430
+Cuore, Gomito, Fegato, Polmone.
+
+166
+00:07:21,640 --> 00:07:22,750
+Trovate l'intruso!
+
+167
+00:07:22,960 --> 00:07:23,640
+Pensateci bene!
+
+168
+00:07:23,640 --> 00:07:24,390
+Era... Gomito!
+
+169
+00:07:31,050 --> 00:07:32,500
+Non è un organo interno.
+
+170
+00:07:32,970 --> 00:07:33,890
+Andiamo con la 24!
+
+171
+00:07:33,890 --> 00:07:36,340
+Attenzione, questa è furba!
+
+172
+00:07:36,650 --> 00:07:39,920
+Fiat, Ferrari, Lamborghini, Peugeot.
+
+173
+00:07:40,150 --> 00:07:41,320
+Quale non c'entra?
+
+174
+00:07:41,450 --> 00:07:42,880
+Il tempo parte adesso!
+
+175
+00:07:48,370 --> 00:07:49,820
+La risposta giusta è...
+
+176
+00:07:50,050 --> 00:07:52,170
+Peugeot! È francese, le altre sono
+
+177
+00:07:52,170 --> 00:07:52,610
+italiane.
+
+178
+00:07:52,610 --> 00:07:54,600
+Pronti per la 25?
+
+179
+00:07:54,950 --> 00:07:58,460
+Napoli, Palermo, Torino, Bari.
+
+180
+00:07:58,990 --> 00:08:00,180
+Qual è quello diverso?
+
+181
+00:08:00,350 --> 00:08:01,550
+Avete cinque secondi!
+
+182
+00:08:06,650 --> 00:08:08,210
+L'intruso è...
+
+183
+00:08:08,540 --> 00:08:11,310
+Torino! È al Nord, le altre sono al Sud.
+
+184
+00:08:12,060 --> 00:08:16,010
+Domanda 26! Picasso, Mozart, Beethoven,
+
+185
+00:08:16,420 --> 00:08:17,620
+Bach. Chi è l'intruso?
+
+186
+00:08:17,620 --> 00:08:19,750
+Cinque secondi...
+
+187
+00:08:19,780 --> 00:08:20,290
+via!
+
+188
+00:08:25,700 --> 00:08:27,130
+Ed ecco la risposta...
+
+189
+00:08:27,360 --> 00:08:29,660
+Picasso! È un pittore, gli altri sono
+
+190
+00:08:29,660 --> 00:08:30,490
+musicisti.
+
+191
+00:08:31,120 --> 00:08:32,909
+Ecco la domanda 27!
+
+192
+00:08:33,580 --> 00:08:35,850
+Leone, Tigre, Ghepardo, Lupo.
+
+193
+00:08:35,980 --> 00:08:37,510
+Chi non fa parte del gruppo?
+
+194
+00:08:37,720 --> 00:08:38,500
+Pensateci bene!
+
+195
+00:08:43,870 --> 00:08:46,950
+Era... Lupo! Non è un felino!
+
+196
+00:08:48,200 --> 00:08:49,510
+Domanda numero 28!
+
+197
+00:08:50,120 --> 00:08:52,570
+9, 30, 16, 25.
+
+198
+00:08:53,060 --> 00:08:54,190
+Trovate l'intruso!
+
+199
+00:08:54,440 --> 00:08:55,610
+Il tempo parte adesso!
+
+200
+00:09:00,930 --> 00:09:02,440
+La risposta giusta è...
+
+201
+00:09:02,710 --> 00:09:04,590
+30! Non è un quadrato perfetto: nove,
+
+202
+00:09:04,590 --> 00:09:08,950
+sedici e venticinque sono tre per tre,
+
+203
+00:09:08,950 --> 00:09:09,350
+quattro per quattro e cinque per cinque.
+
+204
+00:09:10,940 --> 00:09:13,640
+Prima dell'ultimo livello, scrivete nei
+
+205
+00:09:13,640 --> 00:09:15,240
+commenti quante ne avete indovinate
+
+206
+00:09:15,240 --> 00:09:18,760
+finora! Livello tre: difficile!
+
+207
+00:09:18,760 --> 00:09:20,030
+Solo per veri geni!
+
+208
+00:09:20,080 --> 00:09:21,730
+Andiamo con la 29!
+
+209
+00:09:22,180 --> 00:09:24,630
+Livello difficile: concentrazione!
+
+210
+00:09:25,120 --> 00:09:28,090
+Marte, Giove, Saturno, Urano.
+
+211
+00:09:28,420 --> 00:09:29,530
+Quale non c'entra?
+
+212
+00:09:29,640 --> 00:09:30,800
+Avete cinque secondi!
+
+213
+00:09:36,090 --> 00:09:37,650
+L'intruso è...
+
+214
+00:09:38,220 --> 00:09:40,760
+Marte! È roccioso, gli altri sono pianeti
+
+215
+00:09:40,760 --> 00:09:41,470
+giganti.
+
+216
+00:09:41,860 --> 00:09:43,050
+Pronti per la 30?
+
+217
+00:09:43,460 --> 00:09:47,600
+2, 3, 9, 5. Qual è quello diverso?
+
+218
+00:09:47,600 --> 00:09:49,180
+Cinque secondi...
+
+219
+00:09:49,180 --> 00:09:49,650
+via!
+
+220
+00:09:55,190 --> 00:09:56,800
+Ed ecco la risposta...
+
+221
+00:09:57,430 --> 00:09:59,930
+9! Non è un numero primo: si divide per
+
+222
+00:09:59,930 --> 00:10:00,680
+tre.
+
+223
+00:10:01,130 --> 00:10:05,140
+Domanda 31! Ragno, Scorpione, Zecca,
+
+224
+00:10:05,290 --> 00:10:07,260
+Formica. Chi è l'intruso?
+
+225
+00:10:07,450 --> 00:10:08,480
+Pensateci bene!
+
+226
+00:10:13,990 --> 00:10:16,160
+Era... Formica!
+
+227
+00:10:16,230 --> 00:10:18,480
+È un insetto, gli altri sono aracnidi.
+
+228
+00:10:18,990 --> 00:10:20,410
+Ecco la domanda 32!
+
+229
+00:10:22,300 --> 00:10:24,620
+Canberra, Sydney, Ottawa, Brasilia.
+
+230
+00:10:24,730 --> 00:10:26,100
+Chi non fa parte del gruppo?
+
+231
+00:10:26,270 --> 00:10:27,700
+Il tempo parte adesso!
+
+232
+00:10:33,130 --> 00:10:34,740
+La risposta giusta è...
+
+233
+00:10:35,430 --> 00:10:37,280
+Sydney! Non è una capitale!
+
+234
+00:10:37,470 --> 00:10:39,360
+La capitale dell'Australia è Canberra.
+
+235
+00:10:40,030 --> 00:10:41,540
+Domanda numero 33!
+
+236
+00:10:41,850 --> 00:10:44,940
+Ossigeno, Azoto, Acqua, Elio.
+
+237
+00:10:45,430 --> 00:10:46,540
+Trovate l'intruso!
+
+238
+00:10:46,870 --> 00:10:47,910
+Avete cinque secondi!
+
+239
+00:10:53,130 --> 00:10:54,690
+L'intruso è...
+
+240
+00:10:55,280 --> 00:10:57,280
+Acqua! È un composto, gli altri sono
+
+241
+00:10:57,280 --> 00:10:58,310
+elementi chimici.
+
+242
+00:10:58,380 --> 00:11:00,010
+Questa ha ingannato in tanti!
+
+243
+00:11:00,580 --> 00:11:01,870
+Andiamo con la 34!
+
+244
+00:11:02,620 --> 00:11:05,130
+Pinguino, Balena, Pipistrello,
+
+245
+00:11:05,300 --> 00:11:06,740
+Ornitorinco. Quale non c'entra?
+
+246
+00:11:06,740 --> 00:11:08,710
+Cinque secondi...
+
+247
+00:11:08,820 --> 00:11:09,270
+via!
+
+248
+00:11:14,750 --> 00:11:16,080
+Ed ecco la risposta...
+
+249
+00:11:16,430 --> 00:11:18,650
+Pinguino! È un uccello, gli altri sono
+
+250
+00:11:18,650 --> 00:11:20,900
+mammiferi. Sì, anche l'ornitorinco!
+
+251
+00:11:21,570 --> 00:11:22,780
+Pronti per la 35?
+
+252
+00:11:23,310 --> 00:11:25,810
+Gioconda, Ultima Cena, Dama con
+
+253
+00:11:25,810 --> 00:11:27,530
+l'ermellino, Nascita di Venere.
+
+254
+00:11:27,530 --> 00:11:29,200
+Qual è quello diverso?
+
+255
+00:11:29,350 --> 00:11:30,340
+Pensateci bene!
+
+256
+00:11:36,140 --> 00:11:38,150
+Era... Nascita di Venere!
+
+257
+00:11:38,160 --> 00:11:39,840
+È di Botticelli, le altre sono di
+
+258
+00:11:39,840 --> 00:11:40,390
+Leonardo.
+
+259
+00:11:41,300 --> 00:11:45,170
+Domanda 36! Cammello, Cavallo, Lama,
+
+260
+00:11:45,540 --> 00:11:47,310
+Alpaca. Chi è l'intruso?
+
+261
+00:11:47,460 --> 00:11:48,830
+Il tempo parte adesso!
+
+262
+00:11:54,410 --> 00:11:55,760
+La risposta giusta è...
+
+263
+00:11:56,090 --> 00:11:58,360
+Cavallo! Non è un camelide, gli altri sì.
+
+264
+00:11:58,670 --> 00:12:00,500
+Ecco la domanda 37!
+
+265
+00:12:00,810 --> 00:12:02,340
+Questa la sanno in pochi!
+
+266
+00:12:02,810 --> 00:12:06,280
+Pomodoro, Patata, Mais, Melanzana.
+
+267
+00:12:06,610 --> 00:12:07,980
+Chi non fa parte del gruppo?
+
+268
+00:12:08,150 --> 00:12:09,270
+Avete cinque secondi!
+
+269
+00:12:14,370 --> 00:12:15,930
+L'intruso è...
+
+270
+00:12:16,560 --> 00:12:18,660
+Mais! Non è una solanacea, a differenza
+
+271
+00:12:18,660 --> 00:12:19,810
+degli altri tre.
+
+272
+00:12:20,320 --> 00:12:21,810
+Domanda numero 38!
+
+273
+00:12:22,220 --> 00:12:25,730
+30, 8, 13, 21.
+
+274
+00:12:25,960 --> 00:12:26,340
+Trovate l'intruso!
+
+275
+00:12:26,340 --> 00:12:28,330
+Cinque secondi...
+
+276
+00:12:28,420 --> 00:12:28,819
+via!
+
+277
+00:12:33,380 --> 00:12:35,700
+Ed ecco la risposta...
+
+278
+00:12:36,350 --> 00:12:38,960
+30! Gli altri sono numeri di Fibonacci.
+
+279
+00:12:39,010 --> 00:12:40,740
+Se l'avete presa, siete dei geni!
+
+280
+00:12:40,930 --> 00:12:42,540
+Andiamo con la 39!
+
+281
+00:12:43,230 --> 00:12:46,180
+Everest, Kilimangiaro, K2, Lhotse.
+
+282
+00:12:46,630 --> 00:12:48,060
+Quale non c'entra?
+
+283
+00:12:48,110 --> 00:12:48,910
+Pensateci bene!
+
+284
+00:12:48,910 --> 00:12:49,660
+Era... Kilimangiaro!
+
+285
+00:12:56,680 --> 00:12:59,000
+È in Africa, le altre montagne sono in
+
+286
+00:12:59,000 --> 00:12:59,490
+Asia.
+
+287
+00:13:00,160 --> 00:13:01,210
+Pronti per la 40?
+
+288
+00:13:01,520 --> 00:13:03,560
+Danubio, Reno, Volga, Nilo.
+
+289
+00:13:03,560 --> 00:13:05,990
+Qual è quello diverso?
+
+290
+00:13:06,200 --> 00:13:07,540
+Il tempo parte adesso!
+
+291
+00:13:12,490 --> 00:13:14,810
+La risposta giusta è...
+
+292
+00:13:15,240 --> 00:13:16,950
+Nilo! Non scorre in Europa!
+
+293
+00:13:17,720 --> 00:13:20,150
+Domanda 41! Questa è la mia preferita!
+
+294
+00:13:20,460 --> 00:13:23,390
+Settembre, Ottobre, Luglio, Novembre.
+
+295
+00:13:23,560 --> 00:13:24,570
+Chi è l'intruso?
+
+296
+00:13:24,680 --> 00:13:25,820
+Avete cinque secondi!
+
+297
+00:13:31,100 --> 00:13:32,660
+L'intruso è...
+
+298
+00:13:33,050 --> 00:13:35,570
+Luglio! Prende il nome da Giulio Cesare,
+
+299
+00:13:35,570 --> 00:13:37,200
+gli altri dai numeri latini.
+
+300
+00:13:37,690 --> 00:13:39,560
+Ecco la domanda 42!
+
+301
+00:13:39,650 --> 00:13:40,600
+Ultima domanda!
+
+302
+00:13:40,910 --> 00:13:43,700
+Aragosta, Polpo, Granchio, Gambero.
+
+303
+00:13:43,890 --> 00:13:45,070
+Chi non fa parte del gruppo?
+
+304
+00:13:45,070 --> 00:13:46,740
+Cinque secondi...
+
+305
+00:13:46,790 --> 00:13:47,200
+via!
+
+306
+00:13:51,820 --> 00:13:54,050
+Ed ecco la risposta...
+
+307
+00:13:54,400 --> 00:13:56,760
+Polpo! È un mollusco, gli altri sono
+
+308
+00:13:56,760 --> 00:13:57,460
+crostacei.
+
+309
+00:13:57,460 --> 00:14:00,730
+E siamo arrivati alla fine della sfida!
+
+310
+00:14:00,840 --> 00:14:03,010
+Allora, quante ne avete indovinate?
+
+311
+00:14:03,180 --> 00:14:05,170
+Fino a venti: buon inizio!
+
+312
+00:14:05,240 --> 00:14:07,910
+Da ventuno a trentacinque: bravissimi!
+
+313
+00:14:08,080 --> 00:14:10,370
+Più di trentacinque: siete dei geni!
+
+314
+00:14:10,400 --> 00:14:12,360
+Scrivete il vostro punteggio nei commenti,
+
+315
+00:14:12,360 --> 00:14:14,520
+lasciate un like e condividete il quiz con
+
+316
+00:14:14,520 --> 00:14:16,770
+chi pensa di essere più bravo di voi!
+
+317
+00:14:16,980 --> 00:14:18,630
+Ci vediamo al prossimo quiz!
+

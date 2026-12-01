@@ -430,7 +430,7 @@ class Factory:
         return self.render("05_titolo.mp4", dur, vf, audio=a, logo=False, raggi=True, livelli=liv,
                            mascotte=None if liv else (G["masc_h"], yl + int(self.H*0.04)))
 
-    def livello(self, idx, nome, dur):
+    def livello(self, idx, nome, dur, frase=None):
         """Cartello di cambio livello, sul modello dei canali quiz piu' visti: tinta piena
         diversa per livello, la difficolta' in una parola enorme che entra con un rimbalzo,
         'LIVELLO N' sopra e le stelle di difficolta' che saltano dentro una alla volta."""
@@ -460,7 +460,7 @@ class Factory:
             p = pos(st, W // 2 + (k - 1) * int(d * 1.25), int(H*0.75))
             liv.append(self.anima(p, grafica.POP, f"stp{idx}_{k}") + (0.55 + 0.15*k,))
         self.capitoli.append((self.clock, nome))
-        v, vd = self.parla(voce.frase_livello(nome))
+        v, vd = self.parla(frase or voce.frase_livello(nome))
         if v: dur = max(dur, vd + 0.8)
         ev = [("livello", 0)] + [("tick", 0.55 + 0.15*k) for k in range(3)]
         a = self.suoni(f"a_lv{idx}", dur, ev + ([("voce:" + v, 0.3)] if v else []))
@@ -473,7 +473,7 @@ class Factory:
         t = self.c.get("tinte_sfondo") or [0]
         return t[idx % len(t)]
 
-    def domanda(self, idx, q, opzioni, dur):
+    def domanda(self, idx, q, opzioni, dur, frase=None):
         G, c, f = self.G, self.c, self.f
         vf = self.righe(f"qt{idx}", wrap(q, G["q_wrap"]), f["domanda"],
                         G["q_fs"], c["testo"], G["q_y"], G["q_lh"], bordo=3)
@@ -482,7 +482,7 @@ class Factory:
               for v in vf]
         # le card entrano una alla volta: piu' ritmo, l'occhio segue le opzioni
         entra = [0.35 + 0.18*i for i in range(len(opzioni))]
-        v, vd = self.parla(q)
+        v, vd = self.parla(frase or q)
         if v and self.R["barra"]:          # tempo di lettura = durata della frase, niente buchi
             dur = round(max(dur - self.barra_len, vd + 0.6) + self.barra_len, 2)
         liv = [self.png_badge(idx + 1) + (None,)]
@@ -504,7 +504,7 @@ class Factory:
         return self.render(f"10_q{idx:04d}.mp4", dur, vf, audio=a, barra=True, livelli=liv,
                            tinta=self.tinta(idx))
 
-    def risposta(self, idx, q, opzioni, giusta, dur, spiega=None):
+    def risposta(self, idx, q, opzioni, giusta, dur, spiega=None, frase=None):
         G, c, f = self.G, self.c, self.f
         vf  = self.righe(f"rt{idx}", wrap(q, G["q_wrap"]), f["domanda"],
                          int(G["q_fs"]*0.88), f"{c['testo']}@0.8", G["q_y"], G["q_lh"], bordo=3)
@@ -523,25 +523,26 @@ class Factory:
         cx = self.G["opt_x0"] + c_*(cw + gx) + cw//2; cy = self.G["opt_y0"] + r_*(ch + gy) + ch//2
         pat, w_, h_ = self.seq_coriandoli()
         liv.append((pat, cx - w_//2, cy - h_//2, 0.05))
-        v, vd = self.parla(voce.frase_risposta(opzioni, giusta))
+        v, vd = self.parla(frase or voce.frase_risposta(opzioni, giusta))
         if v: dur = max(dur, vd + 0.9)
         a = self.suoni(f"a_r{idx}", dur, [("giusta", 0)] + ([("voce:" + v, 0.35)] if v else []))
         return self.render(f"20_r{idx:04d}.mp4", dur, vf, audio=a, livelli=liv,
                            tinta=self.tinta(idx))
 
-    def outro(self, cta, brand, dur, frase=None):
+    def outro(self, cta, brand, dur, frase=None, nome="90_outro.mp4", basso=False):
         G, c, f = self.G, self.c, self.f
-        y = int(self.H*0.33)
+        # basso: testo sotto la mascotte, per titoli su due righe (schermata del punteggio)
+        y, riga, sotto = (0.44, 0.72, 0.77) if basso else (0.33, 0.62, 0.68)
         vf  = self.righe("octa", wrap(cta, G["tit_wrap"]), f["titolo"],
-                         int(G["tit_fs"]*0.9), c["testo"], y, int(G["tit_fs"]*1.05), bordo=5)
-        vf += [f"drawbox=x=0:y={int(self.H*0.62)}:w={self.W}"
+                         int(G["tit_fs"]*0.9), c["testo"], int(self.H*y), int(G["tit_fs"]*1.05), bordo=5)
+        vf += [f"drawbox=x=0:y={int(self.H*riga)}:w={self.W}"
                f":h={max(6,int(self.H*0.005))}:color={c['accento']}:t=fill"]
         vf += self.righe("obr", wrap(brand, G["tit_wrap"]+6), f["cta"],
-                         G["sub_fs"], c["accento"], int(self.H*0.68), int(G["sub_fs"]*1.1), bordo=3)
+                         G["sub_fs"], c["accento"], int(self.H*sotto), int(G["sub_fs"]*1.1), bordo=3)
         v, vd = self.parla(frase)
         if v: dur = max(dur, vd + 1.0)
         a = self.suoni("a_outro", dur, [("livello", 0)] + ([("voce:" + v, 0.3)] if v else []))
-        return self.render("90_outro.mp4", dur, vf, audio=a, logo=False,
+        return self.render(nome, dur, vf, audio=a, logo=False,
                            mascotte=(G["masc_h"], int(self.H*0.10)))
 
     def invito(self, cta, sotto, dur, frase=None, immagine=None):
@@ -671,16 +672,22 @@ def main():
         if i in cap:
             if yt and fac.R["transizione"]:
                 segs.append(fac.clip(f"06_tr{i}.mp4", "transizione", musica="attenua"))
-            segs.append(fac.livello(i, cap[i], t.get("livello", 2.5)))
+            segs.append(fac.livello(i, cap[i], t.get("livello", 2.5), voce.frase_livello_di(data, i, cap[i])))
         elif i == 0 and yt and fac.R["transizione"]:
             segs.append(fac.clip("06_tr0.mp4", "transizione", musica="attenua"))
         if i == 0 and not cap: fac.capitoli.append((0.0, "Inizio quiz"))
         if i % 10 == 0 or len(dom) <= 10:
             print(f"  domanda {i+1}/{len(dom)}", flush=True)
-        segs.append(fac.domanda(i, d["q"], d["opzioni"], t["domanda"]))
+        segs.append(fac.domanda(i, d["q"], d["opzioni"], t["domanda"], voce.frase_domanda_di(d)))
         segs.append(fac.risposta(i, d["q"], d["opzioni"], d["giusta"],
-                                 t["risposta"], d.get("spiegazione")))
+                                 t["risposta"], d.get("spiegazione"), voce.frase_risposta_di(d)))
     fine = fac.clock
+    if voce.frase_finale(data):
+        # punteggio e saluti detti dalla voce, prima dell'outro QDI coi video consigliati
+        fn = data.get("finale", {})
+        segs.append(fac.outro(fn.get("titolo", "QUANTE NE HAI INDOVINATE?"), fn.get("sotto", "SCRIVILO NEI COMMENTI!"),
+                              t["outro"] if not yt else 3.0, voce.frase_finale(data), nome="85_finale.mp4",
+                              basso=True))
     if yt and fac.R["outro"]:
         segs.append(fac.clip("90_outro.mp4", "outro"))
     elif data.get("cta_finale"):

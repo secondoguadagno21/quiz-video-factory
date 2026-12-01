@@ -1,0 +1,104 @@
+{
+  "titolo": "TI SFIDO: TROVA L'INTRUSO",
+  "sottotitolo": "5 DOMANDE DI LOGICA",
+  "_nota": "Short estratto da quiz/trova-intruso.json (domande [0, 4, 21, 34, 39]): rimanda al video lungo https://youtu.be/SI-L2CsJr3w",
+  "voce": {
+    "hook": "Ti sfido! Cinque gruppi di parole: trova l'intruso in ognuno!",
+    "cta": "Ti è piaciuto? Prova il quiz completo: quarantadue domande! Lo trovi qui sotto!",
+    "solo_registrate": true
+  },
+  "durata_intro": 2.5,
+  "cta_finale": "PROVA IL QUIZ COMPLETO!",
+  "cta_sotto": "42 DOMANDE - TOCCA IL LINK QUI SOTTO",
+  "durata_cta": 4.0,
+  "domande": [
+    {
+      "q": "Trova l'intruso!",
+      "opzioni": [
+        "Mela",
+        "Banana",
+        "Carota",
+        "Pera"
+      ],
+      "giusta": 2,
+      "spiegazione": "CAROTA - È UN ORTAGGIO, GLI ALTRI SONO FRUTTI",
+      "voce_domanda": "Mela, Banana, Carota, Pera. Chi è l'intruso? Avete cinque secondi!",
+      "voce_risposta": "L'intruso è... Carota! È un ortaggio, gli altri sono frutti."
+    },
+    {
+      "q": "Qual è quello diverso?",
+      "opzioni": [
+        "Roma",
+        "Italia",
+        "Parigi",
+        "Madrid"
+      ],
+      "giusta": 1,
+      "spiegazione": "ITALIA - È UNO STATO, LE ALTRE SONO CITTÀ",
+      "voce_domanda": "Roma, Italia, Parigi, Madrid. Qual è quello diverso? Avete cinque secondi!",
+      "voce_risposta": "L'intruso è... Italia! È uno Stato, le altre sono città. Fin qui tutto facile, vero?"
+    },
+    {
+      "q": "Chi è l'intruso?",
+      "opzioni": [
+        "Golf",
+        "Calcio",
+        "Rugby",
+        "Pallanuoto"
+      ],
+      "giusta": 0,
+      "spiegazione": "GOLF - NON È UNO SPORT DI SQUADRA",
+      "voce_domanda": "Golf, Calcio, Rugby, Pallanuoto. Chi non fa parte del gruppo? Cinque secondi... via!",
+      "voce_risposta": "Ed ecco la risposta... Golf! Non è uno sport di squadra."
+    },
+    {
+      "q": "Qual è quello diverso?",
+      "opzioni": [
+        "Gioconda",
+        "Ultima Cena",
+        "Dama con l'ermellino",
+        "Nascita di Venere"
+      ],
+      "giusta": 3,
+      "spiegazione": "NASCITA DI VENERE - È DI BOTTICELLI, LE ALTRE DI LEONARDO",
+      "voce_domanda": "Gioconda, Ultima Cena, Dama con l'ermellino, Nascita di Venere. Qual è quello diverso? Pensateci bene!",
+      "voce_risposta": "Era... Nascita di Venere! È di Botticelli, le altre sono di Leonardo."
+    },
+    {
+      "q": "Qual è quello diverso?",
+      "opzioni": [
+        "Danubio",
+        "Reno",
+        "Volga",
+        "Nilo"
+      ],
+      "giusta": 3,
+      "spiegazione": "NILO - NON SCORRE IN EUROPA",
+      "voce_domanda": "Danubio, Reno, Volga, Nilo. Qual è quello diverso? Il tempo parte adesso!",
+      "voce_risposta": "La risposta giusta è... Nilo! Non scorre in Europa!"
+    }
+  ],
+  "youtube": {
+    "titolo": "Trova l'intruso in 5 secondi: ci riesci? ⏱️ Quiz di logica #trovalintruso #quiz #shorts",
+    "descrizione": "Hai 5 secondi per ogni gruppo: trova la parola che non c'entra! Quanti ne hai indovinati? 💬\n\n▶ Prova il quiz completo con 42 domande in 3 livelli: https://youtu.be/SI-L2CsJr3w\n\nQuiz di logica di Quiz Divertenti Italia: iscriviti per un quiz nuovo ogni settimana!",
+    "tag": [
+      "trova l'intruso",
+      "quiz trova l'intruso",
+      "trova l'intruso difficile",
+      "quiz di logica",
+      "giochi di logica",
+      "test di intelligenza",
+      "indovinelli",
+      "quiz italiano",
+      "quiz",
+      "shorts",
+      "quiz shorts",
+      "allena la mente"
+    ],
+    "categoria": 24,
+    "video_lungo": "https://youtu.be/SI-L2CsJr3w"
+  },
+  "cta_immagine": "out/trova-intruso-miniatura-b.jpg",
+  "emoji_intro": "assets/brand/emoji3d/1f60e.png",
+  "emoji_testo": "FACILE?"
+}

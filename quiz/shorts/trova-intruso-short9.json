@@ -1,0 +1,104 @@
+{
+  "titolo": "SOLO I GENI LI TROVANO TUTTI",
+  "sottotitolo": "SOLO I GENI CI RIESCONO",
+  "_nota": "Short estratto da quiz/trova-intruso.json (domande [8, 12, 13, 17, 31]): rimanda al video lungo https://youtu.be/SI-L2CsJr3w",
+  "voce": {
+    "hook": "Se trovi tutti e cinque gli intrusi, sei un vero genio!",
+    "cta": "Ti è piaciuto? Prova il quiz completo: quarantadue domande! Lo trovi qui sotto!",
+    "solo_registrate": true
+  },
+  "durata_intro": 2.5,
+  "cta_finale": "PROVA IL QUIZ COMPLETO!",
+  "cta_sotto": "42 DOMANDE - TOCCA IL LINK QUI SOTTO",
+  "durata_cta": 4.0,
+  "domande": [
+    {
+      "q": "Chi non fa parte del gruppo?",
+      "opzioni": [
+        "Squalo",
+        "Tonno",
+        "Pesce rosso",
+        "Mucca"
+      ],
+      "giusta": 3,
+      "spiegazione": "MUCCA - NON VIVE NELL'ACQUA",
+      "voce_domanda": "Squalo, Tonno, Pesce rosso, Mucca. Quale non c'entra? Avete cinque secondi!",
+      "voce_risposta": "L'intruso è... Mucca! Non vive nell'acqua!"
+    },
+    {
+      "q": "Quale non c'entra?",
+      "opzioni": [
+        "Frigorifero",
+        "Treno",
+        "Aereo",
+        "Autobus"
+      ],
+      "giusta": 0,
+      "spiegazione": "FRIGORIFERO - NON È UN MEZZO DI TRASPORTO",
+      "voce_domanda": "Frigorifero, Treno, Aereo, Autobus. Trovate l'intruso! Avete cinque secondi!",
+      "voce_risposta": "L'intruso è... Frigorifero! Non è un mezzo di trasporto!"
+    },
+    {
+      "q": "Chi non fa parte del gruppo?",
+      "opzioni": [
+        "Rosa",
+        "Tulipano",
+        "Margherita",
+        "Quercia"
+      ],
+      "giusta": 3,
+      "spiegazione": "QUERCIA - È UN ALBERO, GLI ALTRI SONO FIORI",
+      "voce_domanda": "Rosa, Tulipano, Margherita, Quercia. Quale non c'entra? Cinque secondi... via!",
+      "voce_risposta": "Ed ecco la risposta... Quercia! È un albero, gli altri sono fiori."
+    },
+    {
+      "q": "Quale non c'entra?",
+      "opzioni": [
+        "Balena",
+        "Delfino",
+        "Squalo",
+        "Foca"
+      ],
+      "giusta": 2,
+      "spiegazione": "SQUALO - È UN PESCE, GLI ALTRI SONO MAMMIFERI",
+      "voce_domanda": "Balena, Delfino, Squalo, Foca. Trovate l'intruso! Cinque secondi... via!",
+      "voce_risposta": "Ed ecco la risposta... Squalo! È un pesce, gli altri sono mammiferi."
+    },
+    {
+      "q": "Chi è l'intruso?",
+      "opzioni": [
+        "Canberra",
+        "Sydney",
+        "Ottawa",
+        "Brasilia"
+      ],
+      "giusta": 1,
+      "spiegazione": "SYDNEY - NON È UNA CAPITALE",
+      "voce_domanda": "Canberra, Sydney, Ottawa, Brasilia. Chi non fa parte del gruppo? Il tempo parte adesso!",
+      "voce_risposta": "La risposta giusta è... Sydney! Non è una capitale! La capitale dell'Australia è Canberra."
+    }
+  ],
+  "youtube": {
+    "titolo": "Allena la mente: trova l'intruso! 🧠 Quiz italiano #trovalintruso #quiz #shorts",
+    "descrizione": "Un minuto per allenare la mente: trova l'intruso in ogni gruppo! Quanti ne hai presi? 🧠\n\n▶ Prova il quiz completo con 42 domande in 3 livelli: https://youtu.be/SI-L2CsJr3w\n\nQuiz di logica di Quiz Divertenti Italia: iscriviti per un quiz nuovo ogni settimana!",
+    "tag": [
+      "trova l'intruso",
+      "quiz trova l'intruso",
+      "trova l'intruso difficile",
+      "quiz di logica",
+      "giochi di logica",
+      "test di intelligenza",
+      "indovinelli",
+      "quiz italiano",
+      "quiz",
+      "shorts",
+      "quiz shorts",
+      "allena la mente"
+    ],
+    "categoria": 24,
+    "video_lungo": "https://youtu.be/SI-L2CsJr3w"
+  },
+  "cta_immagine": "out/trova-intruso-miniatura-b.jpg",
+  "emoji_intro": "assets/brand/emoji3d/1f921.png",
+  "emoji_testo": "MI SENTO STUPIDO!"
+}
