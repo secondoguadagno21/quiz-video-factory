@@ -46,8 +46,14 @@ Valgono per OGNI video e OGNI sessione. Non si derogano senza un ordine esplicit
   canale). E "Ritratto" (stile GK Smart Point): fondo scuro, 4 righe di testo enorme
   multicolore a sinistra, ritratto espressivo in cornice a destra (niente bandierina), scelto per tema da
   `assets/personaggi/ritratti/<tema>-<posa>.png`.
-  Mai solo testo su fondo piatto; mai foto di persone reali o personaggi protetti da
-  copyright.
+  Mai solo testo su fondo piatto.
+- **Personaggi, film e famosi (decisione di Secondo, 01/12/2026)**: nei quiz di riconoscimento
+  ("Indovina il personaggio dalla voce/dalle emoji/dalla scena") si usano le immagini dei
+  personaggi originali, rielaborate nello stile QDI (cornice, sfondo, effetti), e brevi spezzoni
+  audio originali (voce del personaggio, pochi secondi) come riferimento del gioco. Spezzoni il più
+  corti possibile e sempre dentro la grafica del quiz, mai scene lunghe. Mai riusare il montaggio
+  di altri canali. Rischio noto e accettato: Content ID può reclamare i guadagni di quel video.
+  Dove trovare voci e scene: `FONTI-CLIP.md`.
 - Font solo statici: Anton (titoli/domande), Bebas Neue (opzioni/CTA).
 - Il formato reel (9:16) usa barra, logo, mascotte, sfondi ed effetti QDI; le clip
   intro/CTA/outro sono 16:9 e restano solo nel formato YouTube.

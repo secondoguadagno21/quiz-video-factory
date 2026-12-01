@@ -60,5 +60,8 @@ un tecnico e lavora su Windows.
   (un brano diverso per short, così la rotazione dei lunghi non si sposta).
 - Programmali **uno al giorno alle 18:00** con `--programma`, mai tutti insieme.
 
+## Fonti per voci e scene di film
+Siti segnalati da David in `FONTI-CLIP.md` (Yarn, PlayPhrase in italiano, clip.cafe, Giphy, BoxOfficeAnimationITALIANO).
+
 ## Prossimo lavoro in programma
 `PIANO-trova-intruso-figure.md`: "Trova l'intruso" con le figure (griglie di emoji), Edizione Natale.
