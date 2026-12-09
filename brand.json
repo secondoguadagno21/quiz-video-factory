@@ -19,7 +19,13 @@
     "countdown": "0xFFD24A",
     "testo": "0xFFFFFF",
     "barra_traccia": "0x0E2A7A",
-    "tinte_sfondo": [0, 45, 95, 150, -35]
+    "tinte_sfondo": [
+      0,
+      45,
+      95,
+      150,
+      -35
+    ]
   },
   "font": {
     "titolo": "assets/fonts/Anton-Regular.ttf",
@@ -100,5 +106,92 @@
     "modello": "gemini-2.5-flash-preview-tts",
     "voce": "Leda",
     "stile": "Leggi in italiano con la voce di una ragazza giovane: squillante, allegra, pimpante e dinamica, ritmo vivace da presentatrice di quiz televisivo"
+  },
+  "iscriviti_link": "https://bit.ly/quizdivertentiita",
+  "playlist": {
+    "top": [
+      "🏆 TOP QUIZ ITALIA - I Nostri Migliori Quiz",
+      "PLEqlmtN68W2gnXpr6owSP_A9-gG6i-bNa"
+    ],
+    "hai_mai": [
+      "🎉 Quiz Hai Mai e Challenge Divertenti",
+      "PLEqlmtN68W2iEYt3OAufsjKnPVAw4VAUj"
+    ],
+    "cultura": [
+      "🎓 Quiz Cultura Generale Difficile",
+      "PLEqlmtN68W2hHFnVjnol26a-6b0jWgyEQ"
+    ],
+    "cibo": [
+      "🍕 Quiz Cibo e cosa sceglieresti",
+      "PLEqlmtN68W2ho1qte7_H7eny5oCh6ko4I"
+    ],
+    "film": [
+      "🎬 Quiz Anime e Film - Solo per Esperti",
+      "PLEqlmtN68W2jyuBx83OGNJOHntDxpGUoY"
+    ],
+    "bandiere": [
+      "🌍 Quiz Bandiere del Mondo - 195 Paesi",
+      "PLEqlmtN68W2h8iJrqylFtIwm0lTYMRhFa"
+    ],
+    "logica": [
+      "🧮 Quiz Matematica e Logica - Allena la Mente",
+      "PLEqlmtN68W2jeSp-H_IjPP2AECBgs1EtO"
+    ],
+    "divertenti": [
+      "🤪 Quiz Divertenti e Interattivi",
+      "PLEqlmtN68W2gUUVknIWz6vysPMKboelyB"
+    ],
+    "grammatica": [
+      "📚 Quiz Grammatica Italiana - Test Linguistici",
+      "PLEqlmtN68W2hfnaJI_5Qg7R0LUoVHzv2f"
+    ]
+  },
+  "playlist_per_tema": {
+    "_nota": "tema del quiz (youtube.tema) -> playlist consigliate in descrizione; il video entra nella PRIMA",
+    "cultura": [
+      "cultura",
+      "divertenti",
+      "top"
+    ],
+    "hai_mai": [
+      "hai_mai",
+      "divertenti",
+      "top"
+    ],
+    "loghi": [
+      "cultura",
+      "divertenti",
+      "top"
+    ],
+    "bandiere": [
+      "bandiere",
+      "cultura",
+      "top"
+    ],
+    "cibo": [
+      "cibo",
+      "divertenti",
+      "top"
+    ],
+    "film": [
+      "film",
+      "cultura",
+      "top"
+    ],
+    "logica": [
+      "logica",
+      "cultura",
+      "top"
+    ],
+    "grammatica": [
+      "grammatica",
+      "cultura",
+      "top"
+    ],
+    "divertenti": [
+      "divertenti",
+      "hai_mai",
+      "top"
+    ]
   }
 }

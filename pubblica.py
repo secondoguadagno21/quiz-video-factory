@@ -45,13 +45,48 @@ def capitoli(quiz, brand, formato="youtube", timeline=None):
     return "\n".join(righe)
 
 
+def playlist_del_tema(brand, tema):
+    """[(nome, id)] delle playlist consigliate per il tema; la prima e' quella del video."""
+    chiavi = brand.get("playlist_per_tema", {}).get(tema or "cultura", [])
+    return [tuple(brand["playlist"][k]) for k in chiavi if k in brand.get("playlist", {})]
+
+
+def quiz_simili(quiz, tema, quanti=2):
+    """Ultimi video lunghi pubblicati (stesso tema se indicato), esclusi gli short e questo quiz."""
+    if not os.path.exists(REGISTRO): return []
+    reg = [v for v in json.load(open(REGISTRO, encoding="utf-8"))
+           if "short" not in v["quiz"] and v.get("uscita") != "private" and v.get("titolo") not in (quiz.get("titolo"), quiz.get("youtube", {}).get("titolo"))]
+    if tema: reg = [v for v in reg if v.get("tema", tema) == tema] or reg
+    return [(v["titolo"], v["url"]) for v in reg[-quanti:][::-1]]
+
+
+def in_playlist(video_id, playlist_id, token):
+    rq = richiesta("https://www.googleapis.com/youtube/v3/playlistItems?part=snippet", token,
+                   json.dumps({"snippet": {"playlistId": playlist_id, "resourceId": {
+                       "kind": "youtube#video", "videoId": video_id}}}).encode(), "POST",
+                   {"Content-Type": "application/json"})
+    try:
+        urllib.request.urlopen(rq, timeout=60); return True
+    except urllib.error.HTTPError as e:
+        print("  playlist NON aggiornata: " + e.read().decode()[:200]); return False
+
+
 def metadati(quiz, brand, timeline=None):
     yt = quiz.get("youtube", {})
     titolo = (yt.get("titolo") or quiz["titolo"]).strip()
     if len(titolo) > 100: sys.exit(f"Titolo troppo lungo ({len(titolo)}/100): {titolo}")
     parti = [yt.get("descrizione", "").strip()]
     cap = capitoli(quiz, brand, timeline=timeline)
-    if cap: parti.append(cap)
+    if cap: parti.append("⏱️ CAPITOLI:\n" + cap)
+    # modello "SEO 2BIS QDI" (corso La Mucca Rossa): iscriviti, quiz simili, playlist, domanda
+    if brand.get("iscriviti_link"):
+        parti.append(f"🔔 ISCRIVITI per nuovi super quiz ogni settimana: {brand['iscriviti_link']}")
+    simili = quiz_simili(quiz, yt.get("tema"))
+    if simili: parti.append("🔥 QUIZ SIMILI:\n" + "\n".join(f"▶️ {t}: {u}" for t, u in simili))
+    pl = playlist_del_tema(brand, yt.get("tema"))
+    if pl: parti.append("📂 PLAYLIST CONSIGLIATE:\n" + "\n".join(
+        f"{n}: https://www.youtube.com/playlist?list={i}" for n, i in pl))
+    parti.append("💬 " + (yt.get("commento_cta") or "Quante ne hai indovinate? Scrivi il tuo punteggio nei commenti!"))
     if brand.get("descrizione_footer"): parti.append(brand["descrizione_footer"].strip())
     if brand.get("hashtag"): parti.append(brand["hashtag"])
     desc = "\n\n".join(p for p in parti if p)
@@ -232,7 +267,10 @@ def main(argv=None):
         print("  ATTENZIONE: YouTube l'ha tenuto PRIVATO. Succede finche' il progetto Google\n"
               "  non supera la verifica API (audit). Rendilo pubblico a mano da YouTube Studio.")
     if os.path.exists(img): miniatura(vid, img, token) and print("  miniatura caricata")
-    registra(dict(quiz=os.path.basename(a.quiz), id=vid, url=url, titolo=meta["title"],
+    tema = quiz.get("youtube", {}).get("tema")
+    pl = playlist_del_tema(brand, tema)
+    if pl and in_playlist(vid, pl[0][1], token): print(f"  aggiunto alla playlist {pl[0][0]}")
+    registra(dict(quiz=os.path.basename(a.quiz), id=vid, url=url, titolo=meta["title"], tema=tema,
                   uscita=status.get("publishAt") or status["privacyStatus"],
                   quando=datetime.date.today().isoformat()))
     return url

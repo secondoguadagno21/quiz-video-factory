@@ -111,3 +111,22 @@ Valgono per OGNI video e OGNI sessione. Non si derogano senza un ordine esplicit
   **programmato** (`--programma`). Mai `--pubblico` senza ordine esplicito.
 - Categoria 24 (Intrattenimento), lingua it, non per bambini.
 - Ogni caricamento finisce in `pubblicati.json`; non si ricarica due volte lo stesso quiz.
+- **Descrizione (modello "SEO 2BIS QDI" del corso La Mucca Rossa, automatico in `pubblica.py`)**:
+  gancio con la parola chiave (2 righe, è `youtube.descrizione`) → ⏱️ CAPITOLI → 🔔 ISCRIVITI
+  (`brand.json` → `iscriviti_link`) → 🔥 QUIZ SIMILI (ultimi 2 lunghi da `pubblicati.json`) →
+  📂 PLAYLIST CONSIGLIATE → 💬 domanda per i commenti (`youtube.commento_cta`) → piè di pagina e hashtag.
+- **Tema**: ogni quiz ha `youtube.tema` (cultura, hai_mai, loghi, bandiere, cibo, film, logica,
+  grammatica, divertenti). Sceglie le 3 playlist consigliate (`brand.json` → `playlist_per_tema`)
+  e il video entra da solo nella prima.
+- **Parole chiave**: 2-3 principali, sempre le stesse in titolo, gancio della voce, descrizione e
+  primi tag; al massimo 5 a coda lunga; il nome del canale fra i tag. Niente divagazioni.
+- A mano in Studio (l'API non può): schermata finale, monetizzazione (questionario: "Nessuno dei
+  contenuti precedenti"), video correlato degli short.
+- Dopo 48-72 ore: percentuale di clic sotto il 3-4% → nuova copertina o titolo, al massimo 2-3 tentativi.
+
+## Idee di formato dal corso (da provare)
+- **"Cosa preferisci?"**: due immagini, il pubblico sceglie. Kira presenta ogni sfida con una battuta
+  di massimo 7 secondi ("Mangeresti più volentieri X o Y?") e passa alla successiva. Poco montaggio,
+  adatto anche agli short.
+- Quiz a tabella: numero, difficoltà, domanda, 4 risposte, giusta, spiegazione di massimo 30 parole
+  (la spiegazione può diventare il testo della risposta letta da Kira).
