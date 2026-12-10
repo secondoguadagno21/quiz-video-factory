@@ -13,7 +13,7 @@ Valgono per OGNI video e OGNI sessione. Non si derogano senza un ordine esplicit
   **gancio di Kira col titolo del quiz e la mascotte (primi 7 secondi, niente saluti)** → intro QDI →
   transizione QDI → cartello "LIVELLO N" → domande → **al 55% Kira chiede "quante ne hai indovinate
   finora? scrivilo nei commenti"** → CTA "Ti sta piacendo?" **al cambio livello più vicino ai 3/4** →
-  … → finale secco (punteggio, niente "in conclusione") → outro QDI (schermata finale con 2 riquadri video, 15 s).
+  … → finale secco (punteggio, niente "in conclusione") → outro QDI (schermata finale con 2 riquadri video, **10 s**: accorciata il 10/12/2026 come dice il corso; originale in `assets/brand/outro-originale-15s.mp4`).
 - **Barra del tempo ufficiale** (`assets/brand/barra.mov`, numeri 5→1 e faccina QDI)
   negli ultimi 5 secondi di ogni domanda. Sostituisce il countdown numerico: non si
   toglie, non si sposta, non si ricolora.

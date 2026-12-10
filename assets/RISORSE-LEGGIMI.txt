@@ -13,7 +13,7 @@ brand\  grafiche ufficiali QDI (1920x1080)
   cta-iscriviti.mp4 ... GRAFICA QDI\cta.mp4 (4 s, "Ti sta piacendo?")
   cta-iscriviti-lunga.mp4  CLIP PRONTE\cta iscriviti al canale.mp4 (14,5 s)
   cta-iscriviti-notifiche.mp4  CTA SUBSCRIBE.mp4 (9 s)
-  outro.mp4 ........... GRAFICA QDI\outro.mp4 (15 s)
+  outro.mp4 ........... GRAFICA QDI\outro.mp4 accorciata a 10 s (originale 15 s: outro-originale-15s.mp4)
   emoji3d\ ............ emoji 3D per le domande
 
 cta\    call to action generiche (da RISORSE COMUNI\Call to action)
