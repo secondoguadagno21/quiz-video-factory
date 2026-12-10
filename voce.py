@@ -175,7 +175,20 @@ def frase_hook(quiz):
     v = quiz.get("voce", {})
     if "hook" in v: return v["hook"]
     return (v.get("hook") or
-            f"{quiz['titolo']} {quiz.get('sottotitolo', '')}. Tieni il conto e scrivi il punteggio nei commenti. Via!")
+            f"{quiz['titolo']} {quiz.get('sottotitolo', '')}. Tieni il conto, perché l'ultima domanda è la più difficile di tutte. Via!")
+
+
+def indice_meta(n):
+    """Domanda prima della quale Kira chiede il punteggio parziale (55% del video, corso Mucca Rossa).
+    Solo nei video lunghi: negli short (meno di 20 domande) niente."""
+    return round(n * 0.55) if n >= 20 else -1
+
+
+def frase_meta(quiz):
+    v = quiz.get("voce", {})
+    if "meta" in v: return v["meta"]
+    if len(quiz.get("domande", [])) < 20: return None
+    return "Siamo a metà! Quante ne hai indovinate finora? Scrivilo subito nei commenti, e vediamo se tieni fino all'ultima."
 
 
 def frase_livello(nome):
@@ -218,7 +231,9 @@ def copione(quiz):
     """Tutte le frasi, nell'ordine in cui le dice il video."""
     cap = {i: nome for i, nome in quiz.get("capitoli") or []}
     righe = [frase_hook(quiz)]
+    meta = indice_meta(len(quiz["domande"]))
     for i, d in enumerate(quiz["domande"]):
+        if i == meta and frase_meta(quiz): righe.append(frase_meta(quiz))
         if i in cap: righe.append(frase_livello_di(quiz, i, cap[i]))
         righe += [frase_domanda_di(d), frase_risposta_di(d)]
     righe += [frase_finale(quiz), frase_cta(quiz)]

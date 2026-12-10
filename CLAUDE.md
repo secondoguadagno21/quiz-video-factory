@@ -9,9 +9,11 @@ Valgono per OGNI video e OGNI sessione. Non si derogano senza un ordine esplicit
 - Le grafiche ufficiali stanno in `assets/` (elenco in `assets/RISORSE-LEGGIMI.txt`) e
   sono collegate al motore da `brand.json` → `"risorse"`. Hanno SEMPRE la precedenza
   sulle versioni generate; il motore usa le generate solo se un file manca.
-- Struttura YouTube: intro QDI → titolo del quiz con mascotte → transizione QDI →
-  cartello "LIVELLO N" → domande → CTA "Ti sta piacendo?" (al cambio del livello 2) →
-  … → outro QDI (schermata finale con 2 riquadri video, 15 s).
+- Struttura YouTube (schema del corso La Mucca Rossa, ordine di Secondo del 10/12/2026):
+  **gancio di Kira col titolo del quiz e la mascotte (primi 7 secondi, niente saluti)** → intro QDI →
+  transizione QDI → cartello "LIVELLO N" → domande → **al 55% Kira chiede "quante ne hai indovinate
+  finora? scrivilo nei commenti"** → CTA "Ti sta piacendo?" **al cambio livello più vicino ai 3/4** →
+  … → finale secco (punteggio, niente "in conclusione") → outro QDI (schermata finale con 2 riquadri video, 15 s).
 - **Barra del tempo ufficiale** (`assets/brand/barra.mov`, numeri 5→1 e faccina QDI)
   negli ultimi 5 secondi di ogni domanda. Sostituisce il countdown numerico: non si
   toglie, non si sposta, non si ricolora.
@@ -80,8 +82,29 @@ Valgono per OGNI video e OGNI sessione. Non si derogano senza un ordine esplicit
   hanno il loro audio. Mai musica coperta da copyright.
 - Consegna: stereo 44,1 kHz, −14 LUFS.
 
+## Calendario e approvazione (decisi da Secondo il 10/12/2026)
+- **3 quiz lunghi a settimana: lunedì 18:00, giovedì 18:00, sabato 16:00.** Scelti dall'analisi dei
+  concorrenti (`notizie-video-factory/scripts/concorrenti.py`, 10/12/2026): i video andati meglio escono
+  di sabato e giovedì, verso le 16-18, e durano 10-15 minuti.
+- Il giorno prima, la preparazione automatica fa tutto fino al video finito e manda a Secondo
+  **"Video pronto per essere caricato: controllalo"**. **Niente caricamento senza il suo ok.** Se chiede
+  correzioni si corregge e si rimanda; con l'ok: `python pubblica.py quiz/x.json --programma "AAAA-MM-GG HH:MM"`.
+  Quando la qualità sarà stabile, Secondo deciderà se passare alla pubblicazione automatica.
+- Catena: tema → `quiz/<nome>.json` (circa 50 domande verificate, 3 livelli) →
+  `python importa_voce.py quiz/<nome>.json --gemini --trascrivi` (voce Kira in 3-4 richieste, frasi
+  allineate con la trascrizione sul PC) → `python fabbrica.py quiz/<nome>.json --solo-video` (video + copertine).
+- **Temi dai numeri**: prima di scegliere, `python scripts/viralita.py --nicchia quiz` e il rapporto
+  concorrenti in `notizie-video-factory/viralita/`. Formati che hanno fatto il botto su canali piccoli:
+  "Quanto ne sai davvero? 50 domande", "Preferiresti…? 50 scelte", "Indovina il logo in 3 secondi",
+  "50 domande per veri esperti", "L'esame di quinta elementare del 1960: tu lo passeresti?",
+  "Sei italiano? Allora devi sapere queste 50 risposte". Parole forti nei titoli: indovina, 50 domande,
+  quanto ne sai, in 3 secondi, solo i veri esperti, riesci, davvero, sfida.
+- **Gancio** (`"voce": {"hook"}`): niente "Benvenuto"; subito la sfida con la parola chiave e l'annuncio
+  che l'ultima domanda è la più difficile (es. "Solo il 3% risponde a tutte e 50 queste domande di
+  cultura generale. E l'ultima è la più difficile. Via!").
+
 ## Contenuto
-- Formato YouTube di riferimento: 10–12 minuti, ~45 domande, 3 livelli di difficoltà
+- Formato YouTube di riferimento: 10–15 minuti, ~50 domande, 3 livelli di difficoltà
   crescente, capitoli in descrizione (vedi `ANALISI-RIFERIMENTI.md`).
 - Ogni risposta va verificata: niente domande ambigue o con risposte contestabili.
 - Risposte giuste distribuite tra A, B, C, D (mai prevedibili).

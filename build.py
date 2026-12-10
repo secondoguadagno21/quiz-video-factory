@@ -660,13 +660,22 @@ def main():
     # dove cadono i cambi livello (indice domanda -> nome)
     cap = {int(i): n for i, n in data.get("capitoli", [])} if len(data.get("capitoli", [])) > 1 else {}
     if cap: cap = {i: n for i, n in cap.items() if i < len(dom)}
-    cta_dopo = sorted(cap)[1] if len(cap) > 1 else (len(dom)//2 if yt and len(dom) >= 10 else -1)
+    # corso Mucca Rossa: domanda per i commenti al 55%, invito a iscriversi ai 3/4
+    # (sul cambio livello più vicino, se ci sono livelli)
+    meta_i = voce.indice_meta(len(dom)) if yt else -1
+    tre_q = round(len(dom) * 0.75)
+    cta_dopo = (min(cap, key=lambda k: abs(k - tre_q)) if cap else tre_q) if yt and len(dom) >= 10 else -1
+    if cta_dopo == meta_i: meta_i -= 1
 
     t0 = time.time(); segs = []
-    if yt and fac.R["intro"]: segs.append(fac.clip("00_intro.mp4", "intro"))
+    # prima il gancio di Kira (primi 7 secondi), poi la sigla: corso Mucca Rossa
     segs.append(fac.intro(data["titolo"], data.get("sottotitolo", ""), data.get("durata_intro", t["intro"]),
                           voce.frase_hook(data), data.get("emoji_intro"), data.get("emoji_testo")))
+    if yt and fac.R["intro"]: segs.append(fac.clip("00_intro.mp4", "intro"))
     for i, d in enumerate(dom):
+        if i == meta_i and voce.frase_meta(data):
+            segs.append(fac.outro("QUANTE NE HAI INDOVINATE FINORA?", "SCRIVILO NEI COMMENTI!", 3.0,
+                                  voce.frase_meta(data), nome=f"07_meta{i}.mp4", basso=True))
         if i == cta_dopo and yt and fac.R["cta"]:
             segs.append(fac.clip(f"06_cta{i}.mp4", "cta"))
         if i in cap:
