@@ -93,6 +93,7 @@ Valgono per OGNI video e OGNI sessione. Non si derogano senza un ordine esplicit
 - Catena: tema → `quiz/<nome>.json` (circa 50 domande verificate, 3 livelli) →
   `python importa_voce.py quiz/<nome>.json --gemini --trascrivi` (voce Kira in 3-4 richieste, frasi
   allineate con la trascrizione sul PC) → `python fabbrica.py quiz/<nome>.json --solo-video` (video + copertine).
+- **Tema dal piano della settimana**: se esiste `C:\Users\Admin\Desktop\VIDEO AI\notizie-video-factory\piani\<lunedì della settimana>.md`, il tema e il titolo del quiz sono quelli scritti lì per quell'uscita (sezione 4). Si cambia solo se nel frattempo è uscito qualcosa di molto più forte, spiegandolo a Secondo.
 - **Temi dai numeri**: prima di scegliere, `python scripts/viralita.py --nicchia quiz` e il rapporto
   concorrenti in `notizie-video-factory/viralita/`. Formati che hanno fatto il botto su canali piccoli:
   "Quanto ne sai davvero? 50 domande", "Preferiresti…? 50 scelte", "Indovina il logo in 3 secondi",
