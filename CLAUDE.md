@@ -49,6 +49,11 @@ Valgono per OGNI video e OGNI sessione. Non si derogano senza un ordine esplicit
   multicolore a sinistra, ritratto espressivo in cornice a destra (niente bandierina), scelto per tema da
   `assets/personaggi/ritratti/<tema>-<posa>.png`.
   Mai solo testo su fondo piatto.
+- **Analisi miniature (10/12/2026)**: le copertine dei quiz che crescono **mostrano il gioco** (griglia con
+  l'intruso, due immagini con VS, classifica TOP 10, griglia di personaggi), con un numero grande e al massimo
+  4-5 parole. La nostra copertina migliore è il modello B "Anteprima" con una domanda vera. Quindi: preferire
+  B e i modelli che mostrano il contenuto; la sfida generica ("Se ne fai 30 sei un genio") solo insieme al
+  tema scritto grande. Confronto settimanale: `notizie-video-factory/scripts/miniature.py --nicchia quiz --quiz --min-minuti 4`.
 - **Personaggi, film e famosi (decisione di Secondo, 01/12/2026)**: nei quiz di riconoscimento
   ("Indovina il personaggio dalla voce/dalle emoji/dalla scena") si usano le immagini dei
   personaggi originali, rielaborate nello stile QDI (cornice, sfondo, effetti), e brevi spezzoni
