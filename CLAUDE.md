@@ -130,6 +130,25 @@ Valgono per OGNI video e OGNI sessione. Non si derogano senza un ordine esplicit
   solo il titolo, dicendo la verità su com'è andato, e chiedere perché e varianti con lo stesso schema.
 - **Regola dei 33 video**: un formato o un canale si giudica dopo circa 33 video lunghi, non prima.
 
+## Dalle lezioni del corso La Mucca Rossa (studiate il 10/12/2026)
+- **Durata e pubblicità**: sopra gli 8 minuti si possono mettere le pubblicità a metà video. Una ogni 3 minuti
+  circa, nelle pause fra un blocco di domande e l'altro (mai durante il countdown). Si impostano in Studio.
+- **Niente saluti all'inizio**: Kira parte subito con la sfida ("Solo il 3% indovina tutte e 20...") nei primi
+  7 secondi. Logo o sigla, se ci sono, solo dopo il gancio.
+- **Gancio di attesa**: annunciare all'inizio che l'ultima domanda è la più difficile, per tenere fino alla fine.
+- **Domanda per i commenti verso metà** ("scrivi quante ne hai indovinate finora"), invito principale a
+  iscriversi verso i 3/4.
+- **Finale secco**: niente "in conclusione" o saluti lunghi. Ultima risposta, punteggio, poi schermata finale di
+  7-10 secondi con iscriviti + **un solo** quiz consigliato.
+- **Parole chiave dette dalla voce** (YouTube usa i sottotitoli automatici per capire il tema): Kira nomina il
+  tema con le parole del titolo ("quiz di cultura generale", "indovina la bandiera").
+- **Scegliere i temi coi numeri**: vidIQ / ricerca YouTube sui quiz italiani, prendere i video con più
+  visualizzazioni per ora e meno giorni; se i migliori hanno poche migliaia di visualizzazioni, il tema non ha mercato.
+- **Rimettere in vita un quiz spento**: dopo 7-14 giorni con pochi clic, nuovo titolo e copertina.
+- **Shorts su un canale separato** che rimanda ai quiz lunghi: non mischiarli sullo stesso canale.
+- Guadagno medio della nicchia quiz: 1-3 dollari ogni 1.000 visualizzazioni, fra i più bassi. Conta il volume
+  e la durata lunga.
+
 ## Idee di formato dal corso (da provare)
 - **"Cosa preferisci?"**: due immagini, il pubblico sceglie. Kira presenta ogni sfida con una battuta
   di massimo 7 secondi ("Mangeresti più volentieri X o Y?") e passa alla successiva. Poco montaggio,
