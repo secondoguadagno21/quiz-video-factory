@@ -123,6 +123,12 @@ Valgono per OGNI video e OGNI sessione. Non si derogano senza un ordine esplicit
 - A mano in Studio (l'API non può): schermata finale, monetizzazione (questionario: "Nessuno dei
   contenuti precedenti"), video correlato degli short.
 - Dopo 48-72 ore: percentuale di clic sotto il 3-4% → nuova copertina o titolo, al massimo 2-3 tentativi.
+- **Doppiaggio automatico SPENTO** (Studio → Impostazioni → Impostazioni predefinite caricamento → Avanzate):
+  le domande scritte a schermo sono in italiano, un video doppiato all'estero non si capisce e affossa il canale.
+- **Seguire i numeri** (liveclass Mucca Rossa 19/11/2025): ogni settimana guardare i quiz più visti, capire cosa
+  si ripete (tema, parole del titolo, copertina) e farne altri uguali finché rendono. Analisi dei titoli: all'IA
+  solo il titolo, dicendo la verità su com'è andato, e chiedere perché e varianti con lo stesso schema.
+- **Regola dei 33 video**: un formato o un canale si giudica dopo circa 33 video lunghi, non prima.
 
 ## Idee di formato dal corso (da provare)
 - **"Cosa preferisci?"**: due immagini, il pubblico sceglie. Kira presenta ogni sfida con una battuta
