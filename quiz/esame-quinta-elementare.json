@@ -1,82 +1,570 @@
 {
-  "titolo": "L'ESAME DI QUINTA ELEMENTARE",
-  "sottotitolo": "50 DOMANDE - 3 LIVELLI",
-  "tema": "cultura-generale",
-  "voce": {
-    "hook": "Riesci a superare l'esame di quinta elementare? Cinquanta domande di italiano, matematica, storia e geografia, proprio come a scuola. E l'ultima è la più difficile. Via!",
-    "finale": "Allora, quante ne hai indovinate? Sotto le venticinque: si torna sui banchi! Fino a quaranta: promosso! Più di quaranta: dieci e lode! Scrivi il tuo voto nei commenti!"
-  },
-  "capitoli": [[0, "Livello 1 - Facile"], [17, "Livello 2 - Medio"], [34, "Livello 3 - Difficile"]],
-  "finale": {"titolo": "SEI STATO PROMOSSO?", "sotto": "SCRIVI IL TUO VOTO NEI COMMENTI!"},
-  "youtube": {
-    "titolo": "L'ESAME DI QUINTA ELEMENTARE: Riesci a Passarlo? 📚 50 Domande | Quiz di Cultura Generale",
-    "tema": "cultura",
-    "descrizione": "Riesci a superare l'esame di quinta elementare? 📚✏️ Quiz di cultura generale con 50 domande di italiano, matematica, storia, geografia e scienze, come sui banchi di scuola.\n3 livelli, dal facile al difficile, e 5 secondi per ogni risposta: l'ultima domanda è la più difficile!",
-    "commento_cta": "Che voto hai preso all'esame di quinta elementare? Scrivi il tuo punteggio nei commenti! ✍️",
-    "tag": ["esame di quinta elementare", "quiz quinta elementare", "quiz di cultura generale", "quiz cultura generale", "50 domande", "quiz scuola elementare", "test di cultura generale", "domande di cultura generale", "quiz italiano", "quiz per anziani", "allena la mente", "quiz divertenti italia"],
-    "categoria": 24,
-    "miniatura": {
-      "riga1": "ESAME DI",
-      "riga2": "QUINTA ELEMENTARE",
-      "badge": "50 DOMANDE",
-      "righe_c": ["ESAME DI", "QUINTA", "ELEMENTARE", "TU LO PASSI?"],
-      "sfida_b": "RIESCI A PASSARE L'ESAME?",
-      "domanda": 29,
-      "espressione": "presenta"
-    }
-  },
-  "domande": [
-    {"q": "Quanto fa 7 per 8?", "opzioni": ["54", "56", "58", "64"], "giusta": 1},
-    {"q": "Qual è il plurale di \"uovo\"?", "opzioni": ["Uovi", "Uove", "Uova", "Uovie"], "giusta": 2},
-    {"q": "Qual è il fiume più lungo d'Italia?", "opzioni": ["Po", "Tevere", "Adige", "Arno"], "giusta": 0},
-    {"q": "Quanti lati ha un esagono?", "opzioni": ["5", "8", "7", "6"], "giusta": 3},
-    {"q": "Qual è il capoluogo della Sicilia?", "opzioni": ["Catania", "Palermo", "Messina", "Siracusa"], "giusta": 1},
-    {"q": "Quanti minuti ci sono in un'ora e mezza?", "opzioni": ["80", "100", "90", "120"], "giusta": 2},
-    {"q": "Chi ha scritto \"Pinocchio\"?", "opzioni": ["Carlo Collodi", "Gianni Rodari", "Italo Calvino", "Dante Alighieri"], "giusta": 0},
-    {"q": "Come si chiama un animale che mangia solo vegetali?", "opzioni": ["Carnivoro", "Onnivoro", "Insettivoro", "Erbivoro"], "giusta": 3},
-    {"q": "Qual è la metà di 250?", "opzioni": ["150", "125", "120", "105"], "giusta": 1},
-    {"q": "Quale di questi è un vulcano siciliano?", "opzioni": ["Vesuvio", "Gran Sasso", "Etna", "Monte Bianco"], "giusta": 2},
-    {"q": "\"Cane\" è un nome...", "opzioni": ["Proprio", "Comune", "Collettivo", "Astratto"], "giusta": 1},
-    {"q": "Quante sono le regioni italiane?", "opzioni": ["18", "19", "21", "20"], "giusta": 3},
-    {"q": "In che anno Cristoforo Colombo scoprì l'America?", "opzioni": ["1492", "1429", "1592", "1498"], "giusta": 0},
-    {"q": "Qual è il contrario di \"generoso\"?", "opzioni": ["Avaro", "Gentile", "Povero", "Timido"], "giusta": 0},
-    {"q": "Quanto fa 100 diviso 4?", "opzioni": ["20", "40", "25", "24"], "giusta": 2},
-    {"q": "Che colore si ottiene mescolando giallo e blu?", "opzioni": ["Viola", "Arancione", "Marrone", "Verde"], "giusta": 3},
-    {"q": "Quale mare bagna Venezia?", "opzioni": ["Adriatico", "Tirreno", "Ionio", "Ligure"], "giusta": 0},
-
-    {"q": "Chi fu il primo re d'Italia?", "opzioni": ["Umberto I", "Vittorio Emanuele II", "Carlo Alberto", "Vittorio Emanuele III"], "giusta": 1},
-    {"q": "Qual è il capoluogo del Trentino-Alto Adige?", "opzioni": ["Bolzano", "Merano", "Trento", "Rovereto"], "giusta": 2},
-    {"q": "Quanti gradi misura un angolo retto?", "opzioni": ["45", "180", "360", "90"], "giusta": 3},
-    {"q": "In \"Io mangio la mela\", che cos'è \"la mela\"?", "opzioni": ["Soggetto", "Predicato", "Complemento oggetto", "Complemento di termine"], "giusta": 2},
-    {"q": "Qual è il pianeta più vicino al Sole?", "opzioni": ["Mercurio", "Venere", "Marte", "Terra"], "giusta": 0},
-    {"q": "Qual è la radice quadrata di 81?", "opzioni": ["7", "8", "11", "9"], "giusta": 3},
-    {"q": "Chi ha scritto \"I Promessi Sposi\"?", "opzioni": ["Giovanni Verga", "Alessandro Manzoni", "Ugo Foscolo", "Giacomo Leopardi"], "giusta": 1},
-    {"q": "Quali montagne attraversano l'Italia da nord a sud?", "opzioni": ["Appennini", "Alpi", "Dolomiti", "Prealpi"], "giusta": 0},
-    {"q": "Quale di queste parole è un verbo?", "opzioni": ["Felice", "Velocemente", "Tavolo", "Correre"], "giusta": 3},
-    {"q": "Quanto fa 15 per 15?", "opzioni": ["225", "215", "252", "205"], "giusta": 0},
-    {"q": "Chi era chiamato \"l'Eroe dei due mondi\"?", "opzioni": ["Giuseppe Mazzini", "Camillo Cavour", "Giuseppe Garibaldi", "Napoleone"], "giusta": 2},
-    {"q": "Come si chiama il passaggio dell'acqua da liquido a vapore?", "opzioni": ["Evaporazione", "Condensazione", "Solidificazione", "Fusione"], "giusta": 0},
-    {"q": "Quale città fu capitale d'Italia subito prima di Roma?", "opzioni": ["Torino", "Milano", "Napoli", "Firenze"], "giusta": 3, "spiegazione": "FIRENZE - DAL 1865 AL 1871"},
-    {"q": "Qual è l'isola più grande del Mediterraneo?", "opzioni": ["Sardegna", "Sicilia", "Cipro", "Corsica"], "giusta": 1},
-    {"q": "Quanti zeri ha un milione?", "opzioni": ["5", "7", "6", "9"], "giusta": 2},
-    {"q": "Che accento ha la parola \"perché\"?", "opzioni": ["Grave", "Acuto", "Circonflesso", "Nessuno"], "giusta": 1},
-    {"q": "Quante sono le cavità del cuore?", "opzioni": ["2", "3", "6", "4"], "giusta": 3, "spiegazione": "4 - DUE ATRI E DUE VENTRICOLI"},
-
-    {"q": "Quale di queste è una parola sdrucciola?", "opzioni": ["Città", "Tavolo", "Casa", "Perché"], "giusta": 1, "spiegazione": "TAVOLO - ACCENTO SULLA TERZULTIMA SILLABA"},
-    {"q": "In che anno gli italiani scelsero la Repubblica col referendum?", "opzioni": ["1945", "1948", "1946", "1950"], "giusta": 2, "spiegazione": "1946 - IL 2 GIUGNO"},
-    {"q": "Qual è il lago più profondo d'Italia?", "opzioni": ["Lago di Garda", "Lago Maggiore", "Lago d'Iseo", "Lago di Como"], "giusta": 3},
-    {"q": "Quanto fanno i 3/4 di 120?", "opzioni": ["80", "90", "100", "60"], "giusta": 1},
-    {"q": "Chi dipinse la volta della Cappella Sistina?", "opzioni": ["Raffaello", "Leonardo da Vinci", "Botticelli", "Michelangelo"], "giusta": 3},
-    {"q": "Qual è la regione italiana più piccola?", "opzioni": ["Valle d'Aosta", "Molise", "Liguria", "Umbria"], "giusta": 0},
-    {"q": "Quanti lati ha l'ennagono?", "opzioni": ["7", "11", "9", "12"], "giusta": 2},
-    {"q": "Qual è l'osso più lungo del corpo umano?", "opzioni": ["Tibia", "Omero", "Perone", "Femore"], "giusta": 3},
-    {"q": "In che anno cadde l'Impero romano d'Occidente?", "opzioni": ["476 d.C.", "410 d.C.", "395 d.C.", "1453 d.C."], "giusta": 0},
-    {"q": "Qual è il capoluogo del Molise?", "opzioni": ["Isernia", "Campobasso", "Termoli", "Pescara"], "giusta": 1},
-    {"q": "Che parte del discorso è \"ahimè\"?", "opzioni": ["Avverbio", "Congiunzione", "Interiezione", "Preposizione"], "giusta": 2},
-    {"q": "Quanti secondi ci sono in un'ora?", "opzioni": ["360", "1440", "6000", "3600"], "giusta": 3},
-    {"q": "Chi ha scritto il libro \"Cuore\"?", "opzioni": ["Edmondo De Amicis", "Giovanni Pascoli", "Carlo Collodi", "Giosuè Carducci"], "giusta": 0},
-    {"q": "Qual è la vetta più alta degli Appennini?", "opzioni": ["Monte Vettore", "Corno Grande", "Monte Amaro", "Monte Cimone"], "giusta": 1, "spiegazione": "CORNO GRANDE - GRAN SASSO, 2912 METRI"},
-    {"q": "Quanto fa 12 al quadrato meno 44?", "opzioni": ["100", "88", "104", "120"], "giusta": 0},
-    {"q": "Quale parola è scritta in modo corretto?", "opzioni": ["Soquadro", "Socquadro", "Soqquadro", "Sockuadro"], "giusta": 2, "spiegazione": "SOQQUADRO - L'UNICA PAROLA CON DUE Q"}
+ "titolo": "L'ESAME DI QUINTA ELEMENTARE",
+ "sottotitolo": "50 DOMANDE - 3 LIVELLI",
+ "tema": "cultura-generale",
+ "voce": {
+  "hook": "L'esame di quinta elementare: cinquanta domande. Tu lo passi? Via!",
+  "finale": "Allora, quante ne hai indovinate? Sotto le venticinque: si torna sui banchi! Fino a quaranta: promosso! Più di quaranta: dieci e lode! Scrivi il tuo voto nei commenti!"
+ },
+ "capitoli": [
+  [
+   0,
+   "Livello 1 - Facile"
+  ],
+  [
+   17,
+   "Livello 2 - Medio"
+  ],
+  [
+   34,
+   "Livello 3 - Difficile"
   ]
+ ],
+ "finale": {
+  "titolo": "SEI STATO PROMOSSO?",
+  "sotto": "SCRIVI IL TUO VOTO NEI COMMENTI!"
+ },
+ "youtube": {
+  "titolo": "L'ESAME DI QUINTA ELEMENTARE: Riesci a Passarlo? 📚 50 Domande | Quiz di Cultura Generale",
+  "tema": "cultura",
+  "descrizione": "Riesci a superare l'esame di quinta elementare? 📚✏️ Quiz di cultura generale con 50 domande di italiano, matematica, storia, geografia e scienze, come sui banchi di scuola.\n3 livelli, dal facile al difficile, e 5 secondi per ogni risposta: l'ultima domanda è la più difficile!",
+  "commento_cta": "Che voto hai preso all'esame di quinta elementare? Scrivi il tuo punteggio nei commenti! ✍️",
+  "tag": [
+   "esame di quinta elementare",
+   "quiz quinta elementare",
+   "quiz di cultura generale",
+   "quiz cultura generale",
+   "50 domande",
+   "quiz scuola elementare",
+   "test di cultura generale",
+   "domande di cultura generale",
+   "quiz italiano",
+   "quiz per anziani",
+   "allena la mente",
+   "quiz divertenti italia"
+  ],
+  "categoria": 24,
+  "miniatura": {
+   "riga1": "ESAME DI",
+   "riga2": "QUINTA ELEMENTARE",
+   "badge": "50 DOMANDE",
+   "righe_c": [
+    "ESAME DI",
+    "QUINTA",
+    "ELEMENTARE",
+    "TU LO PASSI?"
+   ],
+   "sfida_b": "RIESCI A PASSARE L'ESAME?",
+   "domanda": 29,
+   "espressione": "presenta"
+  }
+ },
+ "domande": [
+  {
+   "q": "Quanto fa 7 per 8?",
+   "opzioni": [
+    "54",
+    "56",
+    "58",
+    "64"
+   ],
+   "giusta": 1
+  },
+  {
+   "q": "Qual è il plurale di \"uovo\"?",
+   "opzioni": [
+    "Uovi",
+    "Uove",
+    "Uova",
+    "Uovie"
+   ],
+   "giusta": 2
+  },
+  {
+   "q": "Qual è il fiume più lungo d'Italia?",
+   "opzioni": [
+    "Po",
+    "Tevere",
+    "Adige",
+    "Arno"
+   ],
+   "giusta": 0
+  },
+  {
+   "q": "Quanti lati ha un esagono?",
+   "opzioni": [
+    "5",
+    "8",
+    "7",
+    "6"
+   ],
+   "giusta": 3
+  },
+  {
+   "q": "Qual è il capoluogo della Sicilia?",
+   "opzioni": [
+    "Catania",
+    "Palermo",
+    "Messina",
+    "Siracusa"
+   ],
+   "giusta": 1
+  },
+  {
+   "q": "Quanti minuti ci sono in un'ora e mezza?",
+   "opzioni": [
+    "80",
+    "100",
+    "90",
+    "120"
+   ],
+   "giusta": 2
+  },
+  {
+   "q": "Chi ha scritto \"Pinocchio\"?",
+   "opzioni": [
+    "Carlo Collodi",
+    "Gianni Rodari",
+    "Italo Calvino",
+    "Dante Alighieri"
+   ],
+   "giusta": 0
+  },
+  {
+   "q": "Come si chiama un animale che mangia solo vegetali?",
+   "opzioni": [
+    "Carnivoro",
+    "Onnivoro",
+    "Insettivoro",
+    "Erbivoro"
+   ],
+   "giusta": 3
+  },
+  {
+   "q": "Qual è la metà di 250?",
+   "opzioni": [
+    "150",
+    "125",
+    "120",
+    "105"
+   ],
+   "giusta": 1
+  },
+  {
+   "q": "Quale di questi è un vulcano siciliano?",
+   "opzioni": [
+    "Vesuvio",
+    "Gran Sasso",
+    "Etna",
+    "Monte Bianco"
+   ],
+   "giusta": 2
+  },
+  {
+   "q": "\"Cane\" è un nome...",
+   "opzioni": [
+    "Proprio",
+    "Comune",
+    "Collettivo",
+    "Astratto"
+   ],
+   "giusta": 1
+  },
+  {
+   "q": "Quante sono le regioni italiane?",
+   "opzioni": [
+    "18",
+    "19",
+    "21",
+    "20"
+   ],
+   "giusta": 3
+  },
+  {
+   "q": "In che anno Cristoforo Colombo scoprì l'America?",
+   "opzioni": [
+    "1492",
+    "1429",
+    "1592",
+    "1498"
+   ],
+   "giusta": 0
+  },
+  {
+   "q": "Qual è il contrario di \"generoso\"?",
+   "opzioni": [
+    "Avaro",
+    "Gentile",
+    "Povero",
+    "Timido"
+   ],
+   "giusta": 0
+  },
+  {
+   "q": "Quanto fa 100 diviso 4?",
+   "opzioni": [
+    "20",
+    "40",
+    "25",
+    "24"
+   ],
+   "giusta": 2
+  },
+  {
+   "q": "Che colore si ottiene mescolando giallo e blu?",
+   "opzioni": [
+    "Viola",
+    "Arancione",
+    "Marrone",
+    "Verde"
+   ],
+   "giusta": 3
+  },
+  {
+   "q": "Quale mare bagna Venezia?",
+   "opzioni": [
+    "Adriatico",
+    "Tirreno",
+    "Ionio",
+    "Ligure"
+   ],
+   "giusta": 0
+  },
+  {
+   "q": "Chi fu il primo re d'Italia?",
+   "opzioni": [
+    "Umberto I",
+    "Vittorio Emanuele II",
+    "Carlo Alberto",
+    "Vittorio Emanuele III"
+   ],
+   "giusta": 1
+  },
+  {
+   "q": "Qual è il capoluogo del Trentino-Alto Adige?",
+   "opzioni": [
+    "Bolzano",
+    "Merano",
+    "Trento",
+    "Rovereto"
+   ],
+   "giusta": 2
+  },
+  {
+   "q": "Quanti gradi misura un angolo retto?",
+   "opzioni": [
+    "45",
+    "180",
+    "360",
+    "90"
+   ],
+   "giusta": 3
+  },
+  {
+   "q": "In \"Io mangio la mela\", che cos'è \"la mela\"?",
+   "opzioni": [
+    "Soggetto",
+    "Predicato",
+    "Complemento oggetto",
+    "Complemento di termine"
+   ],
+   "giusta": 2
+  },
+  {
+   "q": "Qual è il pianeta più vicino al Sole?",
+   "opzioni": [
+    "Mercurio",
+    "Venere",
+    "Marte",
+    "Terra"
+   ],
+   "giusta": 0
+  },
+  {
+   "q": "Qual è la radice quadrata di 81?",
+   "opzioni": [
+    "7",
+    "8",
+    "11",
+    "9"
+   ],
+   "giusta": 3
+  },
+  {
+   "q": "Chi ha scritto \"I Promessi Sposi\"?",
+   "opzioni": [
+    "Giovanni Verga",
+    "Alessandro Manzoni",
+    "Ugo Foscolo",
+    "Giacomo Leopardi"
+   ],
+   "giusta": 1
+  },
+  {
+   "q": "Quali montagne attraversano l'Italia da nord a sud?",
+   "opzioni": [
+    "Appennini",
+    "Alpi",
+    "Dolomiti",
+    "Prealpi"
+   ],
+   "giusta": 0
+  },
+  {
+   "q": "Quale di queste parole è un verbo?",
+   "opzioni": [
+    "Felice",
+    "Velocemente",
+    "Tavolo",
+    "Correre"
+   ],
+   "giusta": 3
+  },
+  {
+   "q": "Quanto fa 15 per 15?",
+   "opzioni": [
+    "225",
+    "215",
+    "252",
+    "205"
+   ],
+   "giusta": 0
+  },
+  {
+   "q": "Chi era chiamato \"l'Eroe dei due mondi\"?",
+   "opzioni": [
+    "Giuseppe Mazzini",
+    "Camillo Cavour",
+    "Giuseppe Garibaldi",
+    "Napoleone"
+   ],
+   "giusta": 2
+  },
+  {
+   "q": "Come si chiama il passaggio dell'acqua da liquido a vapore?",
+   "opzioni": [
+    "Evaporazione",
+    "Condensazione",
+    "Solidificazione",
+    "Fusione"
+   ],
+   "giusta": 0
+  },
+  {
+   "q": "Quale città fu capitale d'Italia subito prima di Roma?",
+   "opzioni": [
+    "Torino",
+    "Milano",
+    "Napoli",
+    "Firenze"
+   ],
+   "giusta": 3,
+   "spiegazione": "FIRENZE - DAL 1865 AL 1871"
+  },
+  {
+   "q": "Qual è l'isola più grande del Mediterraneo?",
+   "opzioni": [
+    "Sardegna",
+    "Sicilia",
+    "Cipro",
+    "Corsica"
+   ],
+   "giusta": 1
+  },
+  {
+   "q": "Quanti zeri ha un milione?",
+   "opzioni": [
+    "5",
+    "7",
+    "6",
+    "9"
+   ],
+   "giusta": 2
+  },
+  {
+   "q": "Che accento ha la parola \"perché\"?",
+   "opzioni": [
+    "Grave",
+    "Acuto",
+    "Circonflesso",
+    "Nessuno"
+   ],
+   "giusta": 1
+  },
+  {
+   "q": "Quante sono le cavità del cuore?",
+   "opzioni": [
+    "2",
+    "3",
+    "6",
+    "4"
+   ],
+   "giusta": 3,
+   "spiegazione": "4 - DUE ATRI E DUE VENTRICOLI"
+  },
+  {
+   "q": "Quale di queste è una parola sdrucciola?",
+   "opzioni": [
+    "Città",
+    "Tavolo",
+    "Casa",
+    "Perché"
+   ],
+   "giusta": 1,
+   "spiegazione": "TAVOLO - ACCENTO SULLA TERZULTIMA SILLABA"
+  },
+  {
+   "q": "In che anno gli italiani scelsero la Repubblica col referendum?",
+   "opzioni": [
+    "1945",
+    "1948",
+    "1946",
+    "1950"
+   ],
+   "giusta": 2,
+   "spiegazione": "1946 - IL 2 GIUGNO"
+  },
+  {
+   "q": "Qual è il lago più profondo d'Italia?",
+   "opzioni": [
+    "Lago di Garda",
+    "Lago Maggiore",
+    "Lago d'Iseo",
+    "Lago di Como"
+   ],
+   "giusta": 3
+  },
+  {
+   "q": "Quanto fanno i 3/4 di 120?",
+   "opzioni": [
+    "80",
+    "90",
+    "100",
+    "60"
+   ],
+   "giusta": 1
+  },
+  {
+   "q": "Chi dipinse la volta della Cappella Sistina?",
+   "opzioni": [
+    "Raffaello",
+    "Leonardo da Vinci",
+    "Botticelli",
+    "Michelangelo"
+   ],
+   "giusta": 3
+  },
+  {
+   "q": "Qual è la regione italiana più piccola?",
+   "opzioni": [
+    "Valle d'Aosta",
+    "Molise",
+    "Liguria",
+    "Umbria"
+   ],
+   "giusta": 0
+  },
+  {
+   "q": "Quanti lati ha l'ennagono?",
+   "opzioni": [
+    "7",
+    "11",
+    "9",
+    "12"
+   ],
+   "giusta": 2
+  },
+  {
+   "q": "Qual è l'osso più lungo del corpo umano?",
+   "opzioni": [
+    "Tibia",
+    "Omero",
+    "Perone",
+    "Femore"
+   ],
+   "giusta": 3
+  },
+  {
+   "q": "In che anno cadde l'Impero romano d'Occidente?",
+   "opzioni": [
+    "476 d.C.",
+    "410 d.C.",
+    "395 d.C.",
+    "1453 d.C."
+   ],
+   "giusta": 0
+  },
+  {
+   "q": "Qual è il capoluogo del Molise?",
+   "opzioni": [
+    "Isernia",
+    "Campobasso",
+    "Termoli",
+    "Pescara"
+   ],
+   "giusta": 1
+  },
+  {
+   "q": "Che parte del discorso è \"ahimè\"?",
+   "opzioni": [
+    "Avverbio",
+    "Congiunzione",
+    "Interiezione",
+    "Preposizione"
+   ],
+   "giusta": 2
+  },
+  {
+   "q": "Quanti secondi ci sono in un'ora?",
+   "opzioni": [
+    "360",
+    "1440",
+    "6000",
+    "3600"
+   ],
+   "giusta": 3
+  },
+  {
+   "q": "Chi ha scritto il libro \"Cuore\"?",
+   "opzioni": [
+    "Edmondo De Amicis",
+    "Giovanni Pascoli",
+    "Carlo Collodi",
+    "Giosuè Carducci"
+   ],
+   "giusta": 0
+  },
+  {
+   "q": "Qual è la vetta più alta degli Appennini?",
+   "opzioni": [
+    "Monte Vettore",
+    "Corno Grande",
+    "Monte Amaro",
+    "Monte Cimone"
+   ],
+   "giusta": 1,
+   "spiegazione": "CORNO GRANDE - GRAN SASSO, 2912 METRI"
+  },
+  {
+   "q": "Quanto fa 12 al quadrato meno 44?",
+   "opzioni": [
+    "100",
+    "88",
+    "104",
+    "120"
+   ],
+   "giusta": 0
+  },
+  {
+   "q": "Quale parola è scritta in modo corretto?",
+   "opzioni": [
+    "Soquadro",
+    "Socquadro",
+    "Soqquadro",
+    "Sockuadro"
+   ],
+   "giusta": 2,
+   "spiegazione": "SOQQUADRO - L'UNICA PAROLA CON DUE Q"
+  }
+ ]
 }

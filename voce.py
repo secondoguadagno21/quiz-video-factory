@@ -174,8 +174,8 @@ def mancanti_o_tutte(files, mancanti):
 def frase_hook(quiz):
     v = quiz.get("voce", {})
     if "hook" in v: return v["hook"]
-    return (v.get("hook") or
-            f"{quiz['titolo']} {quiz.get('sottotitolo', '')}. Tieni il conto, perché l'ultima domanda è la più difficile di tutte. Via!")
+    # gancio brevissimo (4-5 secondi): la prima domanda deve arrivare entro il 10° secondo
+    return v.get("hook") or f"{quiz['titolo']}. Tu ci riesci? Via!"
 
 
 def indice_meta(n):
@@ -189,6 +189,35 @@ def frase_meta(quiz):
     if "meta" in v: return v["meta"]
     if len(quiz.get("domande", [])) < 20: return None
     return "Siamo a metà! Quante ne hai indovinate finora? Scrivilo subito nei commenti, e vediamo se tieni fino all'ultima."
+
+
+# Frasi di sfida spalmate nel video (ordine di Secondo dell'11/12/2026): l'intro resta
+# brevissimo e il "resta fino alla fine" arriva fra una domanda e l'altra. Sono sempre le
+# stesse frasi, quindi la voce di Kira si registra una volta e vale per tutti i quiz.
+# (titolo della schermata, riga sotto, frase di Kira)
+SFIDE = [
+    ("TIENI IL CONTO!", "ALLA FINE SCOPRI IL TUO VOTO", "Tieni il conto: alla fine scopri il tuo voto!"),
+    ("STAI ANDANDO FORTE?", "NON MOLLARE ADESSO!", "Stai andando forte? Non mollare proprio adesso!"),
+    ("SE INDOVINI LA PROSSIMA", "SEI UN GENIO!", "Se indovini la prossima, sei davvero un genio!"),
+    ("QUANTI ERRORI FINORA?", "SII SINCERO!", "Quanti errori hai fatto finora? Sii sincero!"),
+    ("ATTENZIONE!", "LA PROSSIMA LA SBAGLIANO IN TANTI", "Attenzione! La prossima la sbagliano quasi tutti."),
+]
+SFIDA_FINALE = ("RESTA FINO ALLA FINE", "L'ULTIMA È LA PIÙ DIFFICILE",
+                "Resta fino alla fine: l'ultima domanda è la più difficile di tutte!")
+
+
+def sfide(quiz, occupati=()):
+    """{indice domanda: (titolo, sotto, frase)}: una sfida ogni 6 domande circa, lontano dai
+    cambi livello, dalla domanda di meta' e dall'invito a iscriversi. L'ultima e' sempre
+    "resta fino alla fine". Solo nei video lunghi (20 domande o piu')."""
+    n = len(quiz["domande"])
+    if n < 20 or quiz.get("voce", {}).get("sfide") is False: return {}
+    cap = [int(i) for i, _ in quiz.get("capitoli") or []]
+    vietati = set(cap) | {indice_meta(n)} | set(occupati)
+    posti = [i for i in range(6, n - 2, 6) if all(abs(i - v) > 2 for v in vietati)]
+    out = {i: SFIDE[k % len(SFIDE)] for k, i in enumerate(posti)}
+    if posti: out[posti[-1]] = SFIDA_FINALE
+    return out
 
 
 def frase_livello(nome):
@@ -227,13 +256,35 @@ def frase_finale(quiz):
     return quiz.get("voce", {}).get("finale")
 
 
+def indice_cta(quiz):
+    """Dove cade l'invito a iscriversi: cambio livello piu' vicino ai 3/4 (stessa regola di build.py)."""
+    n = len(quiz["domande"]); tre = round(n * 0.75)
+    cap = [int(i) for i, _ in quiz.get("capitoli") or [] if int(i) < n] if len(quiz.get("capitoli") or []) > 1 else []
+    return (min(cap, key=lambda k: abs(k - tre)) if cap else tre) if n >= 10 else -1
+
+
+def audio_frasi(righe, dest):
+    """Solo le frasi indicate (es. quelle nuove di un quiz gia' registrato) in una richiesta."""
+    cfg = config(); modello = cfg.get("modello", "gemini-2.5-flash-preview-tts")
+    if not chiave(): raise SystemExit("Manca GEMINI_API_KEY.")
+    prompt = (f"{cfg.get('stile', '')}. Leggi le frasi seguenti una dopo l'altra, esattamente "
+              "come sono scritte, con una pausa di un secondo e mezzo fra una frase e l'altra:\n\n" + "\n\n".join(righe))
+    pcm, rate = gemini(prompt, modello, cfg.get("voce", "Leda"))
+    raw = dest + ".raw"; open(raw, "wb").write(pcm)
+    subprocess.run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", "-f", "s16le", "-ar", str(rate), "-ac", "1",
+                    "-i", raw, "-af", "aresample=44100", "-ac", "2", dest], check=True)
+    os.remove(raw); return dest
+
+
 def copione(quiz):
     """Tutte le frasi, nell'ordine in cui le dice il video."""
     cap = {i: nome for i, nome in quiz.get("capitoli") or []}
     righe = [frase_hook(quiz)]
     meta = indice_meta(len(quiz["domande"]))
+    sf = sfide(quiz, occupati=[indice_cta(quiz)])
     for i, d in enumerate(quiz["domande"]):
         if i == meta and frase_meta(quiz): righe.append(frase_meta(quiz))
+        if i in sf: righe.append(sf[i][2])
         if i in cap: righe.append(frase_livello_di(quiz, i, cap[i]))
         righe += [frase_domanda_di(d), frase_risposta_di(d)]
     righe += [frase_finale(quiz), frase_cta(quiz)]

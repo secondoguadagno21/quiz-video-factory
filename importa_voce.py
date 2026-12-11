@@ -136,12 +136,13 @@ if __name__ == "__main__":
     righe = voce.mancanti_o_tutte(a.quiz, a.mancanti)
     if not righe: sys.exit("Nessuna frase da importare: sono gia' tutte registrate.")
     if a.gemini:
-        if len(a.quiz) > 1 or a.mancanti: sys.exit("--gemini vale per un quiz intero alla volta.")
+        if len(a.quiz) > 1: sys.exit("--gemini vale per un quiz alla volta.")
         quiz = json.load(open(a.quiz[0], encoding="utf-8"))
         base = os.path.splitext(os.path.basename(a.quiz[0]))[0]
-        a.audio = os.path.join(ROOT, "out", f"{base}-voce.wav")
+        a.audio = os.path.join(ROOT, "out", f"{base}-voce{'-mancanti' if a.mancanti else ''}.wav")
         os.makedirs(os.path.dirname(a.audio), exist_ok=True)
-        if os.path.exists(a.audio): print(f"  voce: riuso {a.audio}")
+        if a.mancanti: voce.audio_frasi(righe, a.audio)      # solo le frasi nuove, una richiesta
+        elif os.path.exists(a.audio): print(f"  voce: riuso {a.audio}")
         else: voce.audio_unico(quiz, a.audio)
     dur, sil = durata(a.audio), silenzi(a.audio, a.soglia, a.minimo)
     sw = leggi_srt(a.srt) if a.srt else trascrivi(a.audio) if a.trascrivi else None

@@ -10,8 +10,11 @@ Valgono per OGNI video e OGNI sessione. Non si derogano senza un ordine esplicit
   sono collegate al motore da `brand.json` → `"risorse"`. Hanno SEMPRE la precedenza
   sulle versioni generate; il motore usa le generate solo se un file manca.
 - Struttura YouTube (schema del corso La Mucca Rossa, ordine di Secondo del 10/12/2026):
-  **gancio di Kira col titolo del quiz e la mascotte (primi 7 secondi, niente saluti)** → intro QDI →
-  transizione QDI → cartello "LIVELLO N" → domande → **al 55% Kira chiede "quante ne hai indovinate
+  **gancio brevissimo di Kira col titolo del quiz (4-5 secondi, niente saluti)** → cartello "LIVELLO 1" →
+  **prima domanda entro il 10° secondo** (ordine di Secondo dell'11/12/2026; la sigla QDI non sta più all'inizio
+  ma al secondo cambio livello) → domande → **ogni 6 domande circa una frase di sfida di Kira** (`voce.SFIDE`:
+  "tieni il conto", "non mollare", "se indovini la prossima sei un genio"; l'ultima è sempre "resta fino alla
+  fine: l'ultima è la più difficile"), lontano da livelli, metà e iscriviti → **al 55% Kira chiede "quante ne hai indovinate
   finora? scrivilo nei commenti"** → CTA "Ti sta piacendo?" **al cambio livello più vicino ai 3/4** →
   … → finale secco (punteggio, niente "in conclusione") → outro QDI (schermata finale con 2 riquadri video, **10 s**: accorciata il 10/12/2026 come dice il corso; originale in `assets/brand/outro-originale-15s.mp4`).
 - **Barra del tempo ufficiale** (`assets/brand/barra.mov`, numeri 5→1 e faccina QDI)
@@ -109,9 +112,12 @@ Valgono per OGNI video e OGNI sessione. Non si derogano senza un ordine esplicit
   "50 domande per veri esperti", "L'esame di quinta elementare del 1960: tu lo passeresti?",
   "Sei italiano? Allora devi sapere queste 50 risposte". Parole forti nei titoli: indovina, 50 domande,
   quanto ne sai, in 3 secondi, solo i veri esperti, riesci, davvero, sfida.
-- **Gancio** (`"voce": {"hook"}`): niente "Benvenuto"; subito la sfida con la parola chiave e l'annuncio
-  che l'ultima domanda è la più difficile (es. "Solo il 3% risponde a tutte e 50 queste domande di
-  cultura generale. E l'ultima è la più difficile. Via!").
+- **Gancio** (`"voce": {"hook"}`): niente "Benvenuto", al massimo 10-12 parole (4-5 secondi): tema con la
+  parola chiave + sfida (es. "L'esame di quinta elementare: cinquanta domande. Tu lo passi? Via!"). Il "resta
+  fino alla fine, l'ultima è la più difficile" non va più nel gancio: lo dice Kira in mezzo al video.
+- Frasi nuove di un quiz già registrato: `python importa_voce.py quiz/x.json --mancanti --gemini --trascrivi`
+  (una richiesta). Se Gemini ne legge solo una parte, le mancanti si fanno una per una con `voce.di()` e si
+  copiano in `.cache_voce/esterna/<firma>.wav`.
 
 ## Contenuto
 - Formato YouTube di riferimento: 10–15 minuti, ~50 domande, 3 livelli di difficoltà

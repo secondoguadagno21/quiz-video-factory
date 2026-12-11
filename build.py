@@ -671,19 +671,24 @@ def main():
     # prima il gancio di Kira (primi 7 secondi), poi la sigla: corso Mucca Rossa
     segs.append(fac.intro(data["titolo"], data.get("sottotitolo", ""), data.get("durata_intro", t["intro"]),
                           voce.frase_hook(data), data.get("emoji_intro"), data.get("emoji_testo")))
-    if yt and fac.R["intro"]: segs.append(fac.clip("00_intro.mp4", "intro"))
+    # intro brevissimo (Secondo, 11/12/2026): niente sigla all'inizio, la prima domanda entro il 10° secondo.
+    # La sigla QDI passa al secondo cambio livello; le frasi di sfida si spalmano fra le domande.
+    sigla_i = sorted(cap)[1] if yt and fac.R["intro"] and len(cap) > 1 else -1
+    sf = voce.sfide({**data, "domande": dom}, occupati=[cta_dopo]) if yt else {}
     for i, d in enumerate(dom):
+        if i in sf:
+            segs.append(fac.outro(sf[i][0], sf[i][1], 2.5, sf[i][2], nome=f"07_sfida{i}.mp4", basso=True))
         if i == meta_i and voce.frase_meta(data):
             segs.append(fac.outro("QUANTE NE HAI INDOVINATE FINORA?", "SCRIVILO NEI COMMENTI!", 3.0,
                                   voce.frase_meta(data), nome=f"07_meta{i}.mp4", basso=True))
         if i == cta_dopo and yt and fac.R["cta"]:
             segs.append(fac.clip(f"06_cta{i}.mp4", "cta"))
         if i in cap:
-            if yt and fac.R["transizione"]:
+            if i == sigla_i:
+                segs.append(fac.clip(f"06_sigla{i}.mp4", "intro"))
+            elif yt and fac.R["transizione"] and i > 0:
                 segs.append(fac.clip(f"06_tr{i}.mp4", "transizione", musica="attenua"))
             segs.append(fac.livello(i, cap[i], t.get("livello", 2.5), voce.frase_livello_di(data, i, cap[i])))
-        elif i == 0 and yt and fac.R["transizione"]:
-            segs.append(fac.clip("06_tr0.mp4", "transizione", musica="attenua"))
         if i == 0 and not cap: fac.capitoli.append((0.0, "Inizio quiz"))
         if i % 10 == 0 or len(dom) <= 10:
             print(f"  domanda {i+1}/{len(dom)}", flush=True)
