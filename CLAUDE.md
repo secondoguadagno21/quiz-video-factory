@@ -94,6 +94,10 @@ Valgono per OGNI video e OGNI sessione. Non si derogano senza un ordine esplicit
 - Il giorno prima, la preparazione automatica fa tutto fino al video finito e manda a Secondo
   **"Video pronto per essere caricato: controllalo"**. **Niente caricamento senza il suo ok.** Se chiede
   correzioni si corregge e si rimanda; con l'ok: `python pubblica.py quiz/x.json --programma "AAAA-MM-GG HH:MM"`.
+  **Dove li trova Secondo**: video, 3 copertine e `LEGGIMI-cosa-controllare.txt` (titolo, descrizione, tutte le domande con la
+  risposta giusta) vanno copiati in `C:\Users\Admin\Desktop\VIDEO AI\02 PROGETTI\Quiz\DA CONTROLLARE\<data uscita> <giorno> <ora> - <tema>\`
+  (`VIDEO.mp4`, `copertina-A/B/C.jpg`); nel messaggio "Video pronto" si scrive quella cartella. Dopo la pubblicazione la cartella
+  si sposta in `02 PROGETTI\Quiz\PUBBLICATI\`.
   Quando la qualità sarà stabile, Secondo deciderà se passare alla pubblicazione automatica.
 - Catena: tema → `quiz/<nome>.json` (circa 50 domande verificate, 3 livelli) →
   `python importa_voce.py quiz/<nome>.json --gemini --trascrivi` (voce Kira in 3-4 richieste, frasi
