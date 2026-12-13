@@ -112,5 +112,23 @@
     "titolo": "Allena la mente: trova l'intruso! 🧠 Quiz italiano #trovalintruso #quiz #shorts",
     "uscita": "2026-12-09T17:00:00Z",
     "quando": "2026-11-30"
+  },
+  {
+    "quiz": "natale-indovina-voce.json",
+    "id": "PU5Dm-KqrjQ",
+    "url": "https://youtu.be/PU5Dm-KqrjQ",
+    "titolo": "Indovina i Personaggi dei Film di NATALE dalla Voce 🎅🔊 Quiz di Natale 🎄",
+    "uscita": "2026-12-02T15:38:29Z",
+    "quando": "2026-12-02",
+    "nota": "reso pubblico subito su ordine di Secondo"
+  },
+  {
+    "quiz": "esame-quinta-elementare.json",
+    "id": "yTQnCDDIhG0",
+    "url": "https://youtu.be/yTQnCDDIhG0",
+    "titolo": "L'ESAME DI QUINTA ELEMENTARE: Riesci a Passarlo? 📚 50 Domande | Quiz di Cultura Generale",
+    "tema": "cultura",
+    "uscita": "public",
+    "quando": "2026-12-13"
   }
 ]
