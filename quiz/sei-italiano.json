@@ -1,0 +1,565 @@
+{
+  "titolo": "SEI ITALIANO?",
+  "sottotitolo": "50 DOMANDE - 3 LIVELLI",
+  "tema": "cultura-generale",
+  "voce": {
+    "hook": "Sei italiano? Allora devi sapere queste cinquanta risposte. Via!",
+    "finale": "Allora, quante ne hai indovinate? Sotto le venticinque: c'è da ripassare l'Italia! Fino a quaranta: vero italiano! Più di quaranta: italiano doc! Scrivi il tuo punteggio nei commenti!"
+  },
+  "capitoli": [
+    [
+      0,
+      "Livello 1 - Facile"
+    ],
+    [
+      17,
+      "Livello 2 - Medio"
+    ],
+    [
+      34,
+      "Livello 3 - Difficile"
+    ]
+  ],
+  "finale": {
+    "titolo": "SEI UN VERO ITALIANO?",
+    "sotto": "SCRIVI IL TUO PUNTEGGIO NEI COMMENTI!"
+  },
+  "youtube": {
+    "titolo": "SEI ITALIANO? Allora devi sapere queste 50 risposte 🇮🇹 Quanto ne sai davvero?",
+    "tema": "cultura",
+    "descrizione": "Sei italiano? Allora queste 50 domande sull'Italia le devi sapere! 🇮🇹 Quiz di cultura generale su storia, geografia, cucina, TV e modi di dire: quanto ne sai davvero del nostro Paese?\n3 livelli, dal facile al difficile, e 5 secondi per ogni risposta: l'ultima domanda è la più difficile!",
+    "commento_cta": "Quante ne hai indovinate su 50? Scrivi il tuo punteggio nei commenti e dimmi da quale regione ci guardi! 🇮🇹",
+    "tag": [
+      "sei italiano",
+      "quiz sull'italia",
+      "quanto ne sai",
+      "quiz di cultura generale",
+      "50 domande",
+      "quiz italia",
+      "domande sull'italia",
+      "quiz storia italiana",
+      "quiz cultura generale",
+      "quiz italiano",
+      "quiz per anziani",
+      "allena la mente",
+      "quiz divertenti italia"
+    ],
+    "categoria": 24,
+    "miniatura": {
+      "riga1": "SEI",
+      "riga2": "ITALIANO?",
+      "badge": "50 DOMANDE",
+      "righe_c": [
+        "SEI",
+        "ITALIANO?",
+        "QUANTO",
+        "NE SAI?"
+      ],
+      "sfida_b": "SEI UN VERO ITALIANO?",
+      "domanda": 24,
+      "espressione": "presenta"
+    }
+  },
+  "domande": [
+    {
+      "q": "Di che colori è la bandiera italiana?",
+      "opzioni": [
+        "Bianco, rosso e nero",
+        "Verde, giallo e rosso",
+        "Verde, bianco e rosso",
+        "Blu, bianco e rosso"
+      ],
+      "giusta": 2
+    },
+    {
+      "q": "Quale piatto è nato a Napoli ed è famoso in tutto il mondo?",
+      "opzioni": [
+        "Risotto alla milanese",
+        "Pizza margherita",
+        "Tortellini",
+        "Lasagne"
+      ],
+      "giusta": 1
+    },
+    {
+      "q": "In quale città si trova la Torre pendente?",
+      "opzioni": [
+        "Bologna",
+        "Siena",
+        "Lucca",
+        "Pisa"
+      ],
+      "giusta": 3
+    },
+    {
+      "q": "Come si chiama ufficialmente l'Inno di Mameli?",
+      "opzioni": [
+        "O sole mio",
+        "Il Canto degli Italiani",
+        "Va' pensiero",
+        "Fratelli d'Europa"
+      ],
+      "giusta": 1
+    },
+    {
+      "q": "Nel pesto alla genovese, quale formaggio si mette insieme al pecorino?",
+      "opzioni": [
+        "Fontina",
+        "Gorgonzola",
+        "Mozzarella",
+        "Parmigiano Reggiano"
+      ],
+      "giusta": 3
+    },
+    {
+      "q": "Quale città è famosa per le gondole?",
+      "opzioni": [
+        "Venezia",
+        "Genova",
+        "Trieste",
+        "Napoli"
+      ],
+      "giusta": 0
+    },
+    {
+      "q": "Che festa si celebra in Italia il 25 aprile?",
+      "opzioni": [
+        "Ferragosto",
+        "Festa della Liberazione",
+        "Festa della Repubblica",
+        "Festa del Lavoro"
+      ],
+      "giusta": 1
+    },
+    {
+      "q": "In quale città si trova il Duomo con la Madonnina?",
+      "opzioni": [
+        "Firenze",
+        "Verona",
+        "Milano",
+        "Torino"
+      ],
+      "giusta": 2
+    },
+    {
+      "q": "Quale vulcano distrusse Pompei?",
+      "opzioni": [
+        "Etna",
+        "Vulcano",
+        "Stromboli",
+        "Vesuvio"
+      ],
+      "giusta": 3
+    },
+    {
+      "q": "Come si chiama il dolce natalizio milanese con uvetta e canditi?",
+      "opzioni": [
+        "Pandoro",
+        "Colomba",
+        "Panforte",
+        "Panettone"
+      ],
+      "giusta": 3
+    },
+    {
+      "q": "Completa il proverbio: \"Chi dorme non piglia...\"",
+      "opzioni": [
+        "Topi",
+        "Sonno",
+        "Pesci",
+        "Freddo"
+      ],
+      "giusta": 2
+    },
+    {
+      "q": "Quale squadra gioca a San Siro insieme all'Inter?",
+      "opzioni": [
+        "Torino",
+        "Juventus",
+        "Milan",
+        "Atalanta"
+      ],
+      "giusta": 2
+    },
+    {
+      "q": "Come si chiama il festival della canzone italiana che si tiene ogni anno in Liguria?",
+      "opzioni": [
+        "Festival di Sanremo",
+        "Cantagiro",
+        "Zecchino d'Oro",
+        "Festivalbar"
+      ],
+      "giusta": 0
+    },
+    {
+      "q": "Quale mare bagna la città di Genova?",
+      "opzioni": [
+        "Mar Ionio",
+        "Mar Tirreno",
+        "Mar Adriatico",
+        "Mar Ligure"
+      ],
+      "giusta": 3
+    },
+    {
+      "q": "Quale salume si usa nella vera carbonara romana?",
+      "opzioni": [
+        "Prosciutto cotto",
+        "Bresaola",
+        "Guanciale",
+        "Salsiccia"
+      ],
+      "giusta": 2
+    },
+    {
+      "q": "In quale città si trova la Fontana di Trevi?",
+      "opzioni": [
+        "Napoli",
+        "Milano",
+        "Firenze",
+        "Roma"
+      ],
+      "giusta": 3
+    },
+    {
+      "q": "Completa il proverbio: \"Natale con i tuoi, Pasqua...\"",
+      "opzioni": [
+        "Con i nonni",
+        "Con gli amici",
+        "Con chi vuoi",
+        "In montagna"
+      ],
+      "giusta": 2
+    },
+    {
+      "q": "Chi scrisse le parole dell'inno nazionale italiano?",
+      "opzioni": [
+        "Ugo Foscolo",
+        "Giuseppe Verdi",
+        "Goffredo Mameli",
+        "Giuseppe Mazzini"
+      ],
+      "giusta": 2
+    },
+    {
+      "q": "Qual è il capoluogo della Puglia?",
+      "opzioni": [
+        "Bari",
+        "Foggia",
+        "Taranto",
+        "Lecce"
+      ],
+      "giusta": 0
+    },
+    {
+      "q": "In quale regione si trova la città dei Sassi, Matera?",
+      "opzioni": [
+        "Puglia",
+        "Calabria",
+        "Campania",
+        "Basilicata"
+      ],
+      "giusta": 3
+    },
+    {
+      "q": "Chi presentava il quiz \"Lascia o raddoppia?\"",
+      "opzioni": [
+        "Enzo Tortora",
+        "Mike Bongiorno",
+        "Pippo Baudo",
+        "Corrado"
+      ],
+      "giusta": 1
+    },
+    {
+      "q": "Quale città è famosa per il Palio in Piazza del Campo?",
+      "opzioni": [
+        "Ferrara",
+        "Asti",
+        "Arezzo",
+        "Siena"
+      ],
+      "giusta": 3
+    },
+    {
+      "q": "In quale regione si trova la città di Parma?",
+      "opzioni": [
+        "Toscana",
+        "Emilia-Romagna",
+        "Lombardia",
+        "Liguria"
+      ],
+      "giusta": 1
+    },
+    {
+      "q": "Qual è la montagna più alta delle Alpi?",
+      "opzioni": [
+        "Monte Bianco",
+        "Gran Paradiso",
+        "Cervino",
+        "Monte Rosa"
+      ],
+      "giusta": 0
+    },
+    {
+      "q": "Che cosa vuol dire \"fare il portoghese\"?",
+      "opzioni": [
+        "Entrare senza pagare",
+        "Mangiare troppo",
+        "Parlare male",
+        "Arrivare in ritardo"
+      ],
+      "giusta": 0
+    },
+    {
+      "q": "Chi ha diretto il film \"La dolce vita\"?",
+      "opzioni": [
+        "Vittorio De Sica",
+        "Federico Fellini",
+        "Sergio Leone",
+        "Roberto Rossellini"
+      ],
+      "giusta": 1
+    },
+    {
+      "q": "In che anno l'Italia vinse i Mondiali di calcio in Spagna?",
+      "opzioni": [
+        "1982",
+        "1978",
+        "1986",
+        "1990"
+      ],
+      "giusta": 0
+    },
+    {
+      "q": "Quale piatto milanese si prepara con lo zafferano?",
+      "opzioni": [
+        "Cotoletta",
+        "Risotto alla milanese",
+        "Ossobuco",
+        "Cassoeula"
+      ],
+      "giusta": 1
+    },
+    {
+      "q": "Quale città è chiamata \"la Dotta\"?",
+      "opzioni": [
+        "Bologna",
+        "Pavia",
+        "Padova",
+        "Pisa"
+      ],
+      "giusta": 0
+    },
+    {
+      "q": "Chi inventò la pila elettrica?",
+      "opzioni": [
+        "Antonio Meucci",
+        "Galileo Galilei",
+        "Alessandro Volta",
+        "Guglielmo Marconi"
+      ],
+      "giusta": 2
+    },
+    {
+      "q": "Che cosa vuol dire \"avere le mani bucate\"?",
+      "opzioni": [
+        "Essere pigro",
+        "Spendere troppo",
+        "Lavorare tanto",
+        "Rubare"
+      ],
+      "giusta": 1
+    },
+    {
+      "q": "Quale stretto separa la Sicilia dalla Calabria?",
+      "opzioni": [
+        "Canale d'Otranto",
+        "Stretto di Bonifacio",
+        "Stretto di Messina",
+        "Canale di Sicilia"
+      ],
+      "giusta": 2
+    },
+    {
+      "q": "Chi cantava \"Nel blu dipinto di blu\"?",
+      "opzioni": [
+        "Claudio Villa",
+        "Domenico Modugno",
+        "Adriano Celentano",
+        "Gianni Morandi"
+      ],
+      "giusta": 1
+    },
+    {
+      "q": "Come si chiama il dolce siciliano a forma di tubo, ripieno di ricotta?",
+      "opzioni": [
+        "Babà",
+        "Sfogliatella",
+        "Cannolo",
+        "Cassata"
+      ],
+      "giusta": 2
+    },
+    {
+      "q": "Chi fu il primo presidente della Repubblica Italiana?",
+      "opzioni": [
+        "Enrico De Nicola",
+        "Alcide De Gasperi",
+        "Luigi Einaudi",
+        "Giovanni Gronchi"
+      ],
+      "giusta": 0
+    },
+    {
+      "q": "Quale città fu la prima capitale del Regno d'Italia, nel 1861?",
+      "opzioni": [
+        "Torino",
+        "Milano",
+        "Roma",
+        "Napoli"
+      ],
+      "giusta": 0
+    },
+    {
+      "q": "In che anno Roma ospitò le Olimpiadi estive?",
+      "opzioni": [
+        "1972",
+        "1964",
+        "1956",
+        "1960"
+      ],
+      "giusta": 3
+    },
+    {
+      "q": "Qual è la regione italiana con più abitanti?",
+      "opzioni": [
+        "Lombardia",
+        "Campania",
+        "Sicilia",
+        "Lazio"
+      ],
+      "giusta": 0
+    },
+    {
+      "q": "Chi compose la musica dell'inno nazionale italiano?",
+      "opzioni": [
+        "Gioachino Rossini",
+        "Giacomo Puccini",
+        "Michele Novaro",
+        "Giuseppe Verdi"
+      ],
+      "giusta": 2
+    },
+    {
+      "q": "Su quale fiume si trova la città di Verona?",
+      "opzioni": [
+        "Piave",
+        "Adige",
+        "Mincio",
+        "Brenta"
+      ],
+      "giusta": 1
+    },
+    {
+      "q": "Che cosa vuol dire \"andare a Canossa\"?",
+      "opzioni": [
+        "Fare un lungo viaggio",
+        "Perdere tutto",
+        "Andare in pensione",
+        "Umiliarsi e chiedere perdono"
+      ],
+      "giusta": 3
+    },
+    {
+      "q": "In che anno arrivarono nelle tasche degli italiani monete e banconote in euro?",
+      "opzioni": [
+        "2002",
+        "1999",
+        "2000",
+        "2001"
+      ],
+      "giusta": 0
+    },
+    {
+      "q": "In quale paese immaginario lavora il commissario Montalbano?",
+      "opzioni": [
+        "Modica",
+        "Vigàta",
+        "Scicli",
+        "Agrigento"
+      ],
+      "giusta": 1
+    },
+    {
+      "q": "Qual è l'isola più a sud d'Italia?",
+      "opzioni": [
+        "Pantelleria",
+        "Ustica",
+        "Lampedusa",
+        "Linosa"
+      ],
+      "giusta": 2
+    },
+    {
+      "q": "Da quale regione viene il formaggio Castelmagno?",
+      "opzioni": [
+        "Piemonte",
+        "Trentino-Alto Adige",
+        "Valle d'Aosta",
+        "Lombardia"
+      ],
+      "giusta": 0
+    },
+    {
+      "q": "Chi fu il primo italiano a vincere il Nobel per la letteratura?",
+      "opzioni": [
+        "Eugenio Montale",
+        "Grazia Deledda",
+        "Luigi Pirandello",
+        "Giosuè Carducci"
+      ],
+      "giusta": 3
+    },
+    {
+      "q": "In quale città si trova la Cappella degli Scrovegni, affrescata da Giotto?",
+      "opzioni": [
+        "Ravenna",
+        "Firenze",
+        "Assisi",
+        "Padova"
+      ],
+      "giusta": 3
+    },
+    {
+      "q": "Che cosa vuol dire \"conoscere i propri polli\"?",
+      "opzioni": [
+        "Essere un bravo contadino",
+        "Sapere con chi si ha a che fare",
+        "Saper cucinare bene",
+        "Fidarsi di tutti"
+      ],
+      "giusta": 1
+    },
+    {
+      "q": "Chi fu presidente della Repubblica dal 1978 al 1985?",
+      "opzioni": [
+        "Sandro Pertini",
+        "Oscar Luigi Scalfaro",
+        "Giovanni Leone",
+        "Francesco Cossiga"
+      ],
+      "giusta": 0
+    },
+    {
+      "q": "Qual è il capoluogo di regione più a nord d'Italia?",
+      "opzioni": [
+        "Aosta",
+        "Trento",
+        "Milano",
+        "Venezia"
+      ],
+      "giusta": 1
+    }
+  ]
+}

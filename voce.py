@@ -103,7 +103,7 @@ def gemini(prompt, modello, voce):
     for tent in range(5):
         try:
             rq = urllib.request.Request(url, body, head)
-            r = json.load(urllib.request.urlopen(rq, timeout=120))
+            r = json.load(urllib.request.urlopen(rq, timeout=300))
             parte = r["candidates"][0]["content"]["parts"][0]["inlineData"]
             break
         except urllib.error.HTTPError as e:
@@ -117,6 +117,9 @@ def gemini(prompt, modello, voce):
             if e.code == 429 or e.code >= 500:            # troppe richieste: aspetta e riprova
                 time.sleep(8 * (tent + 1)); continue
             raise SystemExit(f"Voce: Google ha rifiutato la richiesta ({e.code}): {err}")
+        except (TimeoutError, OSError) as e:          # blocchi lunghi: Google a volte risponde tardi
+            if isinstance(e, urllib.error.HTTPError): raise
+            print(f"  voce: nessuna risposta ({e}), riprovo", flush=True); continue
         except (KeyError, IndexError):
             raise SystemExit(f"Voce: risposta inattesa da Google: {json.dumps(r)[:400]}")
     else:
