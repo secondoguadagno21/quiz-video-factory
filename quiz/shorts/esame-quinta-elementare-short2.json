@@ -1,0 +1,89 @@
+{
+ "titolo": "SEMBRANO FACILI...",
+ "sottotitolo": "MA NON LO SONO!",
+ "_nota": "Short estratto da quiz/esame-quinta-elementare.json (domande [17, 45, 2, 26, 39]): rimanda al video lungo https://youtu.be/yTQnCDDIhG0",
+ "voce": {
+  "hook": "Domande da quinta elementare: sembrano facili, ma non lo sono. Ci provi?",
+  "cta": "Ti è piaciuto? Fai l'esame completo: cinquanta domande! Lo trovi qui sotto!",
+  "solo_registrate": true
+ },
+ "durata_intro": 2.5,
+ "cta_finale": "FAI L'ESAME COMPLETO!",
+ "cta_sotto": "50 DOMANDE - TOCCA IL LINK QUI SOTTO",
+ "durata_cta": 4.0,
+ "domande": [
+  {
+   "q": "Chi fu il primo re d'Italia?",
+   "opzioni": [
+    "Umberto I",
+    "Vittorio Emanuele II",
+    "Carlo Alberto",
+    "Vittorio Emanuele III"
+   ],
+   "giusta": 1
+  },
+  {
+   "q": "Quanti secondi ci sono in un'ora?",
+   "opzioni": [
+    "360",
+    "1440",
+    "6000",
+    "3600"
+   ],
+   "giusta": 3
+  },
+  {
+   "q": "Qual è il fiume più lungo d'Italia?",
+   "opzioni": [
+    "Po",
+    "Tevere",
+    "Adige",
+    "Arno"
+   ],
+   "giusta": 0
+  },
+  {
+   "q": "Quanto fa 15 per 15?",
+   "opzioni": [
+    "225",
+    "215",
+    "252",
+    "205"
+   ],
+   "giusta": 0
+  },
+  {
+   "q": "Qual è la regione italiana più piccola?",
+   "opzioni": [
+    "Valle d'Aosta",
+    "Molise",
+    "Liguria",
+    "Umbria"
+   ],
+   "giusta": 0
+  }
+ ],
+ "youtube": {
+  "titolo": "Sembrano facili, ma non lo sono! 🤔 Quiz di quinta elementare #quiz #shorts",
+  "descrizione": "Domande da quinta elementare: sembrano facili, ma non lo sono. Ci provi? Scrivi nei commenti quante ne hai indovinate! ✍️\n\n▶ Fai l'esame completo con 50 domande in 3 livelli: https://youtu.be/yTQnCDDIhG0\n\nQuiz di cultura generale di Quiz Divertenti Italia: iscriviti per un quiz nuovo ogni settimana!",
+  "tag": [
+   "quiz quinta elementare",
+   "esame di quinta elementare",
+   "quiz di cultura generale",
+   "quiz cultura generale",
+   "domande di cultura generale",
+   "quiz scuola elementare",
+   "quiz italiano",
+   "quiz",
+   "shorts",
+   "quiz shorts",
+   "allena la mente",
+   "quiz divertenti italia"
+  ],
+  "categoria": 24,
+  "video_lungo": "https://youtu.be/yTQnCDDIhG0"
+ },
+ "cta_immagine": "out/esame-quinta-elementare-miniatura-b.jpg",
+ "emoji_intro": "assets/brand/emoji3d/1f914.png",
+ "emoji_testo": "MMM..."
+}

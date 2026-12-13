@@ -1,0 +1,91 @@
+{
+ "titolo": "TORNIAMO A SCUOLA!",
+ "sottotitolo": "5 DOMANDE DI QUINTA",
+ "_nota": "Short estratto da quiz/esame-quinta-elementare.json (domande [35, 15, 33, 36, 13]): rimanda al video lungo https://youtu.be/yTQnCDDIhG0",
+ "voce": {
+  "hook": "Torniamo a scuola! Cinque domande di quinta elementare. Le sai tutte?",
+  "cta": "Ti è piaciuto? Fai l'esame completo: cinquanta domande! Lo trovi qui sotto!",
+  "solo_registrate": true
+ },
+ "durata_intro": 2.5,
+ "cta_finale": "FAI L'ESAME COMPLETO!",
+ "cta_sotto": "50 DOMANDE - TOCCA IL LINK QUI SOTTO",
+ "durata_cta": 4.0,
+ "domande": [
+  {
+   "q": "In che anno gli italiani scelsero la Repubblica col referendum?",
+   "opzioni": [
+    "1945",
+    "1948",
+    "1946",
+    "1950"
+   ],
+   "giusta": 2,
+   "spiegazione": "1946 - IL 2 GIUGNO"
+  },
+  {
+   "q": "Che colore si ottiene mescolando giallo e blu?",
+   "opzioni": [
+    "Viola",
+    "Arancione",
+    "Marrone",
+    "Verde"
+   ],
+   "giusta": 3
+  },
+  {
+   "q": "Quante sono le cavità del cuore?",
+   "opzioni": [
+    "2",
+    "3",
+    "6",
+    "4"
+   ],
+   "giusta": 3,
+   "spiegazione": "4 - DUE ATRI E DUE VENTRICOLI"
+  },
+  {
+   "q": "Qual è il lago più profondo d'Italia?",
+   "opzioni": [
+    "Lago di Garda",
+    "Lago Maggiore",
+    "Lago d'Iseo",
+    "Lago di Como"
+   ],
+   "giusta": 3
+  },
+  {
+   "q": "Qual è il contrario di \"generoso\"?",
+   "opzioni": [
+    "Avaro",
+    "Gentile",
+    "Povero",
+    "Timido"
+   ],
+   "giusta": 0
+  }
+ ],
+ "youtube": {
+  "titolo": "Torniamo a scuola! 📚 5 domande di quinta elementare: le sai tutte? #quiz #shorts",
+  "descrizione": "Torniamo a scuola! Cinque domande di quinta elementare. Le sai tutte? Scrivi nei commenti quante ne hai indovinate! ✍️\n\n▶ Fai l'esame completo con 50 domande in 3 livelli: https://youtu.be/yTQnCDDIhG0\n\nQuiz di cultura generale di Quiz Divertenti Italia: iscriviti per un quiz nuovo ogni settimana!",
+  "tag": [
+   "quiz quinta elementare",
+   "esame di quinta elementare",
+   "quiz di cultura generale",
+   "quiz cultura generale",
+   "domande di cultura generale",
+   "quiz scuola elementare",
+   "quiz italiano",
+   "quiz",
+   "shorts",
+   "quiz shorts",
+   "allena la mente",
+   "quiz divertenti italia"
+  ],
+  "categoria": 24,
+  "video_lungo": "https://youtu.be/yTQnCDDIhG0"
+ },
+ "cta_immagine": "out/esame-quinta-elementare-miniatura-b.jpg",
+ "emoji_intro": "assets/brand/emoji3d/1f4da.png",
+ "emoji_testo": "SI TORNA A SCUOLA!"
+}

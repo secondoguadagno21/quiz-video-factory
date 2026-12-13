@@ -1,0 +1,89 @@
+{
+ "titolo": "IL MAESTRO",
+ "sottotitolo": "TI INTERROGA!",
+ "_nota": "Short estratto da quiz/esame-quinta-elementare.json (domande [31, 41, 7, 20, 40]): rimanda al video lungo https://youtu.be/yTQnCDDIhG0",
+ "voce": {
+  "hook": "Il maestro ti interroga! Cinque domande, cinque secondi ciascuna. Via!",
+  "cta": "Ti è piaciuto? Fai l'esame completo: cinquanta domande! Lo trovi qui sotto!",
+  "solo_registrate": true
+ },
+ "durata_intro": 2.5,
+ "cta_finale": "FAI L'ESAME COMPLETO!",
+ "cta_sotto": "50 DOMANDE - TOCCA IL LINK QUI SOTTO",
+ "durata_cta": 4.0,
+ "domande": [
+  {
+   "q": "Quanti zeri ha un milione?",
+   "opzioni": [
+    "5",
+    "7",
+    "6",
+    "9"
+   ],
+   "giusta": 2
+  },
+  {
+   "q": "Qual è l'osso più lungo del corpo umano?",
+   "opzioni": [
+    "Tibia",
+    "Omero",
+    "Perone",
+    "Femore"
+   ],
+   "giusta": 3
+  },
+  {
+   "q": "Come si chiama un animale che mangia solo vegetali?",
+   "opzioni": [
+    "Carnivoro",
+    "Onnivoro",
+    "Insettivoro",
+    "Erbivoro"
+   ],
+   "giusta": 3
+  },
+  {
+   "q": "In \"Io mangio la mela\", che cos'è \"la mela\"?",
+   "opzioni": [
+    "Soggetto",
+    "Predicato",
+    "Complemento oggetto",
+    "Complemento di termine"
+   ],
+   "giusta": 2
+  },
+  {
+   "q": "Quanti lati ha l'ennagono?",
+   "opzioni": [
+    "7",
+    "11",
+    "9",
+    "12"
+   ],
+   "giusta": 2
+  }
+ ],
+ "youtube": {
+  "titolo": "Il maestro ti interroga! 😱 5 domande di quinta elementare #quiz #shorts",
+  "descrizione": "Il maestro ti interroga! Cinque domande, cinque secondi ciascuna. Via! Scrivi nei commenti quante ne hai indovinate! ✍️\n\n▶ Fai l'esame completo con 50 domande in 3 livelli: https://youtu.be/yTQnCDDIhG0\n\nQuiz di cultura generale di Quiz Divertenti Italia: iscriviti per un quiz nuovo ogni settimana!",
+  "tag": [
+   "quiz quinta elementare",
+   "esame di quinta elementare",
+   "quiz di cultura generale",
+   "quiz cultura generale",
+   "domande di cultura generale",
+   "quiz scuola elementare",
+   "quiz italiano",
+   "quiz",
+   "shorts",
+   "quiz shorts",
+   "allena la mente",
+   "quiz divertenti italia"
+  ],
+  "categoria": 24,
+  "video_lungo": "https://youtu.be/yTQnCDDIhG0"
+ },
+ "cta_immagine": "out/esame-quinta-elementare-miniatura-b.jpg",
+ "emoji_intro": "assets/brand/emoji3d/1f631.png",
+ "emoji_testo": "AIUTO!"
+}

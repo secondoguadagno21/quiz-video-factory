@@ -263,7 +263,7 @@ def main(argv=None):
     v = carica(video, meta, status, token)
     vid = v["id"]; url = f"https://youtu.be/{vid}"
     print(f"CARICATO: {url}")
-    if v.get("status", {}).get("privacyStatus") == "private" and (a.pubblico or a.programma or a.non_in_elenco):
+    if v.get("status", {}).get("privacyStatus") == "private" and not v.get("status", {}).get("publishAt") and (a.pubblico or a.programma or a.non_in_elenco):
         print("  ATTENZIONE: YouTube l'ha tenuto PRIVATO. Succede finche' il progetto Google\n"
               "  non supera la verifica API (audit). Rendilo pubblico a mano da YouTube Studio.")
     if os.path.exists(img): miniatura(vid, img, token) and print("  miniatura caricata")

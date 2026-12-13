@@ -1,0 +1,90 @@
+{
+ "titolo": "A 10 ANNI LE SAPEVI...",
+ "sottotitolo": "E ADESSO?",
+ "_nota": "Short estratto da quiz/esame-quinta-elementare.json (domande [12, 27, 49, 9, 32]): rimanda al video lungo https://youtu.be/yTQnCDDIhG0",
+ "voce": {
+  "hook": "Queste le sapevi a dieci anni. E adesso?",
+  "cta": "Ti è piaciuto? Fai l'esame completo: cinquanta domande! Lo trovi qui sotto!",
+  "solo_registrate": true
+ },
+ "durata_intro": 2.5,
+ "cta_finale": "FAI L'ESAME COMPLETO!",
+ "cta_sotto": "50 DOMANDE - TOCCA IL LINK QUI SOTTO",
+ "durata_cta": 4.0,
+ "domande": [
+  {
+   "q": "In che anno Cristoforo Colombo scoprì l'America?",
+   "opzioni": [
+    "1492",
+    "1429",
+    "1592",
+    "1498"
+   ],
+   "giusta": 0
+  },
+  {
+   "q": "Chi era chiamato \"l'Eroe dei due mondi\"?",
+   "opzioni": [
+    "Giuseppe Mazzini",
+    "Camillo Cavour",
+    "Giuseppe Garibaldi",
+    "Napoleone"
+   ],
+   "giusta": 2
+  },
+  {
+   "q": "Quale parola è scritta in modo corretto?",
+   "opzioni": [
+    "Soquadro",
+    "Socquadro",
+    "Soqquadro",
+    "Sockuadro"
+   ],
+   "giusta": 2,
+   "spiegazione": "SOQQUADRO - L'UNICA PAROLA CON DUE Q"
+  },
+  {
+   "q": "Quale di questi è un vulcano siciliano?",
+   "opzioni": [
+    "Vesuvio",
+    "Gran Sasso",
+    "Etna",
+    "Monte Bianco"
+   ],
+   "giusta": 2
+  },
+  {
+   "q": "Che accento ha la parola \"perché\"?",
+   "opzioni": [
+    "Grave",
+    "Acuto",
+    "Circonflesso",
+    "Nessuno"
+   ],
+   "giusta": 1
+  }
+ ],
+ "youtube": {
+  "titolo": "A 10 anni le sapevi... e adesso? 😂 Quiz di quinta elementare #quiz #shorts",
+  "descrizione": "Queste le sapevi a dieci anni. E adesso? Scrivi nei commenti quante ne hai indovinate! ✍️\n\n▶ Fai l'esame completo con 50 domande in 3 livelli: https://youtu.be/yTQnCDDIhG0\n\nQuiz di cultura generale di Quiz Divertenti Italia: iscriviti per un quiz nuovo ogni settimana!",
+  "tag": [
+   "quiz quinta elementare",
+   "esame di quinta elementare",
+   "quiz di cultura generale",
+   "quiz cultura generale",
+   "domande di cultura generale",
+   "quiz scuola elementare",
+   "quiz italiano",
+   "quiz",
+   "shorts",
+   "quiz shorts",
+   "allena la mente",
+   "quiz divertenti italia"
+  ],
+  "categoria": 24,
+  "video_lungo": "https://youtu.be/yTQnCDDIhG0"
+ },
+ "cta_immagine": "out/esame-quinta-elementare-miniatura-b.jpg",
+ "emoji_intro": "assets/brand/emoji3d/1f602.png",
+ "emoji_testo": "MI SENTO STUPIDO!"
+}

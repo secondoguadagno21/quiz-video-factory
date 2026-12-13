@@ -1,0 +1,89 @@
+{
+ "titolo": "PIÙ BRAVO DI",
+ "sottotitolo": "UN BAMBINO DI 10 ANNI?",
+ "_nota": "Short estratto da quiz/esame-quinta-elementare.json (domande [8, 22, 43, 6, 19]): rimanda al video lungo https://youtu.be/yTQnCDDIhG0",
+ "voce": {
+  "hook": "Se le sai tutte e cinque, sei più bravo di un bambino di dieci anni!",
+  "cta": "Ti è piaciuto? Fai l'esame completo: cinquanta domande! Lo trovi qui sotto!",
+  "solo_registrate": true
+ },
+ "durata_intro": 2.5,
+ "cta_finale": "FAI L'ESAME COMPLETO!",
+ "cta_sotto": "50 DOMANDE - TOCCA IL LINK QUI SOTTO",
+ "durata_cta": 4.0,
+ "domande": [
+  {
+   "q": "Qual è la metà di 250?",
+   "opzioni": [
+    "150",
+    "125",
+    "120",
+    "105"
+   ],
+   "giusta": 1
+  },
+  {
+   "q": "Qual è la radice quadrata di 81?",
+   "opzioni": [
+    "7",
+    "8",
+    "11",
+    "9"
+   ],
+   "giusta": 3
+  },
+  {
+   "q": "Qual è il capoluogo del Molise?",
+   "opzioni": [
+    "Isernia",
+    "Campobasso",
+    "Termoli",
+    "Pescara"
+   ],
+   "giusta": 1
+  },
+  {
+   "q": "Chi ha scritto \"Pinocchio\"?",
+   "opzioni": [
+    "Carlo Collodi",
+    "Gianni Rodari",
+    "Italo Calvino",
+    "Dante Alighieri"
+   ],
+   "giusta": 0
+  },
+  {
+   "q": "Quanti gradi misura un angolo retto?",
+   "opzioni": [
+    "45",
+    "180",
+    "360",
+    "90"
+   ],
+   "giusta": 3
+  }
+ ],
+ "youtube": {
+  "titolo": "Sei più bravo di un bambino di 10 anni? 😎 Quiz di quinta elementare #quiz #shorts",
+  "descrizione": "Se le sai tutte e cinque, sei più bravo di un bambino di dieci anni! Scrivi nei commenti quante ne hai indovinate! ✍️\n\n▶ Fai l'esame completo con 50 domande in 3 livelli: https://youtu.be/yTQnCDDIhG0\n\nQuiz di cultura generale di Quiz Divertenti Italia: iscriviti per un quiz nuovo ogni settimana!",
+  "tag": [
+   "quiz quinta elementare",
+   "esame di quinta elementare",
+   "quiz di cultura generale",
+   "quiz cultura generale",
+   "domande di cultura generale",
+   "quiz scuola elementare",
+   "quiz italiano",
+   "quiz",
+   "shorts",
+   "quiz shorts",
+   "allena la mente",
+   "quiz divertenti italia"
+  ],
+  "categoria": 24,
+  "video_lungo": "https://youtu.be/yTQnCDDIhG0"
+ },
+ "cta_immagine": "out/esame-quinta-elementare-miniatura-b.jpg",
+ "emoji_intro": "assets/brand/emoji3d/1f60e.png",
+ "emoji_testo": "FACILE!"
+}

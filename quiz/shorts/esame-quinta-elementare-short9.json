@@ -1,0 +1,90 @@
+{
+ "titolo": "SOLO 1 SU 10",
+ "sottotitolo": "LE INDOVINA TUTTE",
+ "_nota": "Short estratto da quiz/esame-quinta-elementare.json (domande [38, 10, 23, 47, 4]): rimanda al video lungo https://youtu.be/yTQnCDDIhG0",
+ "voce": {
+  "hook": "Solo uno su dieci risponde giusto a tutte. Tu ci riesci?",
+  "cta": "Ti è piaciuto? Fai l'esame completo: cinquanta domande! Lo trovi qui sotto!",
+  "solo_registrate": true
+ },
+ "durata_intro": 2.5,
+ "cta_finale": "FAI L'ESAME COMPLETO!",
+ "cta_sotto": "50 DOMANDE - TOCCA IL LINK QUI SOTTO",
+ "durata_cta": 4.0,
+ "domande": [
+  {
+   "q": "Chi dipinse la volta della Cappella Sistina?",
+   "opzioni": [
+    "Raffaello",
+    "Leonardo da Vinci",
+    "Botticelli",
+    "Michelangelo"
+   ],
+   "giusta": 3
+  },
+  {
+   "q": "\"Cane\" è un nome...",
+   "opzioni": [
+    "Proprio",
+    "Comune",
+    "Collettivo",
+    "Astratto"
+   ],
+   "giusta": 1
+  },
+  {
+   "q": "Chi ha scritto \"I Promessi Sposi\"?",
+   "opzioni": [
+    "Giovanni Verga",
+    "Alessandro Manzoni",
+    "Ugo Foscolo",
+    "Giacomo Leopardi"
+   ],
+   "giusta": 1
+  },
+  {
+   "q": "Qual è la vetta più alta degli Appennini?",
+   "opzioni": [
+    "Monte Vettore",
+    "Corno Grande",
+    "Monte Amaro",
+    "Monte Cimone"
+   ],
+   "giusta": 1,
+   "spiegazione": "CORNO GRANDE - GRAN SASSO, 2912 METRI"
+  },
+  {
+   "q": "Qual è il capoluogo della Sicilia?",
+   "opzioni": [
+    "Catania",
+    "Palermo",
+    "Messina",
+    "Siracusa"
+   ],
+   "giusta": 1
+  }
+ ],
+ "youtube": {
+  "titolo": "Solo 1 su 10 le indovina tutte! 🤔 Quiz di quinta elementare #quiz #shorts",
+  "descrizione": "Solo uno su dieci risponde giusto a tutte. Tu ci riesci? Scrivi nei commenti quante ne hai indovinate! ✍️\n\n▶ Fai l'esame completo con 50 domande in 3 livelli: https://youtu.be/yTQnCDDIhG0\n\nQuiz di cultura generale di Quiz Divertenti Italia: iscriviti per un quiz nuovo ogni settimana!",
+  "tag": [
+   "quiz quinta elementare",
+   "esame di quinta elementare",
+   "quiz di cultura generale",
+   "quiz cultura generale",
+   "domande di cultura generale",
+   "quiz scuola elementare",
+   "quiz italiano",
+   "quiz",
+   "shorts",
+   "quiz shorts",
+   "allena la mente",
+   "quiz divertenti italia"
+  ],
+  "categoria": 24,
+  "video_lungo": "https://youtu.be/yTQnCDDIhG0"
+ },
+ "cta_immagine": "out/esame-quinta-elementare-miniatura-b.jpg",
+ "emoji_intro": "assets/brand/emoji3d/1f914.png",
+ "emoji_testo": "MMM..."
+}
