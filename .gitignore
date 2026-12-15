@@ -7,3 +7,5 @@ out/*.jpg
 .tmp_mini/
 out/*.json
 .cache_voce/
+
+assets/bonus/

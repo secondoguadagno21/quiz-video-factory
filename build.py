@@ -10,7 +10,7 @@ sfondi) sono elencate in brand.json -> "risorse". Se un file manca, il motore us
 la versione generata, cosi' un video esce sempre.
 """
 import json, os, re, subprocess, sys, textwrap, shutil, argparse, time
-import grafica, voce
+import grafica, voce, schermate
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 TMP  = os.path.join(ROOT, ".tmp")
@@ -552,6 +552,7 @@ class Factory:
         pat, w_, h_ = self.seq_coriandoli()
         liv.append((pat, cx - w_//2, cy - h_//2, 0.05))
         v, vd = self.parla(frase or voce.frase_risposta(opzioni, giusta))
+        if self.grandi and spiega: dur = max(dur, 1.6 + len(spiega) / 16)     # tempo di leggere la curiosita'
         if v: dur = max(dur, vd + 0.9)
         a = self.suoni(f"a_r{idx}", dur, [("giusta", 0)] + ([("voce:" + v, 0.35)] if v else []))
         return self.render(f"20_r{idx:04d}.mp4", dur, vf, audio=a, livelli=liv,
@@ -572,6 +573,29 @@ class Factory:
         a = self.suoni("a_outro", dur, [("livello", 0)] + ([("voce:" + v, 0.3)] if v else []))
         return self.render(nome, dur, vf, audio=a, logo=False,
                            mascotte=(G["masc_h"], int(self.H*0.10)))
+
+    def schermata(self, nome, pezzi, dur, frase, entrate, tinta=0):
+        """Pagella finale e domanda bonus (schermate.py): ogni pezzo entra con un rimbalzo."""
+        v, vd = self.parla(frase)
+        if v: dur = max(dur, vd + 1.6)
+        liv, tempi = [], entrate(vd if v else 0)
+        for k, ((im, cx, cy), t) in enumerate(zip(pezzi, tempi)):
+            im = im.resize((round(im.width*self.W/1920), round(im.height*self.W/1920))) if self.W != 1920 else im
+            p = f"{REL}/{nome}_{k}.png"; im.save(os.path.join(ROOT, p))
+            x, y = int(cx*self.W/1920 - im.width/2), int(cy*self.W/1920 - im.height/2)
+            liv.append(self.anima((p, x, y), grafica.POP, f"{nome}a{k}") + (t,))
+        ev = [("livello", 0)] + [("domanda", t) for t in tempi[1:]] + ([("voce:" + v, 0.3)] if v else [])
+        return self.render(f"{nome}.mp4", dur, [], audio=self.suoni(f"a_{nome}", dur, ev), logo=False, livelli=liv,
+                           raggi=True, tinta=tinta)
+
+    def pagella(self, voti, frase):
+        # le tre schede entrano mentre Kira le legge; senza voce, una al secondo
+        sch = lambda vd: [0.05] + ([0.3 + vd*k for k in (0.17, 0.41, 0.63, 0.86)] if vd > 8 else [0.5, 1.3, 2.1, 3.0])
+        return self.schermata("85_pagella", schermate.pagella(voti), 9.0, frase, sch)
+
+    def bonus(self, i, b):
+        return self.schermata(f"07_bonus{i}", schermate.bonus(b), 8.0, voce.frase_bonus(b),
+                              lambda vd: [0.05, 0.2, 0.5, 0.5 + vd*0.45, 0.75, 0.5 + vd*0.72, 1.1] + [1.0 + vd*q for q in (0.5, 0.56, 0.62)], tinta=45)
 
     def invito(self, cta, sotto, dur, frase=None, immagine=None):
         """Fine degli short: "prova il quiz completo" con la miniatura del video lungo e una
@@ -703,7 +727,11 @@ def main():
     # La sigla QDI passa al secondo cambio livello; le frasi di sfida si spalmano fra le domande.
     sigla_i = sorted(cap)[1] if yt and fac.R["intro"] and len(cap) > 1 else -1
     sf = voce.sfide({**data, "domande": dom}, occupati=[cta_dopo]) if yt else {}
+    bo = voce.bonus({**data, "domande": dom}, occupati=[cta_dopo]) if yt else {}
+    senza = sum(1 for d in dom if not d.get("spiegazione"))
+    if yt and senza: print(f"  ATTENZIONE: {senza} risposte senza curiosita' (campo \"spiegazione\")")
     for i, d in enumerate(dom):
+        if i in bo: segs.append(fac.bonus(i, bo[i]))
         if i in sf:
             segs.append(fac.outro(sf[i][0], sf[i][1], 2.5, sf[i][2], nome=f"07_sfida{i}.mp4", basso=True))
         if i == meta_i and voce.frase_meta(data):
@@ -724,7 +752,10 @@ def main():
         segs.append(fac.risposta(i, d["q"], d["opzioni"], d["giusta"],
                                  t["risposta"], d.get("spiegazione"), voce.frase_risposta_di(d)))
     fine = fac.clock
-    if voce.frase_finale(data):
+    voti = voce.pagella({**data, "domande": dom}) if yt else None
+    if voti:
+        segs.append(fac.pagella(voti, voce.frase_finale({**data, "domande": dom})))
+    elif voce.frase_finale(data):
         # punteggio e saluti detti dalla voce, prima dell'outro QDI coi video consigliati
         fn = data.get("finale", {})
         segs.append(fac.outro(fn.get("titolo", "QUANTE NE HAI INDOVINATE?"), fn.get("sotto", "SCRIVILO NEI COMMENTI!"),
@@ -802,7 +833,7 @@ def main():
     # linea del tempo per i capitoli di YouTube (letta da pubblica.py)
     caps = [(round(s, 2), n) for s, n in fac.capitoli]
     if caps: caps[0] = (0.0, caps[0][1])          # YouTube vuole il primo capitolo a 0:00
-    caps.append((round(fine, 2), "Risultato finale"))
+    caps.append((round(fine, 2), "Scopri il tuo punteggio" if voti else "Risultato finale"))
     json.dump({"durata": round(durata(out), 2), "capitoli": caps, "musica": brani},
               open(os.path.splitext(out)[0] + ".json", "w", encoding="utf-8"),
               ensure_ascii=False, indent=2)

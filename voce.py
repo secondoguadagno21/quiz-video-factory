@@ -216,7 +216,7 @@ def sfide(quiz, occupati=()):
     n = len(quiz["domande"])
     if n < 20 or quiz.get("voce", {}).get("sfide") is False: return {}
     cap = [int(i) for i, _ in quiz.get("capitoli") or []]
-    vietati = set(cap) | {indice_meta(n)} | set(occupati)
+    vietati = set(cap) | {indice_meta(n)} | set(occupati) | set(bonus(quiz, occupati))
     posti = [i for i in range(6, n - 2, 6) if all(abs(i - v) > 2 for v in vietati)]
     out = {i: SFIDE[k % len(SFIDE)] for k, i in enumerate(posti)}
     if posti: out[posti[-1]] = SFIDA_FINALE
@@ -254,9 +254,78 @@ def frase_livello_di(quiz, i, nome):
     return (quiz.get("voce", {}).get("livelli") or {}).get(str(i)) or frase_livello(nome)
 
 
+# Pagella finale (idea di Secondo, 15/12/2026): tre nomignoli legati al tema, dal peggiore al migliore.
+# Nel quiz: "pagella": "calcio" (una di queste), oppure tre nomignoli su misura, oppure false.
+PAGELLE = {
+    "cultura": ("Hai bisogno del ripasso", "Cervello in forma", "Enciclopedia vivente"),
+    "grammatica": ("Litighi coi congiuntivi", "Accademico in erba", "Maestro della lingua"),
+    "letteratura": ("Devi aprire il primo libro", "Topo di biblioteca", "Genio della letteratura"),
+    "viaggi": ("Cerchi ancora la bussola", "Viaggiatore esperto", "Cristoforo Colombo"),
+    "calcio": ("Ancora in panchina", "Titolare fisso", "Pallone d'oro"),
+    "film": ("Dormivi al cinema", "Cinefilo vero", "Premio Oscar"),
+    "anime": ("Appena uscito dal villaggio", "Guerriero in allenamento", "Leggenda degli anime"),
+    "musica": ("Canti solo sotto la doccia", "Voce del coro", "Disco di platino"),
+    "cibo": ("Bruci anche l'acqua", "Buona forchetta", "Chef stellato"),
+    "loghi": ("Occhio pigro", "Occhio sveglio", "Occhio di falco"),
+    "logica": ("Calcolatrice scarica", "Mente allenata", "Cervello da Einstein"),
+    "storia": ("Assente all'appello", "Viaggiatore nel tempo", "Professore di storia"),
+}
+PAGELLE["bandiere"] = PAGELLE["geografia"] = PAGELLE["viaggi"]; PAGELLE["divertenti"] = PAGELLE["cultura"]
+
+
+def pagella(quiz):
+    """[(da, a, nomignolo)] x3 (fino al 40%, all'80%, al 100%), o None: short e "hai mai" non hanno punteggio."""
+    n, p = len(quiz.get("domande", [])), quiz.get("pagella", quiz.get("youtube", {}).get("tema", "cultura"))
+    if n < 20 or not p or p == "hai_mai": return None
+    nomi = p if isinstance(p, list) else PAGELLE.get(p, PAGELLE["cultura"])
+    a, b = round(n * 0.4), round(n * 0.8)
+    return list(zip((0, a + 1, b + 1), (a, b, n), nomi))
+
+
 def frase_finale(quiz):
-    """Saluto finale dei video lunghi (punteggio, like, condividi), prima dell'outro QDI."""
-    return quiz.get("voce", {}).get("finale")
+    """Chiusura dei video lunghi: quella scritta nel quiz, altrimenti Kira legge la pagella."""
+    v, p = quiz.get("voce", {}), pagella(quiz)
+    if "finale" in v or not p: return v.get("finale")
+    return ("Scopri il tuo punteggio! " + " ".join(f"Da {da} a {a}: {nome}!" for da, a, nome in p)
+            + " Scrivi il tuo nei commenti!")
+
+
+# Domanda bonus: SOLO due scelte, ognuna con la sua azione, e le azioni cambiano da un bonus all'altro
+# (logica di Secondo, 15/12/2026). Nome -> (scritta, emoji, frase di Kira); {x} e' la scelta.
+AZIONI = {
+    "mi_piace": ("Metti mi piace", "1f44d", "metti mi piace"),
+    "commenta": ("Commenta {x}", None, "scrivi {x} nei commenti"),
+    "iscriviti": ("Iscriviti", "1f514", "iscriviti al canale"),
+    "condividi": ("Condividi", None, "condividi il video"),
+}
+COPPIE = [("mi_piace", "commenta"), ("commenta", "iscriviti"), ("condividi", "mi_piace"),
+          ("iscriviti", "commenta"), ("commenta", "condividi"), ("mi_piace", "iscriviti")]
+
+
+def bonus(quiz, occupati=()):
+    """{indice domanda: bonus}: "chi preferisci?" senza punti, fra una domanda e l'altra.
+    Nel quiz: "bonus": [{"a": "Goku", "b": "Vegeta"}]. Facoltativi: "domanda", "dopo" (posto fisso),
+    "azione_a"/"azione_b" (se no girano secondo COPPIE), "img_a"/"emoji_a" e "img_b"/"emoji_b"."""
+    lista, n = quiz.get("bonus") or [], len(quiz["domande"])
+    vietati = {int(i) for i, _ in quiz.get("capitoli") or []} | {indice_meta(n)} | set(occupati)
+    out = {int(b["dopo"]): b for b in lista if "dopo" in b and 0 < int(b["dopo"]) < n}
+    liberi = [b for b in lista if "dopo" not in b]
+    for k, b in enumerate(liberi):
+        ideale = round(n * (k + 1) / (len(liberi) + 1))
+        posti = [i for i in range(3, n - 2) if i not in vietati and all(abs(i - o) >= 3 for o in out)]
+        if posti: out[min(posti, key=lambda i: abs(i - ideale))] = b
+    giro = {}
+    for k, i in enumerate(sorted(out)):
+        ca, cb = COPPIE[k % len(COPPIE)]; b = {"domanda": "Chi preferisci?", "azione_a": ca, "azione_b": cb, **out[i]}
+        if b["azione_a"] == b["azione_b"] != "commenta": raise SystemExit(f"Bonus {b['a']}/{b['b']}: le due scelte chiedono la stessa azione")
+        giro[i] = b
+    return giro
+
+
+def frase_bonus(b):
+    di = lambda l: AZIONI[b["azione_" + l]][2].format(x=b[l])
+    return b.get("voce") or (f"Domanda bonus! {b['domanda']} {b['a']} o {b['b']}? "
+                             f"Se scegli {b['a']}, {di('a')}. Se scegli {b['b']}, {di('b')}!")
 
 
 def indice_cta(quiz):
@@ -285,7 +354,9 @@ def copione(quiz):
     righe = [frase_hook(quiz)]
     meta = indice_meta(len(quiz["domande"]))
     sf = sfide(quiz, occupati=[indice_cta(quiz)])
+    bo = bonus(quiz, occupati=[indice_cta(quiz)])
     for i, d in enumerate(quiz["domande"]):
+        if i in bo: righe.append(frase_bonus(bo[i]))
         if i == meta and frase_meta(quiz): righe.append(frase_meta(quiz))
         if i in sf: righe.append(sf[i][2])
         if i in cap: righe.append(frase_livello_di(quiz, i, cap[i]))

@@ -258,6 +258,12 @@ Network access. Aggiungi i domini, lascia spuntato "Allow package managers".
 Il server Airtable non si collega (403 dal proxy). Senza, niente pesca
 automatica dei video da emulare.
 
+## Curiosità, domanda bonus e pagella finale (quiz lunghi)
+- `schermate.py`: grafica della pagella e del bonus. Logica e frasi di Kira in `voce.py` (`PAGELLE`, `AZIONI`, `COPPIE`).
+- `cerca_foto.py quiz/x.json`: foto vere per i bonus (Wikipedia, Wikimedia, Pexels, web) con i crediti. `--prova "wiki | Totò"`
+  mostra 12 alternative. Le foto restano in `assets/bonus/`, solo sul PC. Usa le ricerche di `notizie-video-factory`.
+- Campi del quiz e regole: `CLAUDE.md`, "Interazione nei quiz lunghi".
+
 ## Short che promuovono il video lungo
 
 ```bash

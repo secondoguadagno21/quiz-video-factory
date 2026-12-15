@@ -75,9 +75,9 @@ Valgono per OGNI video e OGNI sessione. Non si derogano senza un ordine esplicit
 - **Barra del tempo**: `assets/brand/barra.mov`, creata da `crea_barra.py` (la mascotte 3D ride, ci pensa, si spaventa).
   La vecchia è `barra-vecchia-qdi.mov`. Sigla, CTA e outro sono
   rifatti il 15/12/2026 da `crea_clip.py` (logo 3D, pezzi grafici in `logo3d.py`); le vecchie sono `*-vecchia-qdi.mp4`. I riquadri
-  dell'outro stanno dove stavano prima, il cerchio al centro è per il pulsante Iscriviti di YouTube. `transizione.mp4` ha ancora la vecchia mascotte.
-- **In prova, spento finché Secondo non dà l'ok (15/12/2026)**: domande a tutto schermo nel 16:9 (`"domande_grandi": true` in
-  `brand.json` → `formati.youtube`; per una prova `QDI_GRANDI=1`) e nuova transizione "Ora si fa dura!" (`python crea_clip.py transizione`).
+  dell'outro stanno dove stavano prima, il cerchio al centro è per il pulsante Iscriviti di YouTube.
+- **Domande a tutto schermo nel 16:9** (ok di Secondo, 15/12/2026): `"domande_grandi": true` in `brand.json`. Transizione fra i
+  livelli: "Ora si fa dura!" (`crea_clip.py transizione`); la vecchia è `transizione-vecchia-qdi.mp4`.
 - **Font unico dal 15/12/2026 (scelto da Secondo): QuizTondo** (`assets/fonts/QuizTondo-Regular.ttf`), per video, copertine,
   logo e banner. È Luckiest Guy (Google Fonts) sistemato da `crea_font.py`: solo maiuscole e accenti centrati. Non usare il
   Luckiest Guy originale: le minuscole escono miste. Non ha il simbolo √. Anton e Bebas restano solo per i video vecchi.
@@ -136,6 +136,28 @@ Valgono per OGNI video e OGNI sessione. Non si derogano senza un ordine esplicit
 - Frasi nuove di un quiz già registrato: `python importa_voce.py quiz/x.json --mancanti --gemini --trascrivi`
   (una richiesta). Se Gemini ne legge solo una parte, le mancanti si fanno una per una con `voce.di()` e si
   copiano in `.cache_voce/esterna/<firma>.wav`.
+
+## Interazione nei quiz lunghi (logica di Secondo, 15/12/2026: obbligatoria nei quiz nuovi)
+- **Curiosità in ogni risposta**: campo `spiegazione` in tutte le domande, massimo 60 caratteri, un fatto vero e verificato che
+  aggiunge qualcosa (non ripete la risposta). Nelle 10-15 più belle Kira la dice anche a voce, con `voce_risposta`
+  ("Risposta B: Mercurio! Lì un anno dura solo 88 giorni."). Serve anche contro i "contenuti ripetitivi" di YouTube.
+- **Pagella finale** ("Scopri il tuo punteggio!"): tre fasce (fino al 40%, all'80%, al 100%) con tre nomignoli simpatici legati al
+  tema, mai offensivi. Automatica dal tema (`voce.PAGELLE`); nel quiz si può scrivere `"pagella": "calcio"` oppure tre nomignoli su
+  misura `"pagella": ["Cerchi ancora la bussola", "Viaggiatore esperto", "Cristoforo Colombo"]` (massimo 28 caratteri), o `false`.
+  Meglio su misura. Nei quiz nuovi NON scrivere `voce.finale`: la frase di Kira con i nomignoli si crea da sola.
+- **Domanda bonus** ("Chi preferisci?", senza punti): SOLO due scelte, ognuna con un'azione diversa, e le azioni cambiano da un
+  bonus all'altro (mi piace, commenta X, iscriviti, condividi). Mai una terza opzione. Nel quiz:
+  `"bonus": [{"a": "Goku", "b": "Vegeta"}, {"a": "Vino", "b": "Caffè", "domanda": "A cosa non rinunci?", "emoji_a": "1f377", "emoji_b": "2615"}]`.
+  Posto e azioni girano da soli; facoltativi `dopo`, `azione_a`, `azione_b`, `img_a`, `img_b` (immagini 16:9 circa). Nomi corti.
+  **3-4 bonus ogni 50 domande**, sempre nei temi con personaggi (calcio, film, canzoni, anime, TV); negli altri 2-3 se viene naturale.
+- **Foto vere nei bonus, quando possibile** (Secondo, 15/12/2026): nel quiz `foto_a` e `foto_b`, poi `python cerca_foto.py quiz/x.json`
+  PRIMA del montaggio. Persone e luoghi (nome esatto della pagina Wikipedia): `"wiki | Alberto Sordi"`; oggetti e cibo: `"pexels | espresso coffee cup"` (in inglese);
+  personaggi di film e anime: `"web | https://indirizzo/foto.jpg | Nome sito"`, trovata con Google Immagini. Guardare SEMPRE
+  `out/<quiz>-provino-foto.jpg`: la prima ricerca di Totò ha dato la sua tomba. Deve essere il volto della persona, riconoscibile e da sola. Se non lo è: `python cerca_foto.py --prova "wiki | Totò"` mostra 12 alternative numerate in `out/prova-foto.jpg`, e si aggiunge `| numero` in fondo. Mai foto
+  col marchio di un'agenzia. I crediti vanno da soli in descrizione. Senza foto adatta: emoji 3D, o il nome scritto grande.
+  Per film e anime vale il rischio già accettato sopra (Content ID): immagini ferme, una per personaggio.
+- **Durata**: con curiosità e bonus va bene fino a 20 minuti (questo vale più dei "10-15 minuti" scritti altrove).
+- Da provare a vedere dai numeri: se sui bonus la curva di YouTube scende, se ne mettono meno.
 
 ## Contenuto
 - Formato YouTube di riferimento: 10–15 minuti, ~50 domande, 3 livelli di difficoltà

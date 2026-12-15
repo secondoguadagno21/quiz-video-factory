@@ -88,6 +88,7 @@ def metadati(quiz, brand, timeline=None):
         f"{n}: https://www.youtube.com/playlist?list={i}" for n, i in pl))
     parti.append("💬 " + (yt.get("commento_cta") or "Quante ne hai indovinate? Scrivi il tuo punteggio nei commenti!"))
     if brand.get("descrizione_footer"): parti.append(brand["descrizione_footer"].strip())
+    if yt.get("crediti_foto"): parti.append(yt["crediti_foto"])     # foto dei bonus: la citazione e' obbligatoria
     if brand.get("hashtag"): parti.append(brand["hashtag"])
     desc = "\n\n".join(p for p in parti if p)
     if len(desc) > 5000: sys.exit("Descrizione oltre 5000 caratteri.")
