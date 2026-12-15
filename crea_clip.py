@@ -1,5 +1,5 @@
 """Sigla, "iscriviti" e finale QDI (16:9) con logo 3D e font tondo.
-Uso: python crea_clip.py [intro|cta|outro ...] [--cartella out] [--foto 0.5,1.2]   (--foto: solo fotogrammi di prova)
+Uso: python crea_clip.py [intro|cta|outro|transizione ...] [--cartella out] [--foto 0.5,1.2]   (--foto: solo fotogrammi di prova)
 I riquadri del finale stanno dove stavano nel vecchio outro: la schermata finale di YouTube va bene com'e'."""
 import math, os, random, subprocess, sys
 from functools import lru_cache
@@ -9,8 +9,8 @@ from logo3d import scritta, raggi, stellina, scala, FONT, NAVY, V, B, R, G
 W, H, FPS = 1920, 1080, 30
 QF = os.path.dirname(os.path.abspath(__file__)); BR = os.path.join(QF, "assets", "brand")
 MUSICA = ("assets/musica/Groove - Dyalla.mp3", 10.1)            # brano e secondo in cui "parte"
-TEMA = {"intro": ((8, 62, 205), (22, 118, 250)), "cta": ((92, 24, 190), (146, 58, 245)), "outro": ((8, 62, 205), (22, 118, 250))}
-SEC = {"intro": 4.2, "cta": 4.0, "outro": 10.0}
+TEMA = {"intro": ((8, 62, 205), (22, 118, 250)), "cta": ((92, 24, 190), (146, 58, 245)), "outro": ((8, 62, 205), (22, 118, 250)), "transizione": ((8, 62, 205), (22, 118, 250))}
+SEC = {"intro": 4.2, "cta": 4.0, "outro": 10.0, "transizione": 1.8}
 BOX = [(138, 298, 842, 694), (1078, 298, 1782, 694)]            # 704x396: 16:9 esatto
 TONDO = (960, 868, 122)                                        # posto per il pulsante Iscriviti di YouTube
 
@@ -141,19 +141,32 @@ def outro(t):
     coriandoli(im, t, .35, 960, 500, 130, 11, 1.1)
     return lampo(im, max(1-t/.15, (t-9.7)/.3))
 
+def transizione(t):
+    """Fra un livello e l'altro: la faccina con gli occhiali sfreccia, frena al centro e riparte."""
+    im = base("transizione", t*4); u = frena(t, 0, .4); v = lim((t-1.42)/.33)**2
+    d = ImageDraw.Draw(im); rnd = random.Random(4); forza = (1-u)+v      # righe di velocita'
+    for _ in range(26):
+        y, l, s, x = rnd.randint(0, H), rnd.randint(300, 900), rnd.randint(5, 16), rnd.randint(-400, W)
+        if forza > .05: x = (x-t*5200) % (W+900)-900; d.rounded_rectangle((x, y, x+l*min(1, forza), y+s), s//2, fill=(190, 235, 255, 255))
+    posa(im, faccia("occhiali", 760), 480+2000*(1-u)-2600*v, 540-10*abs(math.sin(t*9)), 1, -25*(1-u)+25*v+4*math.sin(t*9)*(u > .95))
+    posa(im, testo("ORA SI FA", "B", w=860), 1360-2600*v, 400, rimbalzo(t, .3, .35))
+    posa(im, testo("DURA!", "G", w=880, size=420), 1360-2600*v, 690, rimbalzo(t, .5, .35)*colpo(t, .95, .35, .08), 3*math.sin(t*12))
+    return lampo(im, max(.8*(1-t/.1), .9*(t-1.7)/.1))
+
 # ---- audio: musica del canale + effetti sui momenti chiave ----
 SUONI = {"intro": [("whoosh-grande.mp3", 0, .7), ("botto.wav", .58, .9), ("pop.wav", .73, .8), ("pop.wav", .84, .8), ("pop.wav", .95, .8), ("whoosh-cinematico.mp3", 1.0, .4), ("brillio.wav", 1.45, .7), ("pop.wav", 1.92, .7)],
          "cta": [("pop.wav", .1, .8), ("pop.wav", .47, .7), ("whoosh-cinematico.mp3", .55, .4), ("click.wav", CLIC, 1.3), ("brillio.wav", CLIC+.06, .9)],
          "outro": [("whoosh-grande.mp3", 0, .5), ("pop.wav", .32, .8), ("pop.wav", .47, .8), ("pop.wav", .72, .7), ("brillio.wav", 1.2, .6)]}
-PARTE = {"intro": .6, "cta": 0, "outro": .1}
+SUONI["transizione"] = [("whoosh-grande.mp3", 0, .7), ("pop.wav", .32, .8), ("botto.wav", .5, .7), ("whoosh-cinematico.mp3", 1.3, .5)]
+PARTE = {"transizione": 0, "intro": .6, "cta": 0, "outro": .1}
 def audio(nome, out):
     d, (mus, t0) = SEC[nome], MUSICA; ing = ["-ss", f"{t0-PARTE[nome]}", "-t", f"{d}", "-i", os.path.join(QF, mus)]
     via = 1.5 if nome == "outro" else .6
-    fl = [f"[0:a]aresample=44100,aformat=channel_layouts=stereo,volume=0.55,afade=t=in:d=0.05,afade=t=out:st={d-via}:d={via}[m]"]; lab = "[m]"
+    fl = [f"[0:a]aresample=44100,aformat=channel_layouts=stereo,volume={0 if nome == 'transizione' else 0.55},afade=t=in:d=0.05,afade=t=out:st={d-via}:d={via}[m]"]; lab = "[m]"
     for i, (f, t, v) in enumerate(SUONI[nome], 1):
         ing += ["-i", os.path.join(QF, "assets", "sfx", f)]; ms = int(t*1000)
         fl.append(f"[{i}:a]aresample=44100,aformat=channel_layouts=stereo,volume={v},adelay={ms}|{ms}[s{i}]"); lab += f"[s{i}]"
-    fl.append(f"{lab}amix=inputs={len(SUONI[nome])+1}:duration=first:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11,aresample=44100,apad,atrim=0:{d}[a]")
+    fl.append(f"{lab}amix=inputs={len(SUONI[nome])+1}:duration=first:normalize=0,loudnorm=I={-19 if nome == 'transizione' else -14}:TP=-1.5:LRA=11,aresample=44100,apad,atrim=0:{d}[a]")
     subprocess.run(["ffmpeg", "-v", "error", "-y", *ing, "-filter_complex", ";".join(fl), "-map", "[a]", out], check=True)
 
 def quadro(a): return globals()[a[0]](a[1]/FPS).convert("RGB").tobytes()
@@ -168,8 +181,8 @@ def monta(nome, out):
 if __name__ == "__main__":
     a = sys.argv[1:]; op = lambda k, v: a[a.index(k)+1] if k in a else v
     cart, foto = op("--cartella", BR), op("--foto", None); os.makedirs(cart, exist_ok=True)
-    FILE = {"intro": "intro.mp4", "cta": "cta-iscriviti.mp4", "outro": "outro.mp4"}
-    for nome in [x for x in a if x in FILE] or list(FILE):
+    FILE = {"intro": "intro.mp4", "cta": "cta-iscriviti.mp4", "outro": "outro.mp4", "transizione": "transizione.mp4"}
+    for nome in [x for x in a if x in FILE] or ["intro", "cta", "outro"]:
         if foto:
             for t in foto.split(","): globals()[nome](float(t)).convert("RGB").save(os.path.join(cart, f"{nome}-{t}.png"))
         else: monta(nome, os.path.join(cart, FILE[nome]))

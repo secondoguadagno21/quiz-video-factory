@@ -221,8 +221,13 @@ def stella(d, piena, c, out):
     return out
 
 
-def card(w, h, lettera, testo, stato, c, fonts, out):
-    """stato: 'neutra' | 'giusta' | 'spenta'."""
+def corpo_card(testi, w, h, path):
+    """Corpo unico per le quattro risposte: il piu' grande con cui stanno tutte, anche su due righe."""
+    return min(riquadro(t.upper(), path, int(h * 0.56), w - h * 1.27, h * 0.84, 1.0)[1] for t in testi)
+
+
+def card(w, h, lettera, testo, stato, c, fonts, out, corpo=None):
+    """stato: 'neutra' | 'giusta' | 'spenta'. corpo: misura del testo (da corpo_card), anche su due righe."""
     pad = max(10, h // 8)
     img = Image.new("RGBA", (w + pad * 2, h + pad * 2), (0, 0, 0, 0))
     dr = ImageDraw.Draw(img)
@@ -250,8 +255,14 @@ def card(w, h, lettera, testo, stato, c, fonts, out):
         col_l, col_t = navy, navy
     fl = font(fonts["titolo"], int(h * 0.56))
     dr.text((x0 + bordo + lab / 2, y0 + h / 2), lettera, font=fl, fill=col_l, anchor="mm")
-    ft = adatta(dr, testo.upper(), fonts["opzioni"], int(h * 0.50), w - lab - h * 0.45)
-    dr.text((x0 + bordo + lab + h * 0.22, y0 + h / 2 + h * 0.02), testo.upper(), font=ft, fill=col_t, anchor="lm")
+    if corpo:
+        righe, corpo = riquadro(testo.upper(), fonts["opzioni"], corpo, w - h * 1.27, h * 0.84, 1.0)
+        for k, riga in enumerate(righe):
+            dr.text((x0 + bordo + lab + h * 0.22, y0 + h * 0.52 + (k - (len(righe) - 1) / 2) * corpo), riga,
+                    font=font(fonts["opzioni"], corpo), fill=col_t, anchor="lm")
+    else:
+        ft = adatta(dr, testo.upper(), fonts["opzioni"], int(h * 0.50), w - lab - h * 0.45)
+        dr.text((x0 + bordo + lab + h * 0.22, y0 + h / 2 + h * 0.02), testo.upper(), font=ft, fill=col_t, anchor="lm")
     img = ombra(img, pad // 2, max(3, h // 20), 90) if stato == "neutra" else img
     img.save(out)
     return out, pad

@@ -91,6 +91,8 @@ class Factory:
         for k, p in self.f.items():
             if not os.path.exists(os.path.join(ROOT, p)):
                 sys.exit(f"Font mancante per '{k}': {p}")
+        # domande a tutto schermo nel 16:9: "domande_grandi" in brand.json (o QDI_GRANDI=1 per una prova)
+        self.grandi = self.layout == "griglia" and bool(fm.get("domande_grandi") or os.environ.get("QDI_GRANDI"))
         self.G = self._geometria()
         self.rot = rotazione
         # risorse ufficiali: solo quelle che esistono davvero
@@ -111,6 +113,21 @@ class Factory:
     def _geometria(self):
         """Misure calcolate sul formato: niente numeri magici copiati a mano."""
         W, H = self.W, self.H
+        if self.grandi:                              # 16:9 a tutto schermo: si legge anche dal telefono
+            cw, ch = int(W*0.468), int(H*0.168)
+            gx, gy = int(W*0.016), int(H*0.026)
+            x0 = (W - (cw*2 + gx)) // 2
+            bw = int(W*0.70)
+            return dict(
+                badge=(0, 0, 0, 0), badge_fs=int(H*0.05), q_y=int(H*0.03), q_fs=int(H*0.135), q_larg=0.77, q_alt=0.30,
+                card=(cw, ch), gap=(gx, gy), opt_x0=x0, opt_y0=int(H*0.352), lab_w=int(cw*0.115), opt_fs=int(H*0.09),
+                lab_fs=int(H*0.09), cd_y=int(H*0.80), cd_fs=int(H*0.145),
+                ok_y=int(H*0.745), ok_fs=int(H*0.125), ok_alt=0.225,
+                tit_fs=int(H*0.15), sub_fs=int(H*0.095), intro_y=0.10,
+                barra=(x0, int(H*0.80), cw*2 + gx, int(H*0.03)), barra_qdi=((W-bw)//2, int(H*0.722), bw),
+                logo=(int(H*0.185), int(H*0.025)), masc_h=int(H*0.33),
+                badge_d=int(H*0.165), badge_xy=(int(W*0.02), int(H*0.035)),
+            )
         if self.layout == "griglia":                 # 16:9 YouTube, opzioni 2x2
             cw, ch = int(W*0.435), int(H*0.125)
             gx, gy = int(W*0.021), int(H*0.037)
@@ -210,15 +227,18 @@ class Factory:
         pad = d // 8
         return (f"{REL}/badge{n}.png", self.G["badge_xy"][0] - pad, self.G["badge_xy"][1] - pad)
 
-    def png_card(self, tag, i, testo, stato):
+    def png_card(self, tag, i, testo, stato, corpo=None):
         G = self.G
         cw, ch = G["card"]; gx, gy = G["gap"]
         cols = 2 if self.layout == "griglia" else 1
         r, col = divmod(i, cols)
         x = G["opt_x0"] + col*(cw + gx); y = G["opt_y0"] + r*(ch + gy)
         nome = f"card_{tag}_{i}_{stato}.png"
-        _, pad = grafica.card(cw, ch, "ABCD"[i], testo, stato, self.c, self.f, os.path.join(TMP, nome))
+        _, pad = grafica.card(cw, ch, "ABCD"[i], testo, stato, self.c, self.f, os.path.join(TMP, nome), corpo)
         return (f"{REL}/{nome}", x - pad, y - pad)
+
+    def corpo(self, opzioni):
+        return grafica.corpo_card(opzioni, *self.G["card"], self.f["opzioni"]) if self.grandi else None
 
     # ---------- sfondo ----------
     def make_bg(self):
@@ -392,7 +412,7 @@ class Factory:
     # ---------- spezzoni ----------
     def intro(self, titolo, sottotitolo, dur, hook, emoji=None, emoji_testo=None):
         G, c, f = self.G, self.c, self.f
-        y = int(self.H*0.22)
+        y = int(self.H*G.get("intro_y", 0.22))
         liv = []
         if emoji and os.path.exists(os.path.join(ROOT, emoji)):
             # faccina 3D da social (urlo, "mmm", pagliaccio) per la risata iniziale: entra con un
@@ -493,7 +513,7 @@ class Factory:
             dur = round(max(dur - self.barra_len, vd + 0.6) + self.barra_len, 2)
         liv = [self.png_badge(idx + 1) + (None,)]
         # ogni card entra con un rimbalzo (piccola -> 112% -> 100%)
-        liv += [self.anima(self.png_card(f"q{idx}", i, op, "neutra"), grafica.POP, f"pq{idx}_{i}")
+        liv += [self.anima(self.png_card(f"q{idx}", i, op, "neutra", self.corpo(opzioni)), grafica.POP, f"pq{idx}_{i}")
                 + (entra[i],) for i, op in enumerate(opzioni)]
         ev = [("domanda", 0)] + [("tick", t) for t in entra] + ([("voce:" + v, 0.25)] if v else [])
         if self.R["barra"]:
@@ -517,10 +537,11 @@ class Factory:
         vf  = self.righe(f"rt{idx}", rq, f["domanda"], qfs, f"{c['testo']}@0.8", qy, int(qfs * 1.12), bordo=5)
         testo = spiega or "RISPOSTA GIUSTA"
         rk, kfs = self.adatta(testo, "titolo", G["ok_fs"], 0.92, G["ok_alt"])
-        vf += self.righe(f"rok{idx}", rk, f["titolo"], kfs, c["accento"], G["ok_y"], int(kfs*1.12), bordo=5)
+        ky = G["ok_y"] + (max(0, int(self.H*G["ok_alt"] - len(rk)*kfs*1.12)//2) if self.grandi else 0)
+        vf += self.righe(f"rok{idx}", rk, f["titolo"], kfs, c["accento"], ky, int(kfs*1.12), bordo=5)
         liv = [self.png_badge(idx + 1) + (None,)]
         for i, op in enumerate(opzioni):
-            card = self.png_card(f"r{idx}", i, op, "giusta" if i == giusta else "spenta")
+            card = self.png_card(f"r{idx}", i, op, "giusta" if i == giusta else "spenta", self.corpo(opzioni))
             if i == giusta: card = self.anima(card, grafica.PULSA, f"pr{idx}")   # la giusta pulsa
             liv.append(card + (0.0 if i == giusta else None,))
         # coriandoli QDI che esplodono dal centro della risposta giusta

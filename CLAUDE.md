@@ -76,6 +76,8 @@ Valgono per OGNI video e OGNI sessione. Non si derogano senza un ordine esplicit
   La vecchia è `barra-vecchia-qdi.mov`. Sigla, CTA e outro sono
   rifatti il 15/12/2026 da `crea_clip.py` (logo 3D, pezzi grafici in `logo3d.py`); le vecchie sono `*-vecchia-qdi.mp4`. I riquadri
   dell'outro stanno dove stavano prima, il cerchio al centro è per il pulsante Iscriviti di YouTube. `transizione.mp4` ha ancora la vecchia mascotte.
+- **In prova, spento finché Secondo non dà l'ok (15/12/2026)**: domande a tutto schermo nel 16:9 (`"domande_grandi": true` in
+  `brand.json` → `formati.youtube`; per una prova `QDI_GRANDI=1`) e nuova transizione "Ora si fa dura!" (`python crea_clip.py transizione`).
 - **Font unico dal 15/12/2026 (scelto da Secondo): QuizTondo** (`assets/fonts/QuizTondo-Regular.ttf`), per video, copertine,
   logo e banner. È Luckiest Guy (Google Fonts) sistemato da `crea_font.py`: solo maiuscole e accenti centrati. Non usare il
   Luckiest Guy originale: le minuscole escono miste. Non ha il simbolo √. Anton e Bebas restano solo per i video vecchi.
