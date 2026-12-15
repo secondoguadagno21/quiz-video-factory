@@ -236,9 +236,10 @@ Valgono per OGNI video e OGNI sessione. Non si derogano senza un ordine esplicit
   (la spiegazione può diventare il testo della risposta letta da Kira).
 
 ## Ultimate Panda Quiz (canale inglese, 15/12/2026)
+- **Prima di ogni lavoro leggi** `YOUTUBE\01 CANALI ATTIVI\Ultimate Panda Quiz\ISTRUZIONI E PROGRESSI - leggere sempre.md` e aggiornalo alla fine.
 - Stesso motore, lanciato con `python panda.py <programma> ...` (marchio `brand-panda.json`, testi in `lingua_en.py`, grafiche in `assets/brand-panda/`). Senza `panda.py` resta tutto italiano.
 - Quiz in `quiz/en/`. Voce: `python panda.py importa_voce.py quiz/en/x.json --gemini --trascrivi`; video: `python panda.py build.py quiz/en/x.json --formato youtube`;
   copertine `copertina_panda.py`; testi `testi_panda.py`. Curiosità detta a voce in OGNI risposta. **Carica Secondo**: il canale è su un altro account Google.
 - **Say the Word on Beat** (`say_the_word.py`): 4 parole per livello, 5 giri; le 4 parole in fila, dette ad alta voce, formano una **frase buffa**
-  svelata alla fine (cat-eight-hot-dog = "Cat ate hot dog!"). Musica creata dal programma, mai basi di altri.
+  svelata alla fine in inglese corretto (cat-eight-hot-dog = "The cat ate a hot dog!"). Musica creata dal programma, mai basi di altri.
 - Cause della sospensione, idee recuperabili e cosa fare alla risposta di YouTube: `YOUTUBE\01 CANALI ATTIVI\Ultimate Panda Quiz\PIANO DI RIENTRO - leggere prima.md`.

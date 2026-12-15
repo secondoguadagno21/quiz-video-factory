@@ -1,8 +1,109 @@
-{"livelli": [
-  {"nome": "EASY", "bpm": 100, "parole": ["cat","eight","hot","dog"], "frase": ["CAT","ATE","HOT","DOG!"], "battute": ["TOO EASY!","KEEP GOING!","OH NO...","ALMOST...","SAY IT ALL!"]},
-  {"nome": "FASTER", "bpm": 122, "parole": ["eye","saw","bear","poop"], "frase": ["I","SAW","BEAR","POOP!"], "battute": ["KEEP UP!","WAIT, WHAT?","FASTER!","OH NO...","SAY IT ALL!"]},
-  {"nome": "INSANE", "bpm": 145, "parole": ["six","seven","eight","nine"], "frase": ["SIX!","SEVEN","ATE","NINE!"], "battute": ["SIX SEVEN!","MY TONGUE!","HELP!","TOO FAST!","FINAL ROUND!"]}],
+{
+ "livelli": [
+  {
+   "nome": "EASY",
+   "bpm": 100,
+   "parole": [
+    "cat",
+    "eight",
+    "hot",
+    "dog"
+   ],
+   "frase": [
+    "the CAT ATE",
+    "a HOT DOG!"
+   ],
+   "battute": [
+    "TOO EASY!",
+    "KEEP GOING!",
+    "OH NO...",
+    "ALMOST...",
+    "SAY IT ALL!"
+   ],
+   "voce_frase": "vera1"
+  },
+  {
+   "nome": "FASTER",
+   "bpm": 122,
+   "parole": [
+    "eye",
+    "saw",
+    "bear",
+    "poop"
+   ],
+   "frase": [
+    "I SAW",
+    "BEAR POOP!"
+   ],
+   "battute": [
+    "KEEP UP!",
+    "WAIT, WHAT?",
+    "FASTER!",
+    "OH NO...",
+    "SAY IT ALL!"
+   ],
+   "voce_frase": "vera4"
+  },
+  {
+   "nome": "INSANE",
+   "bpm": 145,
+   "parole": [
+    "six",
+    "seven",
+    "eight",
+    "nine"
+   ],
+   "frase": [
+    "hey SIX,",
+    "SEVEN ATE NINE!"
+   ],
+   "battute": [
+    "SIX SEVEN!",
+    "MY TONGUE!",
+    "HELP!",
+    "TOO FAST!",
+    "FINAL ROUND!"
+   ],
+   "voce_frase": "vera10"
+  }
+ ],
  "parole": {
-  "cat": {"emoji": "1f431"}, "eight": {"cifra": "8", "col": "B"}, "hot": {"emoji": "1f975"}, "dog": {"emoji": "1f436"},
-  "eye": {"emoji": "1f441"}, "saw": {"emoji": "1fa9a"}, "bear": {"emoji": "1f43b"}, "poop": {"emoji": "1f4a9"},
-  "six": {"cifra": "6", "col": "G"}, "seven": {"cifra": "7", "col": "R"}, "nine": {"cifra": "9", "col": "V"}}}
+  "cat": {
+   "emoji": "1f431"
+  },
+  "eight": {
+   "cifra": "8",
+   "col": "B"
+  },
+  "hot": {
+   "emoji": "1f975"
+  },
+  "dog": {
+   "emoji": "1f436"
+  },
+  "eye": {
+   "emoji": "1f441"
+  },
+  "saw": {
+   "emoji": "1fa9a"
+  },
+  "bear": {
+   "emoji": "1f43b"
+  },
+  "poop": {
+   "emoji": "1f4a9"
+  },
+  "six": {
+   "cifra": "6",
+   "col": "G"
+  },
+  "seven": {
+   "cifra": "7",
+   "col": "R"
+  },
+  "nine": {
+   "cifra": "9",
+   "col": "V"
+  }
+ }
+}

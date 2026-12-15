@@ -1,0 +1,345 @@
+{
+ "sottotitolo": "10 LEVELS  •  10 SILLY SENTENCES",
+ "clip_dopo": 5,
+ "outro": true,
+ "livelli": [
+  {
+   "nome": "EASY",
+   "bpm": 97,
+   "parole": [
+    "cat",
+    "eight",
+    "hot",
+    "dog"
+   ],
+   "frase": [
+    "the CAT ATE",
+    "a HOT DOG!"
+   ],
+   "voce_frase": "vera1",
+   "battute": [
+    "TOO EASY!",
+    "KEEP GOING!",
+    "NICE!",
+    "ALMOST...",
+    "SAY IT ALL!"
+   ]
+  },
+  {
+   "nome": "FASTER",
+   "bpm": 103,
+   "parole": [
+    "eye",
+    "sea",
+    "pig",
+    "fly"
+   ],
+   "frase": [
+    "I SEE",
+    "a PIG FLY!"
+   ],
+   "voce_frase": "vera2",
+   "battute": [
+    "KEEP UP!",
+    "WAIT, WHAT?",
+    "FASTER!",
+    "OH NO...",
+    "SAY IT ALL!"
+   ]
+  },
+  {
+   "nome": "SILLY",
+   "bpm": 109,
+   "parole": [
+    "eye",
+    "heart",
+    "sock",
+    "soup"
+   ],
+   "frase": [
+    "I LOVE",
+    "SOCK SOUP!"
+   ],
+   "voce_frase": "vera3",
+   "battute": [
+    "YUMMY?",
+    "HMMM...",
+    "KEEP UP!",
+    "NO PEEKING!",
+    "SAY IT ALL!"
+   ],
+   "senza_parole": true
+  },
+  {
+   "nome": "GROSS",
+   "bpm": 115,
+   "parole": [
+    "eye",
+    "saw",
+    "bear",
+    "poop"
+   ],
+   "frase": [
+    "I SAW",
+    "BEAR POOP!"
+   ],
+   "voce_frase": "vera4",
+   "battute": [
+    "EWWW!",
+    "OH NO...",
+    "GROSS!",
+    "NO PEEKING!",
+    "SAY IT ALL!"
+   ],
+   "senza_parole": true
+  },
+  {
+   "nome": "WILD",
+   "bpm": 120,
+   "parole": [
+    "dog",
+    "wood",
+    "bee",
+    "king"
+   ],
+   "frase": [
+    "the DOG",
+    "WOULD BE KING!"
+   ],
+   "voce_frase": "vera5",
+   "battute": [
+    "WOOF!",
+    "BUZZ!",
+    "GOOD BOY!",
+    "TRICKY!",
+    "SAY IT ALL!"
+   ],
+   "senza_parole": true
+  },
+  {
+   "nome": "BANANAS",
+   "bpm": 126,
+   "parole": [
+    "donut",
+    "kiss",
+    "zombie",
+    "feet"
+   ],
+   "frase": [
+    "DON'T KISS",
+    "ZOMBIE FEET!"
+   ],
+   "voce_frase": "vera6",
+   "battute": [
+    "MWAH!",
+    "YUCK!",
+    "RUN!",
+    "BRAINS...",
+    "TRUST ME!"
+   ],
+   "senza_parole": true,
+   "memoria": true
+  },
+  {
+   "nome": "STINKY",
+   "bpm": 131,
+   "parole": [
+    "panda",
+    "nose",
+    "eye",
+    "toot"
+   ],
+   "frase": [
+    "the PANDA",
+    "KNOWS I TOOT!"
+   ],
+   "voce_frase": "vera7",
+   "battute": [
+    "HEY, ME!",
+    "SHHH...",
+    "NOT ME!",
+    "WHO DID IT?",
+    "UH-OH..."
+   ],
+   "senza_parole": true,
+   "memoria": true
+  },
+  {
+   "nome": "IMPOSSIBLE",
+   "bpm": 137,
+   "parole": [
+    "lettuce",
+    "fly",
+    "toilet",
+    "rocket"
+   ],
+   "frase": [
+    "LET US FLY",
+    "the TOILET ROCKET!"
+   ],
+   "voce_frase": "vera8",
+   "battute": [
+    "SALAD?!",
+    "3, 2, 1...",
+    "BUZZ!",
+    "HOLD ON!",
+    "BLAST OFF!"
+   ],
+   "senza_parole": true,
+   "memoria": true
+  },
+  {
+   "nome": "INSANE",
+   "bpm": 143,
+   "parole": [
+    "shark",
+    "eight",
+    "grandma",
+    "pants"
+   ],
+   "frase": [
+    "the SHARK ATE",
+    "GRANDMA'S PANTS!"
+   ],
+   "voce_frase": "vera9",
+   "battute": [
+    "CHOMP!",
+    "POOR GRANDMA",
+    "MY TONGUE!",
+    "HELP!",
+    "HOLD ON!"
+   ],
+   "senza_parole": true,
+   "memoria": true
+  },
+  {
+   "nome": "FINAL BOSS",
+   "bpm": 150,
+   "parole": [
+    "six",
+    "seven",
+    "eight",
+    "nine"
+   ],
+   "frase": [
+    "hey SIX,",
+    "SEVEN ATE NINE!"
+   ],
+   "voce_frase": "vera10",
+   "battute": [
+    "SIX SEVEN!",
+    "MY TONGUE!",
+    "HELP!",
+    "TOO FAST!",
+    "FINAL ROUND!"
+   ],
+   "senza_parole": true,
+   "memoria": true
+  }
+ ],
+ "parole": {
+  "cat": {
+   "emoji": "1f431"
+  },
+  "hot": {
+   "emoji": "1f975"
+  },
+  "dog": {
+   "emoji": "1f436"
+  },
+  "eye": {
+   "emoji": "1f441"
+  },
+  "saw": {
+   "emoji": "1fa9a"
+  },
+  "bear": {
+   "emoji": "1f43b"
+  },
+  "poop": {
+   "emoji": "1f4a9"
+  },
+  "sea": {
+   "emoji": "1f30a"
+  },
+  "pig": {
+   "emoji": "1f437"
+  },
+  "fly": {
+   "emoji": "1fab0"
+  },
+  "heart": {
+   "emoji": "2764"
+  },
+  "sock": {
+   "emoji": "1f9e6"
+  },
+  "soup": {
+   "emoji": "1f372"
+  },
+  "wood": {
+   "emoji": "1fab5"
+  },
+  "bee": {
+   "emoji": "1f41d"
+  },
+  "king": {
+   "emoji": "1f934"
+  },
+  "donut": {
+   "emoji": "1f369"
+  },
+  "kiss": {
+   "emoji": "1f48b"
+  },
+  "zombie": {
+   "emoji": "1f9df"
+  },
+  "feet": {
+   "emoji": "1f9b6"
+  },
+  "shark": {
+   "emoji": "1f988"
+  },
+  "grandma": {
+   "emoji": "1f475"
+  },
+  "pants": {
+   "emoji": "1f456"
+  },
+  "panda": {
+   "emoji": "1f43c"
+  },
+  "nose": {
+   "emoji": "1f443"
+  },
+  "toot": {
+   "emoji": "1f4a8"
+  },
+  "lettuce": {
+   "emoji": "1f96c"
+  },
+  "toilet": {
+   "emoji": "1f6bd"
+  },
+  "rocket": {
+   "emoji": "1f680"
+  },
+  "eight": {
+   "cifra": "8",
+   "col": "B"
+  },
+  "six": {
+   "cifra": "6",
+   "col": "G"
+  },
+  "seven": {
+   "cifra": "7",
+   "col": "R"
+  },
+  "nine": {
+   "cifra": "9",
+   "col": "V"
+  }
+ }
+}
