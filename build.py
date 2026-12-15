@@ -118,12 +118,12 @@ class Factory:
             bw = int(W*0.62)
             return dict(
                 badge=(int(W*0.042), int(H*0.055), int(W*0.20), int(H*0.065)),
-                badge_fs=int(H*0.042), q_y=int(H*0.185), q_fs=int(H*0.062), q_wrap=46,
-                q_lh=int(H*0.078), card=(cw, ch), gap=(gx, gy), opt_x0=x0,
+                badge_fs=int(H*0.042), q_y=int(H*0.17), q_fs=int(H*0.092), q_larg=0.90, q_alt=0.235,
+                card=(cw, ch), gap=(gx, gy), opt_x0=x0,
                 opt_y0=int(H*0.42), lab_w=int(cw*0.115), opt_fs=int(H*0.058),
                 lab_fs=int(H*0.068), cd_y=int(H*0.80), cd_fs=int(H*0.145),
-                ok_y=int(H*0.855), ok_fs=int(H*0.072),
-                tit_fs=int(H*0.105), sub_fs=int(H*0.072), tit_wrap=22,
+                ok_y=int(H*0.83), ok_fs=int(H*0.072), ok_alt=0.15,
+                tit_fs=int(H*0.105), sub_fs=int(H*0.072),
                 barra=(x0, int(H*0.735), cw*2 + gx, int(H*0.024)),     # barra generata
                 barra_qdi=((W-bw)//2, int(H*0.725), bw),                # barra ufficiale
                 logo=(int(H*0.15), int(H*0.025)), masc_h=int(H*0.26),
@@ -135,12 +135,12 @@ class Factory:
         bw = int(W*0.93)
         return dict(
             badge=(int(W*0.055), int(H*0.104), int(W*0.333), int(H*0.047)),
-            badge_fs=int(H*0.032), q_y=int(H*0.175), q_fs=int(H*0.044), q_wrap=20,
-            q_lh=int(H*0.054), card=(cw, ch), gap=(0, int(H*0.011)),
+            badge_fs=int(H*0.032), q_y=int(H*0.175), q_fs=int(H*0.052), q_larg=0.92, q_alt=0.17,
+            card=(cw, ch), gap=(0, int(H*0.011)),
             opt_x0=int(W*0.05), opt_y0=int(H*0.355), lab_w=int(W*0.12),
             opt_fs=int(H*0.046), lab_fs=int(H*0.052), cd_y=int(H*0.828),
-            cd_fs=int(H*0.088), ok_y=int(H*0.74), ok_fs=int(H*0.052), ok_wrap=22,
-            tit_fs=int(H*0.075), sub_fs=int(H*0.055), tit_wrap=14,
+            cd_fs=int(H*0.088), ok_y=int(H*0.74), ok_fs=int(H*0.046), ok_alt=0.12,
+            tit_fs=int(H*0.075), sub_fs=int(H*0.050),
             barra=(int(W*0.065), int(H*0.745), cw, int(H*0.014)),
             barra_qdi=((W-bw)//2, int(H*0.725), bw),
             logo=(int(H*0.085), int(H*0.02)), masc_h=int(H*0.14),
@@ -148,6 +148,10 @@ class Factory:
         )
 
     # ---------- utilita' di disegno ----------
+    def adatta(self, testo, chiave, size, larg, alt):
+        """Righe e corpo perche' il testo stia in un riquadro (larg e alt in parti di schermo)."""
+        return grafica.riquadro(testo, self.f[chiave], size, self.W * larg, self.H * alt)
+
     def righe(self, tag, lines, font, size, color, y0, lh, bordo=0):
         """Un drawtext per riga: solo cosi' ogni riga e' davvero centrata."""
         out = []
@@ -156,7 +160,7 @@ class Factory:
             tf = txtfile(f"{tag}_{i}.txt", ln)
             # expansion=none: un "78%" nel testo e' testo, non un comando di drawtext
             out.append(f"drawtext=fontfile='{font}':textfile='{tf}':expansion=none:fontsize={size}"
-                       f":fontcolor={color}{b}:x=(w-tw)/2:y={y0 + i*lh}")
+                       f":fontcolor={color}{b}:y_align=font:x=(w-tw)/2:y={y0 + i*lh}")
         return out
 
     def opzioni(self, tag, opzioni, giusta=None):
@@ -416,11 +420,11 @@ class Factory:
             y = ey + d + int(self.H * 0.09)
         vf  = [f"drawbox=x=0:y={y-int(self.H*0.04)}:w={self.W}:h={max(6,int(self.H*0.005))}"
                f":color={c['accento']}:t=fill"]
-        tit = wrap(titolo, G["tit_wrap"]); lh = int(G["tit_fs"]*1.12)
-        vf += self.righe("itit", tit, f["titolo"], G["tit_fs"], c["testo"], y, lh, bordo=5)
+        tit, tfs = self.adatta(titolo, "titolo", G["tit_fs"], 0.92, 0.30); lh = int(tfs*1.12)
+        vf += self.righe("itit", tit, f["titolo"], tfs, c["testo"], y, lh, bordo=5)
         y2  = y + len(tit)*lh + int(self.H*0.03)
-        sub = wrap(sottotitolo, G["tit_wrap"]+6); slh = int(G["sub_fs"]*1.12)
-        vf += self.righe("isub", sub, f["opzioni"], G["sub_fs"], c["accento"], y2, slh, bordo=3)
+        sub, sfs = self.adatta(sottotitolo, "opzioni", G["sub_fs"], 0.92, 0.16); slh = int(sfs*1.12)
+        vf += self.righe("isub", sub, f["opzioni"], sfs, c["accento"], y2, slh, bordo=3)
         yl  = y2 + len(sub)*slh + int(self.H*0.03)
         vf += [f"drawbox=x=0:y={yl}:w={self.W}:h={max(6,int(self.H*0.005))}:color={c['accento']}:t=fill"]
         # gancio: entro pochi secondi, con le parole chiave di titolo, descrizione e tag
@@ -451,7 +455,7 @@ class Factory:
         su = grafica.scritta(parti[0].upper(), f["opzioni"], int(H*0.085), (255, 255, 255, 255),
                              navy, max(4, H // 220), os.path.join(TMP, f"lvsu{idx}.png"))
         gr = grafica.scritta(diff, f["titolo"], int(H*0.26), grafica.rgb(c["accento"]),
-                             navy, max(8, H // 90), os.path.join(TMP, f"lvgr{idx}.png"))
+                             navy, max(8, H // 90), os.path.join(TMP, f"lvgr{idx}.png"), W * 0.86)
         liv = [pos(su, W // 2, int(H*0.20)) + (0.05,),
                self.anima(pos(gr, W // 2, int(H*0.45)), grafica.POP, f"lvp{idx}") + (0.15,)]
         d = int(H*0.12)
@@ -475,8 +479,10 @@ class Factory:
 
     def domanda(self, idx, q, opzioni, dur, frase=None):
         G, c, f = self.G, self.c, self.f
-        vf = self.righe(f"qt{idx}", wrap(q, G["q_wrap"]), f["domanda"],
-                        G["q_fs"], c["testo"], G["q_y"], G["q_lh"], bordo=3)
+        # la domanda riempie lo spazio fra il numero e le risposte, senza mai uscirne
+        rq, qfs = self.adatta(q, "domanda", G["q_fs"], G["q_larg"], G["q_alt"])
+        qy = G["q_y"] + max(0, int(self.H * G["q_alt"] - len(rq) * qfs * 1.12) // 2)
+        vf = self.righe(f"qt{idx}", rq, f["domanda"], qfs, c["testo"], qy, int(qfs * 1.12), bordo=5)
         # la domanda entra in dissolvenza scivolando dall'alto
         vf = [re.sub(r":y=(\d+)$", r":y='\1-40*pow(max(0,1-t/0.35),2)'", v) + ":alpha='min(1,t/0.3)'"
               for v in vf]
@@ -506,11 +512,12 @@ class Factory:
 
     def risposta(self, idx, q, opzioni, giusta, dur, spiega=None, frase=None):
         G, c, f = self.G, self.c, self.f
-        vf  = self.righe(f"rt{idx}", wrap(q, G["q_wrap"]), f["domanda"],
-                         int(G["q_fs"]*0.88), f"{c['testo']}@0.8", G["q_y"], G["q_lh"], bordo=3)
+        rq, qfs = self.adatta(q, "domanda", G["q_fs"], G["q_larg"], G["q_alt"])
+        qy = G["q_y"] + max(0, int(self.H * G["q_alt"] - len(rq) * qfs * 1.12) // 2)
+        vf  = self.righe(f"rt{idx}", rq, f["domanda"], qfs, f"{c['testo']}@0.8", qy, int(qfs * 1.12), bordo=5)
         testo = spiega or "RISPOSTA GIUSTA"
-        vf += self.righe(f"rok{idx}", wrap(testo, G.get("ok_wrap", G["q_wrap"]+8)), f["titolo"],
-                         G["ok_fs"], c["accento"], G["ok_y"], int(G["ok_fs"]*1.12), bordo=4)
+        rk, kfs = self.adatta(testo, "titolo", G["ok_fs"], 0.92, G["ok_alt"])
+        vf += self.righe(f"rok{idx}", rk, f["titolo"], kfs, c["accento"], G["ok_y"], int(kfs*1.12), bordo=5)
         liv = [self.png_badge(idx + 1) + (None,)]
         for i, op in enumerate(opzioni):
             card = self.png_card(f"r{idx}", i, op, "giusta" if i == giusta else "spenta")
@@ -533,12 +540,12 @@ class Factory:
         G, c, f = self.G, self.c, self.f
         # basso: testo sotto la mascotte, per titoli su due righe (schermata del punteggio)
         y, riga, sotto = (0.44, 0.72, 0.77) if basso else (0.33, 0.62, 0.68)
-        vf  = self.righe("octa", wrap(cta, G["tit_wrap"]), f["titolo"],
-                         int(G["tit_fs"]*0.9), c["testo"], int(self.H*y), int(G["tit_fs"]*1.05), bordo=5)
+        rc, cfs = self.adatta(cta, "titolo", int(G["tit_fs"]*0.9), 0.92, riga - y - 0.01)
+        vf  = self.righe("octa", rc, f["titolo"], cfs, c["testo"], int(self.H*y), int(cfs*1.12), bordo=5)
         vf += [f"drawbox=x=0:y={int(self.H*riga)}:w={self.W}"
                f":h={max(6,int(self.H*0.005))}:color={c['accento']}:t=fill"]
-        vf += self.righe("obr", wrap(brand, G["tit_wrap"]+6), f["cta"],
-                         G["sub_fs"], c["accento"], int(self.H*sotto), int(G["sub_fs"]*1.1), bordo=3)
+        rb, bfs = self.adatta(brand, "cta", G["sub_fs"], 0.92, 0.16)
+        vf += self.righe("obr", rb, f["cta"], bfs, c["accento"], int(self.H*sotto), int(bfs*1.12), bordo=3)
         v, vd = self.parla(frase)
         if v: dur = max(dur, vd + 1.0)
         a = self.suoni("a_outro", dur, [("livello", 0)] + ([("voce:" + v, 0.3)] if v else []))
@@ -557,8 +564,8 @@ class Factory:
                         grafica.rgb(c["card_testo"]), max(6, G["tit_fs"] // 12), sc)
         sw, sh = grafica.Image.open(sc).size
         if sw > W * 0.94:          # parola troppo larga: si va a capo e si rifa'
-            righe = wrap(cta, max(8, len(cta) // 2 + 4))
-            grafica.scritta("\n".join(righe), f["titolo"], int(G["tit_fs"] * 1.1), grafica.rgb(c["accento"]),
+            righe, ifs = self.adatta(cta, "titolo", int(G["tit_fs"] * 1.1), 0.86, 0.24)
+            grafica.scritta("\n".join(righe), f["titolo"], ifs, grafica.rgb(c["accento"]),
                             grafica.rgb(c["card_testo"]), max(6, G["tit_fs"] // 12), sc)
             sw, sh = grafica.Image.open(sc).size
         y = int(H * 0.09)
@@ -570,9 +577,9 @@ class Factory:
             mw, mh = grafica.Image.open(mp).size
             liv.append(self.anima((f"{REL}/inv_mini.png", (W - mw) // 2, y), grafica.POP, "inv_m") + (0.35,))
             y += mh + int(H * 0.02)
-        vf = self.righe("inv_s", wrap(sotto, G["tit_wrap"] + 6), f["cta"], G["sub_fs"], c["testo"],
-                        y, int(G["sub_fs"] * 1.1), bordo=3)
-        y += int(G["sub_fs"] * 1.1) * len(wrap(sotto, G["tit_wrap"] + 6)) + int(H * 0.02)
+        rs, ifs = self.adatta(sotto, "cta", G["sub_fs"], 0.92, 0.16)
+        vf = self.righe("inv_s", rs, f["cta"], ifs, c["testo"], y, int(ifs * 1.12), bordo=3)
+        y += int(ifs * 1.12) * len(rs) + int(H * 0.02)
         d = int(H * 0.09)
         fp = os.path.join(TMP, "inv_freccia.png")
         grafica.freccia(d, c, fp)

@@ -31,6 +31,30 @@ def adatta(draw, testo, path, size, larghezza):
         size -= 2
     return font(path, size)
 
+def a_capo(testo, f, larghezza):
+    """Va a capo misurando le parole col font vero (non contando le lettere)."""
+    righe = [""]
+    for p in str(testo).split():
+        prova = (righe[-1] + " " + p).strip()
+        if righe[-1] and f.getlength(prova) > larghezza: righe.append(p)
+        else: righe[-1] = prova
+    return righe
+
+def riquadro(testo, path, size, larghezza, altezza, inter=1.12):
+    """(righe, corpo): il corpo piu' grande, fino a size, con cui il testo sta nel riquadro."""
+    while True:
+        f = font(path, size); righe = a_capo(testo, f, larghezza)
+        if size <= 16 or (len(righe) * size * inter <= altezza and
+                          max(f.getlength(r) for r in righe) <= larghezza):
+            # righe pareggiate: stringe finche' il numero di righe resta uguale (niente parola sola in fondo)
+            while larghezza > 60 and len(a_capo(testo, f, larghezza * 0.97)) == len(righe):
+                larghezza *= 0.97
+                prova = a_capo(testo, f, larghezza)
+                if max(f.getlength(r) for r in prova) > larghezza: break
+                righe = prova
+            return righe, size
+        size -= 2
+
 def gradiente(w, h, c1, c2, r):
     g = Image.new("RGBA", (w, h))
     d = ImageDraw.Draw(g)
@@ -56,7 +80,7 @@ def badge(n, d, c, fonts, out):
     navy, bordo = rgb(c["card_testo"]), max(4, d // 15)
     pad = d // 8
     img = Image.new("RGBA", (d + pad * 2, d + pad * 2), (0, 0, 0, 0))
-    disco = gradiente(d, d, rgb("FFE36B"), rgb("FFB300"), d // 2)
+    disco = gradiente(d, d, rgb("FFF65C"), rgb("FFE000"), d // 2)
     m = Image.new("L", (d, d), 0); ImageDraw.Draw(m).ellipse([0, 0, d - 1, d - 1], fill=255)
     disco.putalpha(m)
     img.alpha_composite(disco, (pad, pad))
@@ -160,9 +184,10 @@ def sfondo_livello(w, h, c1, c2, path_font, out):
     return out
 
 
-def scritta(testo, path_font, size, colore, bordo_col, bordo, out):
+def scritta(testo, path_font, size, colore, bordo_col, bordo, out, larghezza=None):
     """Testo grande con bordo spesso e ombra morbida, su sfondo trasparente."""
     f = font(path_font, size)
+    if larghezza: f = adatta(ImageDraw.Draw(Image.new("RGBA", (1, 1))), testo, path_font, size, larghezza)
     l, t, r, b = ImageDraw.Draw(Image.new("RGBA", (1, 1))).textbbox((0, 0), testo, font=f, stroke_width=bordo,
                                                                      align="center")
     l, t, r, b = (int(v) for v in (l, t, r, b))     # col testo su piu' righe arrivano float
@@ -186,7 +211,7 @@ def stella(d, piena, c, out):
     dr = ImageDraw.Draw(img)
     navy = rgb(c["card_testo"])
     if piena:
-        dr.polygon(pts, fill=rgb("FFD24A"), outline=navy, width=max(3, d // 18))
+        dr.polygon(pts, fill=rgb("FFEC00"), outline=navy, width=max(3, d // 18))
         # riflesso sulla punta in alto
         livello_sopra(img, lambda dd: dd.polygon([pts[9], pts[0], pts[1], (d / 2, d * 0.42)],
                                                  fill=(255, 255, 255, 80)))
@@ -217,7 +242,7 @@ def card(w, h, lettera, testo, stato, c, fonts, out):
         col_l, col_t = (255, 255, 255, 140), (255, 255, 255, 150)
     else:
         dr.rounded_rectangle([x0, y0, x1, y1], r, fill=(255, 255, 255, 255), outline=navy, width=bordo)
-        lab_img = gradiente(lab, h - bordo * 2, rgb("FFE36B"), rgb("FFB800"), r - 2)
+        lab_img = gradiente(lab, h - bordo * 2, rgb("FFF65C"), rgb("FFE000"), r - 2)
         img.alpha_composite(lab_img, (x0 + bordo, y0 + bordo))
         dr = ImageDraw.Draw(img)
         dr.line([(x0 + bordo + lab, y0 + bordo), (x0 + bordo + lab, y1 - bordo)], fill=navy, width=bordo)

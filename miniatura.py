@@ -20,8 +20,9 @@ EMOJI = os.path.join(ROOT, "assets", "brand", "emoji3d")
 sys.path.insert(0, ROOT)
 import grafica
 
+FONT = "assets/fonts/QuizTondo-Regular.ttf"   # lo stesso dei video
 NAVY = (11, 20, 55, 255)
-GIALLO = ((255, 236, 92), (255, 168, 0))
+GIALLO = ((255, 246, 92), (255, 224, 0))   # giallo limone delle copertine (14/12/2026)
 BIANCO = ((255, 255, 255), (214, 228, 255))
 ROSSO = ((255, 92, 80), (214, 24, 24))
 
@@ -129,10 +130,10 @@ def bollino(img, cx, cy, d, numero, sotto, angolo=12):
     luce = Image.new("RGBA", b.size, (0, 0, 0, 0))     # riflesso su livello separato
     ImageDraw.Draw(luce).ellipse([24, 16, d - 4, d * 0.48], fill=(255, 255, 255, 50))
     b.alpha_composite(luce)
-    f1 = grafica.adatta(dr, numero, "assets/fonts/Anton-Regular.ttf", int(d * 0.48), d * 0.75)
+    f1 = grafica.adatta(dr, numero, FONT, int(d * 0.48), d * 0.75)
     dr.text(((d + 20) / 2, (d + 20) * 0.43), numero, font=f1, fill="white", anchor="mm",
             stroke_width=4, stroke_fill=(120, 0, 0))
-    f2 = grafica.adatta(dr, sotto, "assets/fonts/BebasNeue-Regular.ttf", int(d * 0.2), d * 0.72)
+    f2 = grafica.adatta(dr, sotto, FONT, int(d * 0.2), d * 0.72)
     dr.text(((d + 20) / 2, (d + 20) * 0.74), sotto, font=f2, fill="white", anchor="mm")
     b = con_ombra(b.rotate(-angolo, expand=True, resample=Image.BICUBIC), 8, 6, 130)
     img.alpha_composite(b, (int(cx - b.width / 2), int(cy - b.height / 2)))
@@ -151,7 +152,7 @@ def pillola_emoji(img, cx, cy, codici, size=78):
 
 
 def mascotte(img, x, y, h):
-    m = Image.open(os.path.join(ROOT, "assets", "brand", "mascotte.png")).convert("RGBA")
+    m = Image.open(os.path.join(ROOT, "assets", "brand", "logo-quiz-3d.png")).convert("RGBA")
     m = m.resize((int(m.width * h / m.height), h), Image.LANCZOS)
     img.alpha_composite(con_ombra(m, 10, 8, 120), (x, y))
 
@@ -163,10 +164,10 @@ def modello_sfida(q, out):
     n = re.search(r"\d+", m.get("badge", "")) or re.search(r"\d+", q.get("sottotitolo", ""))
     img = raggiera((24, 120, 230), (46, 160, 255), (640, 300))
     bandiera(img, 18, 14)
-    usato = testo3d(img, 640, 52, colora(r1, BIANCO), 160, "assets/fonts/Anton-Regular.ttf", 820)
+    usato = testo3d(img, 640, 52, colora(r1, BIANCO), 160, FONT, 820)
     if r2:
         testo3d(img, 640, 52 + int(usato * 1.18), colora(r2, GIALLO), usato,
-                "assets/fonts/Anton-Regular.ttf", 840)
+                FONT, 840)
     mascotte(img, -12, 455, 265)
     faccia = con_ombra(emoji("1f631", 285), 12, 9, 130)
     img.alpha_composite(faccia, (W - faccia.width + 4, H - faccia.height + 12))
@@ -193,14 +194,16 @@ def modello_anteprima(q, out):
                                              outline=(255, 255, 255, 255), width=6)
     img.alpha_composite(con_ombra(fascia, 10, 7, 120), (50, 22))
     parti = [(p, GIALLO if i % 2 else BIANCO) for i, p in enumerate(frase.split())]
-    testo3d(img, 640, 34, parti, 92, "assets/fonts/Anton-Regular.ttf", 1080)
+    sz = 92                                             # centrata nella fascia qualunque sia il corpo
+    while sz > 40 and fnt(FONT, sz).getlength(frase) > 1080: sz -= 4
+    testo3d(img, 640, 97 - sz * 0.816, parti, sz, FONT, 1080)
     # riquadro giallo con la domanda vera
     box = Image.new("RGBA", (1180, 480), (0, 0, 0, 0))
     ImageDraw.Draw(box).rounded_rectangle([0, 0, 1179, 479], 40, fill=(255, 210, 60, 255),
                                           outline=NAVY, width=8)
     img.alpha_composite(con_ombra(box, 12, 8, 120), (50, 205))
     dr = ImageDraw.Draw(img)
-    fq = grafica.adatta(dr, d["q"], "assets/fonts/Anton-Regular.ttf", 74, 1080)
+    fq = grafica.adatta(dr, d["q"], FONT, 74, 1080)
     dr.text((640, 290), d["q"], font=fq, fill=NAVY, anchor="mm")
     cw, ch = 520, 118
     for i, o in enumerate(d["opzioni"]):
@@ -254,7 +257,7 @@ def modello_personaggio(q, out, chiave="quiz"):
         fascia = Image.new("RGBA", (w, hb), (0, 0, 0, 0))
         dr = ImageDraw.Draw(fascia)
         dr.rounded_rectangle([0, 0, w - 1, hb - 1], hb // 4, fill=col + (255,), outline=NAVY, width=6)
-        f = grafica.adatta(dr, r, "assets/fonts/Anton-Regular.ttf", int(hb * 0.78), w - 50)
+        f = grafica.adatta(dr, r, FONT, int(hb * 0.78), w - 50)
         dr.text((w / 2, hb / 2), r, font=f, fill=tcol, anchor="mm",
                 stroke_width=4 if tcol == "white" else 0, stroke_fill=NAVY)
         fascia = con_ombra(fascia.rotate(-1.5 if i % 2 else 1.5, expand=True, resample=Image.BICUBIC), 8, 6, 120)
@@ -284,7 +287,7 @@ def modello_classico(out, alto, basso, centro, numero=None):
         bollino(img, W - 120, 360, 190, numero[0], numero[1])
     for testo, y, col, bordo in ((alto, fb / 2, (11, 20, 55), (255, 255, 255)),
                                  (basso, H - fb / 2, (230, 30, 30), (11, 20, 55))):
-        f = grafica.adatta(d, testo, "assets/fonts/Anton-Regular.ttf", 128, W - 70)
+        f = grafica.adatta(d, testo, FONT, 128, W - 70)
         d.text((W / 2, y), testo, font=f, fill=col, anchor="mm", stroke_width=6, stroke_fill=bordo)
     img.convert("RGB").save(out, quality=93)
     return out
@@ -325,7 +328,7 @@ def modello_ritratto(out, righe, ritratto, scuro=True):
         col = COLORI_RIGHE[i % len(COLORI_RIGHE)]
         parti = [(p, ROSSO if re.search(r"\d", p) else (col, tuple(max(0, c - 40) for c in col))) for p in riga.split()]
         lay_x = 30 + larg / 2
-        testo3d(img, lay_x, y, parti, size, "assets/fonts/Anton-Regular.ttf", larg)
+        testo3d(img, lay_x, y, parti, size, FONT, larg)
         y += size * 1.02
     img.convert("RGB").save(out, quality=93)
     return out

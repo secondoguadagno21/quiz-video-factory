@@ -82,7 +82,7 @@ python3 build.py quiz/cibo.json --max 6 --out out/cibo.mp4
 | `build.py` | Il motore: JSON → MP4. |
 | `make_music.py` | Compone la musica di sottofondo originale. |
 | `assets/audio/` | I tuoi MP3. Se è vuota, la musica la genero io. |
-| `assets/fonts/` | Anton (titoli) + Bebas Neue (opzioni). |
+| `assets/fonts/` | QuizTondo (da Luckiest Guy, vedi `crea_font.py`) per tutti i testi. |
 | `out/` | I video finiti. |
 
 ## Grafiche e audio del brand QDI
@@ -131,7 +131,7 @@ Render: circa **0,9 secondi di macchina per ogni secondo di video**.
 - **I testi vanno su file, mai inline** nei filtri `drawtext`: altrimenti accenti,
   apostrofi e virgole italiane rompono il comando. Il motore lo fa già.
 - **Font variabili no.** ffmpeg li renderizza nel peso più leggero e il video esce
-  illeggibile. Solo font statici (Anton, Bebas Neue).
+  illeggibile. Solo font statici (QuizTondo).
 - **Sfondo generato una volta sola** e messo in loop: il filtro `gradients` si anima
   e tra uno spezzone e l'altro si vedrebbe lo scatto di luce.
 - Domanda max ~26 caratteri per riga, opzioni corte: su telefono si legge a colpo d'occhio.

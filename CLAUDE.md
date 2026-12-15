@@ -20,7 +20,15 @@ Valgono per OGNI video e OGNI sessione. Non si derogano senza un ordine esplicit
 - **Barra del tempo ufficiale** (`assets/brand/barra.mov`, numeri 5→1 e faccina QDI)
   negli ultimi 5 secondi di ogni domanda. Sostituisce il countdown numerico: non si
   toglie, non si sposta, non si ricolora.
-- **Logo QDI** in alto a destra su domande, risposte e cartelli livello.
+- **Logo QDI** in alto a destra su domande, risposte e cartelli livello. Dal 14/12/2026 è il logo 3D
+  (`assets/brand/logo-quiz-3d.png`: emoji 3D che ride + "QUIZ" nel font tondo, Q verde, U e I bianche, Z rossa); il vecchio
+  `logo.png` resta come archivio. Mascotte 3D sola: `assets/brand/mascotte-3d.png`. File di lavoro e foto profilo in
+  `YOUTUBE\01 CANALI ATTIVI\Quiz Divertenti Italia\01 LOGO BANNER CTA\logo-3d-proposta\`.
+- **Colori (palette ufficiale, decisa da Secondo il 14/12/2026)**: sfondi **blu** (dominante); **giallo limone**
+  `#FFEC00` (lo stesso delle copertine) solo come accento: numero, etichette, fasce di passaggio, scritte; **bianco**
+  per le card; **blu scuro** `#0B1437` per i contorni; **verde/bianco/rosso** per logo e risposta giusta.
+  Il giallo limone non tocca mai direttamente emoji o mascotte (sempre un contorno blu scuro in mezzo) e non si usano
+  sfondi gialli dietro le faccine: il giallo caldo delle emoji si confonderebbe.
 - Sfondo: sfumatura blu del brand + sfondo animato coi punti interrogativi
   (`assets/sfondi`, uno diverso a rotazione per ogni quiz). **Il colore dello sfondo
   cambia a ogni domanda** (blu, viola, magenta, arancio, ottanio: `brand.json` →
@@ -64,7 +72,11 @@ Valgono per OGNI video e OGNI sessione. Non si derogano senza un ordine esplicit
   corti possibile e sempre dentro la grafica del quiz, mai scene lunghe. Mai riusare il montaggio
   di altri canali. Rischio noto e accettato: Content ID può reclamare i guadagni di quel video.
   Dove trovare voci e scene: `FONTI-CLIP.md`.
-- Font solo statici: Anton (titoli/domande), Bebas Neue (opzioni/CTA).
+- **Font unico dal 15/12/2026 (scelto da Secondo): QuizTondo** (`assets/fonts/QuizTondo-Regular.ttf`), per video, copertine,
+  logo e banner. È Luckiest Guy (Google Fonts) sistemato da `crea_font.py`: solo maiuscole e accenti centrati. Non usare il
+  Luckiest Guy originale: le minuscole escono miste. Non ha il simbolo √. Anton e Bebas restano solo per i video vecchi.
+- I testi si adattano da soli allo spazio (`grafica.riquadro`): domande e spiegazioni lunghe si rimpiccioliscono. Risposte
+  sopra i 22 caratteri escono piccole: meglio accorciarle.
 - Il formato reel (9:16) usa barra, logo, mascotte, sfondi ed effetti QDI; le clip
   intro/CTA/outro sono 16:9 e restano solo nel formato YouTube.
 - Nuove grafiche: si mettono in `assets/brand/` e si collegano in `brand.json`.

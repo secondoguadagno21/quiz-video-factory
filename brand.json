@@ -11,12 +11,12 @@
   "colori": {
     "sfondo_top": "0x2F6FE4",
     "sfondo_bottom": "0x123A9E",
-    "accento": "0xFFD24A",
+    "accento": "0xFFEC00",
     "card": "0xFFFFFF",
     "card_testo": "0x0B1437",
     "giusta": "0x27C56F",
     "sbagliata": "0xE0453B",
-    "countdown": "0xFFD24A",
+    "countdown": "0xFFEC00",
     "testo": "0xFFFFFF",
     "barra_traccia": "0x0E2A7A",
     "tinte_sfondo": [
@@ -28,10 +28,10 @@
     ]
   },
   "font": {
-    "titolo": "assets/fonts/Anton-Regular.ttf",
-    "domanda": "assets/fonts/Anton-Regular.ttf",
-    "opzioni": "assets/fonts/BebasNeue-Regular.ttf",
-    "cta": "assets/fonts/BebasNeue-Regular.ttf"
+    "titolo": "assets/fonts/QuizTondo-Regular.ttf",
+    "domanda": "assets/fonts/QuizTondo-Regular.ttf",
+    "opzioni": "assets/fonts/QuizTondo-Regular.ttf",
+    "cta": "assets/fonts/QuizTondo-Regular.ttf"
   },
   "tempi": {
     "intro": 2.0,
@@ -83,14 +83,9 @@
     "cta": "assets/brand/cta-iscriviti.mp4",
     "outro": "assets/brand/outro.mp4",
     "barra": "assets/brand/barra.mov",
-    "logo": "assets/brand/logo.png",
-    "logo_ritaglio": [
-      540,
-      600,
-      415,
-      48
-    ],
-    "mascotte": "assets/brand/mascotte.png",
+    "logo": "assets/brand/logo-quiz-3d.png",
+    "logo_ritaglio": null,
+    "mascotte": "assets/brand/logo-quiz-3d.png",
     "sfondi": "assets/sfondi",
     "musica": "assets/musica",
     "sfx": {

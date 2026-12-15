@@ -30,7 +30,7 @@ for r in range(rows):
         img.paste(ombra.filter(ImageFilter.GaussianBlur(6)), (ox+4, oy+7), ombra.filter(ImageFilter.GaussianBlur(6)))
         img.paste(e, (ox, oy), e)
 # titolo: bianco + giallo, contorno scuro spesso, ombra
-f = ImageFont.truetype("assets/fonts/Anton-Regular.ttf", 112)
+f = ImageFont.truetype("assets/fonts/QuizTondo-Regular.ttf", 112)
 parti = [("TROVA ", (255, 255, 255)), ("L'INTRUSO", (255, 214, 0))]
 tot = sum(d.textlength(t, font=f) for t, _ in parti)
 x = (W - tot) / 2; y = 4
