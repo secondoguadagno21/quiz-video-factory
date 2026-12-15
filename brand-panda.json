@@ -1,0 +1,110 @@
+{
+  "brand": "Ultimate Panda Quiz",
+  "canale": "Ultimate Panda Quiz",
+  "video": {
+    "w": 1080,
+    "h": 1920,
+    "fps": 30,
+    "crf": 21,
+    "preset": "veryfast"
+  },
+  "colori": {
+    "sfondo_top": "0x2F6FE4",
+    "sfondo_bottom": "0x123A9E",
+    "accento": "0xFFEC00",
+    "card": "0xFFFFFF",
+    "card_testo": "0x0B1437",
+    "giusta": "0x27C56F",
+    "sbagliata": "0xE0453B",
+    "countdown": "0xFFEC00",
+    "testo": "0xFFFFFF",
+    "barra_traccia": "0x0E2A7A",
+    "tinte_sfondo": [
+      0,
+      130,
+      45,
+      -35,
+      95
+    ]
+  },
+  "font": {
+    "titolo": "assets/fonts/QuizTondo-Regular.ttf",
+    "domanda": "assets/fonts/QuizTondo-Regular.ttf",
+    "opzioni": "assets/fonts/QuizTondo-Regular.ttf",
+    "cta": "assets/fonts/QuizTondo-Regular.ttf"
+  },
+  "tempi": {
+    "intro": 2.0,
+    "domanda": 5.0,
+    "risposta": 2.2,
+    "outro": 3.0
+  },
+  "cta_finale": "SUBSCRIBE FOR MORE QUIZZES",
+  "hashtag": "#quiz #trivia #generalknowledge",
+  "audio": {
+    "volume_musica": 0.4
+  },
+  "formati": {
+    "reel": {
+      "w": 1080,
+      "h": 1920,
+      "fps": 30,
+      "layout": "colonna",
+      "tempi": {
+        "intro": 2.0,
+        "domanda": 5.0,
+        "risposta": 2.2,
+        "outro": 3.0,
+        "livello": 2.0
+      },
+      "clip_brand": false
+    },
+    "youtube": {
+      "w": 1920,
+      "h": 1080,
+      "fps": 30,
+      "layout": "griglia",
+      "domande_grandi": true,
+      "tempi": {
+        "intro": 5.0,
+        "domanda": 8.5,
+        "risposta": 3.5,
+        "outro": 12.0,
+        "livello": 2.5
+      },
+      "clip_brand": true
+    }
+  },
+  "descrizione_footer": "",
+  "handle": "@ultimatepandaquiz",
+  "risorse": {
+    "_nota": "Grafiche di Ultimate Panda Quiz: crea_panda.py e crea_clip_panda.py",
+    "intro": "assets/brand-panda/intro.mp4",
+    "transizione": "assets/brand-panda/transizione.mp4",
+    "cta": "assets/brand-panda/cta-subscribe.mp4",
+    "outro": "assets/brand-panda/outro.mp4",
+    "barra": "assets/brand-panda/barra.mov",
+    "logo": "assets/brand-panda/logo.png",
+    "logo_ritaglio": null,
+    "mascotte": "assets/brand-panda/logo.png",
+    "sfondi": "assets/sfondi",
+    "musica": "assets/musica",
+    "sfx": {
+      "domanda": "assets/sfx/pop.wav",
+      "tick": "assets/sfx/click.wav",
+      "giusta": "assets/sfx/brillio.wav",
+      "livello": "assets/sfx/whoosh-cinematico.mp3"
+    }
+  },
+  "voce": {
+    "attiva": true,
+    "motore": "gemini",
+    "modello": "gemini-2.5-flash-preview-tts",
+    "voce": "Leda",
+    "stile": "Read in American English with the voice of a young, bright, cheerful woman: high energy, playful and clear, lively pace, like a TV quiz show host",
+    "lingua": "en"
+  },
+  "iscriviti_link": "",
+  "playlist": {},
+  "playlist_per_tema": {}
+}

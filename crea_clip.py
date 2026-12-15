@@ -8,6 +8,7 @@ from PIL import Image, ImageDraw, ImageFilter, ImageFont
 from logo3d import scritta, raggi, stellina, scala, FONT, NAVY, V, B, R, G
 W, H, FPS = 1920, 1080, 30
 QF = os.path.dirname(os.path.abspath(__file__)); BR = os.path.join(QF, "assets", "brand")
+MASC = os.path.join(QF, os.environ.get("QDI_MASCOTTE", "assets/brand/mascotte3d"))      # panda.py mette il panda
 MUSICA = ("assets/musica/Groove - Dyalla.mp3", 10.1)            # brano e secondo in cui "parte"
 TEMA = {"intro": ((8, 62, 205), (22, 118, 250)), "cta": ((92, 24, 190), (146, 58, 245)), "outro": ((8, 62, 205), (22, 118, 250)), "transizione": ((8, 62, 205), (22, 118, 250))}
 SEC = {"intro": 4.2, "cta": 4.0, "outro": 10.0, "transizione": 1.8}
@@ -24,7 +25,7 @@ def testo(t, col, w=None, h=None, size=320):
     return scala(scritta(t, [c[x] for x in (col if len(col) == len(t) else col[0]*len(t))], size), w=w, h=h)
 @lru_cache(None)
 def faccia(n, h):
-    m = Image.open(f"{BR}/mascotte3d/mascotte-3d-{n}.png").convert("RGBA"); return ombra(scala(m.crop(m.getbbox()), h=h))
+    m = Image.open(f"{MASC}/mascotte-3d-{n}.png").convert("RGBA"); return ombra(scala(m.crop(m.getbbox()), h=h))
 @lru_cache(None)
 def emoji(cod, h):
     m = Image.open(f"{BR}/emoji3d/{cod}.png").convert("RGBA"); return ombra(scala(m.crop(m.getbbox()), h=h))

@@ -465,6 +465,7 @@ class Factory:
         diff = (parti[1] if len(parti) > 1 else parti[0]).upper()
         tinte = {"FACILE": ("2FD27A", "0B7A3E"), "MEDIO": ("9B5CFF", "4A1FA8"),
                  "DIFFICILE": ("FF5A4E", "9E1B1B"), "IMPOSSIBILE": ("3A3A3A", "0A0A0A")}
+        tinte |= {"EASY": tinte["FACILE"], "MEDIUM": tinte["MEDIO"], "HARD": tinte["DIFFICILE"]}
         c1, c2 = tinte.get(diff, ("3D7BFF", "102A80"))
         sf = os.path.join(TMP, f"sf_lv{idx}.png")
         grafica.sfondo_livello(W, H, grafica.rgb(c1), grafica.rgb(c2), f["titolo"], sf)
@@ -535,7 +536,7 @@ class Factory:
         rq, qfs = self.adatta(q, "domanda", G["q_fs"], G["q_larg"], G["q_alt"])
         qy = G["q_y"] + max(0, int(self.H * G["q_alt"] - len(rq) * qfs * 1.12) // 2)
         vf  = self.righe(f"rt{idx}", rq, f["domanda"], qfs, f"{c['testo']}@0.8", qy, int(qfs * 1.12), bordo=5)
-        testo = spiega or "RISPOSTA GIUSTA"
+        testo = spiega or voce.T["giusta"]
         rk, kfs = self.adatta(testo, "titolo", G["ok_fs"], 0.92, G["ok_alt"])
         ky = G["ok_y"] + (max(0, int(self.H*G["ok_alt"] - len(rk)*kfs*1.12)//2) if self.grandi else 0)
         vf += self.righe(f"rok{idx}", rk, f["titolo"], kfs, c["accento"], ky, int(kfs*1.12), bordo=5)
@@ -685,7 +686,7 @@ def main():
     ap.add_argument("--no-music", action="store_true")
     a = ap.parse_args()
 
-    brand = json.load(open(os.path.join(ROOT, "brand.json"), encoding="utf-8"))
+    brand = json.load(open(os.path.join(ROOT, voce.BRAND), encoding="utf-8"))
     data  = json.load(open(a.quiz, encoding="utf-8"))
     if a.music: a.music = os.path.abspath(a.music)
     dom   = data["domande"][:a.max] if a.max else data["domande"]
@@ -735,7 +736,7 @@ def main():
         if i in sf:
             segs.append(fac.outro(sf[i][0], sf[i][1], 2.5, sf[i][2], nome=f"07_sfida{i}.mp4", basso=True))
         if i == meta_i and voce.frase_meta(data):
-            segs.append(fac.outro("QUANTE NE HAI INDOVINATE FINORA?", "SCRIVILO NEI COMMENTI!", 3.0,
+            segs.append(fac.outro(*voce.T["meta"], 3.0,
                                   voce.frase_meta(data), nome=f"07_meta{i}.mp4", basso=True))
         if i == cta_dopo and yt and fac.R["cta"]:
             segs.append(fac.clip(f"06_cta{i}.mp4", "cta"))
@@ -745,7 +746,7 @@ def main():
             elif yt and fac.R["transizione"] and i > 0:
                 segs.append(fac.clip(f"06_tr{i}.mp4", "transizione", musica="attenua"))
             segs.append(fac.livello(i, cap[i], t.get("livello", 2.5), voce.frase_livello_di(data, i, cap[i])))
-        if i == 0 and not cap: fac.capitoli.append((0.0, "Inizio quiz"))
+        if i == 0 and not cap: fac.capitoli.append((0.0, voce.T["cap_inizio"]))
         if i % 10 == 0 or len(dom) <= 10:
             print(f"  domanda {i+1}/{len(dom)}", flush=True)
         segs.append(fac.domanda(i, d["q"], d["opzioni"], t["domanda"], voce.frase_domanda_di(d)))
@@ -758,7 +759,7 @@ def main():
     elif voce.frase_finale(data):
         # punteggio e saluti detti dalla voce, prima dell'outro QDI coi video consigliati
         fn = data.get("finale", {})
-        segs.append(fac.outro(fn.get("titolo", "QUANTE NE HAI INDOVINATE?"), fn.get("sotto", "SCRIVILO NEI COMMENTI!"),
+        segs.append(fac.outro(fn.get("titolo", voce.T["finale"][0]), fn.get("sotto", voce.T["finale"][1]),
                               t["outro"] if not yt else 3.0, voce.frase_finale(data), nome="85_finale.mp4",
                               basso=True))
     if yt and fac.R["outro"]:
@@ -833,7 +834,7 @@ def main():
     # linea del tempo per i capitoli di YouTube (letta da pubblica.py)
     caps = [(round(s, 2), n) for s, n in fac.capitoli]
     if caps: caps[0] = (0.0, caps[0][1])          # YouTube vuole il primo capitolo a 0:00
-    caps.append((round(fine, 2), "Scopri il tuo punteggio" if voti else "Risultato finale"))
+    caps.append((round(fine, 2), voce.T["cap_punteggio" if voti else "cap_fine"]))
     json.dump({"durata": round(durata(out), 2), "capitoli": caps, "musica": brani},
               open(os.path.splitext(out)[0] + ".json", "w", encoding="utf-8"),
               ensure_ascii=False, indent=2)

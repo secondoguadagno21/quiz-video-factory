@@ -16,11 +16,21 @@ import base64, hashlib, json, os, subprocess, sys, time, urllib.error, urllib.re
 ROOT  = os.path.dirname(os.path.abspath(__file__))
 CACHE = os.path.join(ROOT, ".cache_voce")
 ESTERNA = os.path.join(CACHE, "esterna")   # frasi tagliate da un audio unico (importa_voce.py)
+BRAND = os.environ.get("QDI_BRAND", "brand.json")    # altro canale: lo imposta panda.py
 API   = "https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent"
 
 
+ISTRUZIONE = ("Leggi le frasi seguenti una dopo l'altra, esattamente "
+              "come sono scritte, con una pausa di un secondo e mezzo fra una frase e l'altra:")
+# scritte a schermo che non stanno nel quiz (la versione inglese e' in lingua_en.py)
+T = {"giusta": "RISPOSTA GIUSTA", "meta": ("QUANTE NE HAI INDOVINATE FINORA?", "SCRIVILO NEI COMMENTI!"),
+     "finale": ("QUANTE NE HAI INDOVINATE?", "SCRIVILO NEI COMMENTI!"), "cap_inizio": "Inizio quiz",
+     "cap_punteggio": "Scopri il tuo punteggio", "cap_fine": "Risultato finale", "pagella": "SCOPRI IL TUO PUNTEGGIO!",
+     "fascia": "DA {} A {}", "pagella_cta": "SCRIVI IL TUO PUNTEGGIO NEI COMMENTI!", "bonus": "DOMANDA BONUS"}
+
+
 def config():
-    b = json.load(open(os.path.join(ROOT, "brand.json"), encoding="utf-8"))
+    b = json.load(open(os.path.join(ROOT, BRAND), encoding="utf-8"))
     return b.get("voce", {})
 
 
@@ -145,9 +155,7 @@ def audio_unico(quiz, dest):
     pezzi = []
     for i, b in enumerate(blocchi):
         print(f"  voce: blocco {i+1}/{len(blocchi)} ({len(b)} frasi)", flush=True)
-        prompt = (f"{cfg.get('stile', '')}. Leggi le frasi seguenti una dopo l'altra, esattamente "
-                  "come sono scritte, con una pausa di un secondo e mezzo fra una frase e l'altra:\n\n"
-                  + "\n\n".join(b))
+        prompt = f"{cfg.get('stile', '')}. {ISTRUZIONE}\n\n" + "\n\n".join(b)
         pcm, rate = gemini(prompt, modello, cfg.get("voce", "Leda"))
         raw = f"{dest}.{i}.raw"; open(raw, "wb").write(pcm)
         pezzi.append((raw, rate))
@@ -298,6 +306,7 @@ AZIONI = {
     "iscriviti": ("Iscriviti", "1f514", "iscriviti al canale"),
     "condividi": ("Condividi", None, "condividi il video"),
 }
+CHI = "Chi preferisci?"
 COPPIE = [("mi_piace", "commenta"), ("commenta", "iscriviti"), ("condividi", "mi_piace"),
           ("iscriviti", "commenta"), ("commenta", "condividi"), ("mi_piace", "iscriviti")]
 
@@ -316,7 +325,7 @@ def bonus(quiz, occupati=()):
         if posti: out[min(posti, key=lambda i: abs(i - ideale))] = b
     giro = {}
     for k, i in enumerate(sorted(out)):
-        ca, cb = COPPIE[k % len(COPPIE)]; b = {"domanda": "Chi preferisci?", "azione_a": ca, "azione_b": cb, **out[i]}
+        ca, cb = COPPIE[k % len(COPPIE)]; b = {"domanda": CHI, "azione_a": ca, "azione_b": cb, **out[i]}
         if b["azione_a"] == b["azione_b"] != "commenta": raise SystemExit(f"Bonus {b['a']}/{b['b']}: le due scelte chiedono la stessa azione")
         giro[i] = b
     return giro
@@ -339,8 +348,7 @@ def audio_frasi(righe, dest):
     """Solo le frasi indicate (es. quelle nuove di un quiz gia' registrato) in una richiesta."""
     cfg = config(); modello = cfg.get("modello", "gemini-2.5-flash-preview-tts")
     if not chiave(): raise SystemExit("Manca GEMINI_API_KEY.")
-    prompt = (f"{cfg.get('stile', '')}. Leggi le frasi seguenti una dopo l'altra, esattamente "
-              "come sono scritte, con una pausa di un secondo e mezzo fra una frase e l'altra:\n\n" + "\n\n".join(righe))
+    prompt = f"{cfg.get('stile', '')}. {ISTRUZIONE}\n\n" + "\n\n".join(righe)
     pcm, rate = gemini(prompt, modello, cfg.get("voce", "Leda"))
     raw = dest + ".raw"; open(raw, "wb").write(pcm)
     subprocess.run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", "-f", "s16le", "-ar", str(rate), "-ac", "1",
@@ -363,6 +371,10 @@ def copione(quiz):
         righe += [frase_domanda_di(d), frase_risposta_di(d)]
     righe += [frase_finale(quiz), frase_cta(quiz)]
     return [r for r in righe if r]
+
+
+if config().get("lingua") == "en":      # canale inglese: stesse regole, frasi inglesi
+    import lingua_en; lingua_en.applica(globals())
 
 
 if __name__ == "__main__":

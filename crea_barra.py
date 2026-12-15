@@ -1,7 +1,7 @@
 """Barra del tempo QDI (5 secondi, sfondo trasparente) con la mascotte 3D e il font tondo.
 La faccina cambia col tempo: ride (5-4), ci pensa (3-2), si spaventa (1).
 Uso: python crea_barra.py [uscita.mov]"""
-import math, subprocess, sys
+import math, os, subprocess, sys
 from PIL import Image, ImageChops, ImageDraw, ImageFilter, ImageFont
 W, H, FPS, SEC, K = 1400, 300, 30, 5, 2           # K: si disegna al doppio e si rimpicciolisce (bordi lisci)
 NAVY = (11, 20, 55, 255)
@@ -15,7 +15,7 @@ def colore(resta):
     return COL[-1][1]
 
 def faccia(nome, h):
-    m = Image.open(f"assets/brand/mascotte3d/mascotte-3d-{nome}.png").convert("RGBA"); m = m.crop(m.getbbox())
+    m = Image.open(f"{os.environ.get('QDI_TESTA', 'assets/brand/mascotte3d')}/mascotte-3d-{nome}.png").convert("RGBA"); m = m.crop(m.getbbox())
     return m.resize((round(m.width * h / m.height), h), Image.LANCZOS)
 
 F = {n: faccia(n, 236) for n in ("risata", "pensierosa", "stupita")}

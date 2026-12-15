@@ -1,0 +1,655 @@
+{
+ "titolo": "50 General Knowledge Questions",
+ "sottotitolo": "CAN YOU BEAT THE PANDA?",
+ "capitoli": [
+  [
+   0,
+   "Level 1 - Easy"
+  ],
+  [
+   17,
+   "Level 2 - Medium"
+  ],
+  [
+   34,
+   "Level 3 - Hard"
+  ]
+ ],
+ "voce": {
+  "hook": "Fifty general knowledge questions. Can you beat the panda? Let's go!",
+  "solo_registrate": true
+ },
+ "pagella": [
+  "Sleepy panda",
+  "Clever panda",
+  "Ultimate panda"
+ ],
+ "bonus": [
+  {
+   "a": "Pizza",
+   "b": "Burger",
+   "domanda": "What can't you give up?",
+   "foto_a": "pexels | pizza margherita",
+   "foto_b": "pexels | hamburger on wooden board | 12",
+   "img_a": "assets/bonus/general-knowledge-beat-the-panda/1a.jpg",
+   "img_b": "assets/bonus/general-knowledge-beat-the-panda/1b.jpg"
+  },
+  {
+   "a": "Dogs",
+   "b": "Cats",
+   "domanda": "Which side are you on?",
+   "foto_a": "pexels | happy golden retriever portrait",
+   "foto_b": "pexels | cute cat portrait",
+   "img_a": "assets/bonus/general-knowledge-beat-the-panda/2a.jpg",
+   "img_b": "assets/bonus/general-knowledge-beat-the-panda/2b.jpg"
+  },
+  {
+   "a": "Marilyn",
+   "b": "Audrey",
+   "domanda": "Who is the greatest icon?",
+   "foto_a": "wiki | Marilyn Monroe",
+   "foto_b": "wiki | Audrey Hepburn",
+   "img_a": "assets/bonus/general-knowledge-beat-the-panda/3a.jpg",
+   "img_b": "assets/bonus/general-knowledge-beat-the-panda/3b.jpg"
+  },
+  {
+   "a": "Beach",
+   "b": "Mountains",
+   "domanda": "Where would you rather be?",
+   "foto_a": "pexels | tropical beach",
+   "foto_b": "pexels | dolomites mountains | 11",
+   "img_a": "assets/bonus/general-knowledge-beat-the-panda/4a.jpg",
+   "img_b": "assets/bonus/general-knowledge-beat-the-panda/4b.jpg"
+  }
+ ],
+ "youtube": {
+  "tema": "cultura",
+  "crediti_foto": "Photos: Sonali Mehta / Pexels; pedro furtado / Pexels; Barnabas Davoti / Pexels; Tuğba / Pexels; Studio publicity still / Wikimedia Commons (Public domain, edited); Audrey06xoxo / Wikimedia Commons (CC0, edited); alexandre saraiva carniato / Pexels; Nicola Toscan / Pexels",
+  "titolo": "50 General Knowledge Questions: Can You Beat the Panda? 🐼",
+  "apertura": "Think you know a bit of everything? Take this general knowledge quiz: 50 trivia questions, three levels, and a surprising fact after every single answer. 🧠\nThe first level is a warm-up. The last question is the hardest one... Can you beat the panda? 🐼",
+  "punti": [
+   "🌍 Geography, science, history, art and nature",
+   "💡 A fun fact explained after every answer",
+   "🆚 Bonus questions where you pick a side",
+   "📈 Three levels: easy, medium and hard",
+   "🏆 Your final rank: Sleepy, Clever or Ultimate Panda"
+  ],
+  "chiusura": "Questions written for Ultimate Panda Quiz. A new original quiz every time! 🐼",
+  "hashtag": "#generalknowledge #triviaquiz #ultimatepandaquiz",
+  "tag": [
+   "general knowledge quiz",
+   "trivia questions and answers",
+   "50 general knowledge questions",
+   "general knowledge",
+   "trivia quiz",
+   "quiz with answers",
+   "fun facts quiz",
+   "easy medium hard quiz",
+   "trivia questions",
+   "quiz game",
+   "brain quiz",
+   "pub quiz",
+   "family quiz",
+   "ultimate panda quiz",
+   "panda quiz"
+  ]
+ },
+ "domande": [
+  {
+   "q": "What is the largest ocean on Earth?",
+   "opzioni": [
+    "Pacific Ocean",
+    "Atlantic Ocean",
+    "Indian Ocean",
+    "Arctic Ocean"
+   ],
+   "giusta": 0,
+   "spiegazione": "It covers more area than all the land on Earth."
+  },
+  {
+   "q": "How many planets are in our Solar System?",
+   "opzioni": [
+    "7",
+    "9",
+    "8",
+    "10"
+   ],
+   "giusta": 2,
+   "spiegazione": "Pluto was reclassified as a dwarf planet in 2006."
+  },
+  {
+   "q": "Which animal is the tallest in the world?",
+   "opzioni": [
+    "Elephant",
+    "Giraffe",
+    "Camel",
+    "Ostrich"
+   ],
+   "giusta": 1,
+   "spiegazione": "A newborn giraffe is already about six feet tall."
+  },
+  {
+   "q": "Which gas do plants absorb from the air?",
+   "opzioni": [
+    "Oxygen",
+    "Nitrogen",
+    "Helium",
+    "Carbon dioxide"
+   ],
+   "giusta": 3,
+   "spiegazione": "They use it, with sunlight, to make sugar."
+  },
+  {
+   "q": "In which country is the Eiffel Tower?",
+   "opzioni": [
+    "Italy",
+    "France",
+    "Belgium",
+    "Spain"
+   ],
+   "giusta": 1,
+   "spiegazione": "It was built for the 1889 World's Fair."
+  },
+  {
+   "q": "What is the main ingredient in guacamole?",
+   "opzioni": [
+    "Cucumber",
+    "Green pepper",
+    "Avocado",
+    "Peas"
+   ],
+   "giusta": 2,
+   "spiegazione": "Botanically, the avocado is a berry!"
+  },
+  {
+   "q": "Which planet is known as the Red Planet?",
+   "opzioni": [
+    "Mars",
+    "Venus",
+    "Jupiter",
+    "Saturn"
+   ],
+   "giusta": 0,
+   "spiegazione": "Its color comes from rust in the soil."
+  },
+  {
+   "q": "How many legs does a spider have?",
+   "opzioni": [
+    "6",
+    "10",
+    "12",
+    "8"
+   ],
+   "giusta": 3,
+   "spiegazione": "Spiders are arachnids, not insects."
+  },
+  {
+   "q": "Who painted the Mona Lisa?",
+   "opzioni": [
+    "Pablo Picasso",
+    "Leonardo da Vinci",
+    "Vincent van Gogh",
+    "Claude Monet"
+   ],
+   "giusta": 1,
+   "spiegazione": "It was stolen from the Louvre in 1911."
+  },
+  {
+   "q": "What is the capital of Japan?",
+   "opzioni": [
+    "Beijing",
+    "Seoul",
+    "Tokyo",
+    "Bangkok"
+   ],
+   "giusta": 2,
+   "spiegazione": "Until 1868, the city was called Edo."
+  },
+  {
+   "q": "Which of these birds cannot fly?",
+   "opzioni": [
+    "Penguin",
+    "Eagle",
+    "Owl",
+    "Parrot"
+   ],
+   "giusta": 0,
+   "spiegazione": "Penguins use their wings to swim instead."
+  },
+  {
+   "q": "What do bees collect to make honey?",
+   "opzioni": [
+    "Pollen",
+    "Water",
+    "Leaves",
+    "Nectar"
+   ],
+   "giusta": 3,
+   "spiegazione": "One bee makes about 1/12 of a teaspoon in its life."
+  },
+  {
+   "q": "Which is the fastest land animal?",
+   "opzioni": [
+    "Lion",
+    "Horse",
+    "Cheetah",
+    "Greyhound"
+   ],
+   "giusta": 2,
+   "spiegazione": "Cheetahs can't roar. They purr, like house cats!"
+  },
+  {
+   "q": "How many days are in a leap year?",
+   "opzioni": [
+    "366",
+    "365",
+    "364",
+    "367"
+   ],
+   "giusta": 0,
+   "spiegazione": "The extra day is February 29."
+  },
+  {
+   "q": "What is the hardest natural substance?",
+   "opzioni": [
+    "Gold",
+    "Diamond",
+    "Iron",
+    "Granite"
+   ],
+   "giusta": 1,
+   "spiegazione": "Diamonds are made of carbon, like pencil lead."
+  },
+  {
+   "q": "Who gave the Statue of Liberty to the USA?",
+   "opzioni": [
+    "England",
+    "Spain",
+    "Italy",
+    "France"
+   ],
+   "giusta": 3,
+   "spiegazione": "It arrived in New York in 1885, in 214 crates."
+  },
+  {
+   "q": "What is the largest animal on Earth?",
+   "opzioni": [
+    "African elephant",
+    "Great white shark",
+    "Blue whale",
+    "Giant squid"
+   ],
+   "giusta": 2,
+   "spiegazione": "Its heart alone can weigh about 400 pounds."
+  },
+  {
+   "q": "Which planet is closest to the Sun?",
+   "opzioni": [
+    "Mercury",
+    "Venus",
+    "Earth",
+    "Mars"
+   ],
+   "giusta": 0,
+   "spiegazione": "A year there lasts only 88 Earth days."
+  },
+  {
+   "q": "Who wrote Romeo and Juliet?",
+   "opzioni": [
+    "Charles Dickens",
+    "Mark Twain",
+    "William Shakespeare",
+    "Oscar Wilde"
+   ],
+   "giusta": 2,
+   "spiegazione": "In the play, Juliet is only 13 years old."
+  },
+  {
+   "q": "What is the capital of Australia?",
+   "opzioni": [
+    "Sydney",
+    "Melbourne",
+    "Perth",
+    "Canberra"
+   ],
+   "giusta": 3,
+   "spiegazione": "It was a compromise between Sydney and Melbourne."
+  },
+  {
+   "q": "What is the largest organ of the human body?",
+   "opzioni": [
+    "Liver",
+    "Skin",
+    "Brain",
+    "Lungs"
+   ],
+   "giusta": 1,
+   "spiegazione": "An adult's skin covers about 20 square feet."
+  },
+  {
+   "q": "Where were the first Olympic Games held?",
+   "opzioni": [
+    "Greece",
+    "Italy",
+    "Egypt",
+    "Turkey"
+   ],
+   "giusta": 0,
+   "spiegazione": "The first recorded Games were in 776 BC."
+  },
+  {
+   "q": "What is the chemical symbol for gold?",
+   "opzioni": [
+    "Go",
+    "Gd",
+    "Au",
+    "Ag"
+   ],
+   "giusta": 2,
+   "spiegazione": "It comes from aurum, the Latin word for gold."
+  },
+  {
+   "q": "How many hearts does an octopus have?",
+   "opzioni": [
+    "1",
+    "3",
+    "2",
+    "5"
+   ],
+   "giusta": 1,
+   "spiegazione": "And its blood is blue!"
+  },
+  {
+   "q": "Which ship sank on its first voyage in 1912?",
+   "opzioni": [
+    "Lusitania",
+    "Britannic",
+    "Mayflower",
+    "Titanic"
+   ],
+   "giusta": 3,
+   "spiegazione": "It went down less than three hours after the crash."
+  },
+  {
+   "q": "What is the longest bone in the human body?",
+   "opzioni": [
+    "Spine",
+    "Femur",
+    "Tibia",
+    "Humerus"
+   ],
+   "giusta": 1,
+   "spiegazione": "It is the thigh bone, and the strongest one too."
+  },
+  {
+   "q": "Which instrument usually has 88 keys?",
+   "opzioni": [
+    "Piano",
+    "Accordion",
+    "Guitar",
+    "Harp"
+   ],
+   "giusta": 0,
+   "spiegazione": "It was invented in Italy around the year 1700."
+  },
+  {
+   "q": "What is the smallest country in the world?",
+   "opzioni": [
+    "Monaco",
+    "San Marino",
+    "Vatican City",
+    "Malta"
+   ],
+   "giusta": 2,
+   "spiegazione": "It is smaller than New York's Central Park."
+  },
+  {
+   "q": "Who was the first person to walk on the Moon?",
+   "opzioni": [
+    "Buzz Aldrin",
+    "Yuri Gagarin",
+    "John Glenn",
+    "Neil Armstrong"
+   ],
+   "giusta": 3,
+   "spiegazione": "His first step was watched by over 500 million people."
+  },
+  {
+   "q": "What is the largest hot desert in the world?",
+   "opzioni": [
+    "Gobi",
+    "Sahara",
+    "Kalahari",
+    "Mojave"
+   ],
+   "giusta": 1,
+   "spiegazione": "It is almost as big as the United States."
+  },
+  {
+   "q": "What do giant pandas mostly eat?",
+   "opzioni": [
+    "Bamboo",
+    "Fish",
+    "Honey",
+    "Fruit"
+   ],
+   "giusta": 0,
+   "spiegazione": "They can spend up to 14 hours a day eating!"
+  },
+  {
+   "q": "Which movie made \"May the Force be with you\" famous?",
+   "opzioni": [
+    "Star Trek",
+    "Avatar",
+    "Star Wars",
+    "The Matrix"
+   ],
+   "giusta": 2,
+   "spiegazione": "The first film came out in 1977."
+  },
+  {
+   "q": "How many strings does a violin have?",
+   "opzioni": [
+    "6",
+    "5",
+    "8",
+    "4"
+   ],
+   "giusta": 3,
+   "spiegazione": "Its bow is traditionally strung with horsehair."
+  },
+  {
+   "q": "At sea level, water boils at...",
+   "opzioni": [
+    "180°F",
+    "212°F",
+    "200°F",
+    "232°F"
+   ],
+   "giusta": 1,
+   "spiegazione": "On top of Mount Everest, it boils at about 160°F."
+  },
+  {
+   "q": "Which element has atomic number 1?",
+   "opzioni": [
+    "Oxygen",
+    "Helium",
+    "Hydrogen",
+    "Carbon"
+   ],
+   "giusta": 2,
+   "spiegazione": "It is the most common element in the universe."
+  },
+  {
+   "q": "In what year did the Berlin Wall fall?",
+   "opzioni": [
+    "1989",
+    "1979",
+    "1991",
+    "1969"
+   ],
+   "giusta": 0,
+   "spiegazione": "It had divided the city for 28 years."
+  },
+  {
+   "q": "What is the longest river in South America?",
+   "opzioni": [
+    "Orinoco",
+    "Paraná",
+    "São Francisco",
+    "Amazon"
+   ],
+   "giusta": 3,
+   "spiegazione": "It carries more water than any other river on Earth."
+  },
+  {
+   "q": "Who developed the theory of relativity?",
+   "opzioni": [
+    "Isaac Newton",
+    "Albert Einstein",
+    "Galileo Galilei",
+    "Nikola Tesla"
+   ],
+   "giusta": 1,
+   "spiegazione": "His Nobel Prize was for something else!"
+  },
+  {
+   "q": "Which country has the most time zones?",
+   "opzioni": [
+    "Russia",
+    "USA",
+    "France",
+    "China"
+   ],
+   "giusta": 2,
+   "spiegazione": "Thanks to its territories all around the world."
+  },
+  {
+   "q": "What is the only mammal that can truly fly?",
+   "opzioni": [
+    "Bat",
+    "Flying squirrel",
+    "Colugo",
+    "Sugar glider"
+   ],
+   "giusta": 0,
+   "spiegazione": "Flying squirrels can only glide."
+  },
+  {
+   "q": "Who painted the Sistine Chapel ceiling?",
+   "opzioni": [
+    "Raphael",
+    "Donatello",
+    "Botticelli",
+    "Michelangelo"
+   ],
+   "giusta": 3,
+   "spiegazione": "It took him about four years."
+  },
+  {
+   "q": "What is the deepest place in the ocean?",
+   "opzioni": [
+    "Java Trench",
+    "Mariana Trench",
+    "Tonga Trench",
+    "Puerto Rico Trench"
+   ],
+   "giusta": 1,
+   "spiegazione": "Mount Everest would fit inside it, underwater!"
+  },
+  {
+   "q": "Which blood type is the universal donor?",
+   "opzioni": [
+    "A positive",
+    "AB positive",
+    "O negative",
+    "B negative"
+   ],
+   "giusta": 2,
+   "spiegazione": "Only about 7 percent of Americans have it."
+  },
+  {
+   "q": "Which Roman city was buried by Vesuvius in 79 AD?",
+   "opzioni": [
+    "Ostia",
+    "Pompeii",
+    "Ravenna",
+    "Verona"
+   ],
+   "giusta": 1,
+   "spiegazione": "The ash even preserved loaves of bread."
+  },
+  {
+   "q": "What is the currency of Switzerland?",
+   "opzioni": [
+    "Euro",
+    "Krone",
+    "Swiss dollar",
+    "Swiss franc"
+   ],
+   "giusta": 3,
+   "spiegazione": "Switzerland is not part of the European Union."
+  },
+  {
+   "q": "Which planet spins on its side?",
+   "opzioni": [
+    "Neptune",
+    "Saturn",
+    "Uranus",
+    "Venus"
+   ],
+   "giusta": 2,
+   "spiegazione": "Its axis is tilted by about 98 degrees."
+  },
+  {
+   "q": "Who wrote Frankenstein?",
+   "opzioni": [
+    "Mary Shelley",
+    "Bram Stoker",
+    "Edgar Allan Poe",
+    "Jane Austen"
+   ],
+   "giusta": 0,
+   "spiegazione": "She began writing it when she was only 18."
+  },
+  {
+   "q": "Which metal is liquid at room temperature?",
+   "opzioni": [
+    "Lead",
+    "Tin",
+    "Zinc",
+    "Mercury"
+   ],
+   "giusta": 3,
+   "spiegazione": "Its symbol, Hg, means liquid silver."
+  },
+  {
+   "q": "What is the capital of Canada?",
+   "opzioni": [
+    "Toronto",
+    "Ottawa",
+    "Vancouver",
+    "Montreal"
+   ],
+   "giusta": 1,
+   "spiegazione": "Queen Victoria chose it in 1857."
+  },
+  {
+   "q": "Which letter appears in no US state name?",
+   "opzioni": [
+    "X",
+    "Z",
+    "Q",
+    "J"
+   ],
+   "giusta": 2,
+   "spiegazione": "All the other 25 letters appear at least once."
+  }
+ ],
+ "copertina": {
+  "numero": "50",
+  "riga": "QUESTIONS",
+  "sfida": "BEAT THE PANDA!",
+  "domanda": 49
+ }
+}

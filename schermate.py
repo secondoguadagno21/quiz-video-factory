@@ -21,13 +21,14 @@ def riquadro(w, h, col, banda):
     return im
 
 def pagella(voti, W=1920, H=1080):
+    from voce import T
     """voti = [(da, a, nomignolo)] x3, dal peggiore al migliore."""
-    out = [(testo("SCOPRI IL TUO PUNTEGGIO!", "G", w=1500), W//2, 100)]
+    out = [(testo(T["pagella"], "G", w=1500), W//2, 100)]
     for i, ((da, a, nome), col, ct, f) in enumerate(zip(voti, (R, G, V), (B, NAVY, B), ("dispiaciuta", "pollice-su", "occhiali"))):
         im = riquadro(596, 720, col, 140); b = 5 if ct == B else 0
-        scrivi(im, f"DA {da} A {a}", 298, 78, 520, 110, 92, ct, b); scrivi(im, nome, 298, 245, 520, 170, 78, B, 5)
+        scrivi(im, T["fascia"].format(da, a), 298, 78, 520, 110, 92, ct, b); scrivi(im, nome, 298, 245, 520, 170, 78, B, 5)
         al_centro(im, riduci(faccia(f, 380), 440, 400), 298, 515); out.append((ombra(im, 10, 8), 324+i*636, 555))
-    return out+[(pillola("SCRIVI IL TUO PUNTEGGIO NEI COMMENTI!", 1300, 104, B, NAVY), W//2, 995)]
+    return out+[(pillola(T["pagella_cta"], 1300, 104, B, NAVY), W//2, 995)]
 
 def figura(b, lato, w, h):
     """Foto vera che riempie la scheda, oppure emoji 3D; None se non c'e' nessuna delle due."""
@@ -42,9 +43,9 @@ def figura(b, lato, w, h):
 TINTE = {"mi_piace": ((36, 120, 245), B), "commenta": (G, NAVY), "iscriviti": (R, B), "condividi": (V, B)}
 def bonus(b, W=1920, H=1080):
     """b completato da voce.bonus(): due scelte, sotto ognuna la sua azione. Titolo, domanda, scheda, azione, scheda, azione, VS, cuori."""
-    from voce import AZIONI
+    from voce import AZIONI, T
     dom = b["domanda"].upper()
-    out = [(testo("DOMANDA BONUS", "G", w=1050), W//2, 88), (testo(dom, "B", w=min(1500, 62*len(dom))), W//2, 210)]; cuori = []
+    out = [(testo(T["bonus"], "G", w=1050), W//2, 88), (testo(dom, "B", w=min(1500, 62*len(dom))), W//2, 210)]; cuori = []
     for lato, cx in (("a", 490), ("b", 1430)):
         az = b["azione_"+lato]; scr, ic, _ = AZIONI[az]; col, ct = TINTE[az]
         im = riquadro(820, 620, NAVY, 112); g = figura(b, lato, 776, 480); scrivi(im, b[lato].upper(), 410, 66, 740, 100, 92, B)

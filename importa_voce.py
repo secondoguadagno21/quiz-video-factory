@@ -74,7 +74,7 @@ def trascrivi(audio):
     pcm = subprocess.run(["ffmpeg", "-v", "error", "-i", audio, "-f", "s16le", "-ac", "1",
                           "-ar", "16000", "-"], capture_output=True).stdout
     segs, _ = WhisperModel("small", device="cpu", compute_type="int8").transcribe(
-        np.frombuffer(pcm, np.int16).astype(np.float32) / 32768, language="it",
+        np.frombuffer(pcm, np.int16).astype(np.float32) / 32768, language=voce.config().get("lingua", "it"),
         word_timestamps=True, condition_on_previous_text=False)
     return [(p, w.start) for s in segs for w in s.words for p in parole(w.word)]
 
