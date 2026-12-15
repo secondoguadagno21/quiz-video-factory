@@ -73,7 +73,9 @@ Valgono per OGNI video e OGNI sessione. Non si derogano senza un ordine esplicit
   di altri canali. Rischio noto e accettato: Content ID può reclamare i guadagni di quel video.
   Dove trovare voci e scene: `FONTI-CLIP.md`.
 - **Barra del tempo**: `assets/brand/barra.mov`, creata da `crea_barra.py` (la mascotte 3D ride, ci pensa, si spaventa).
-  La vecchia è `barra-vecchia-qdi.mov`. Sigla, CTA e outro hanno ancora la vecchia mascotte QDI: da rifare.
+  La vecchia è `barra-vecchia-qdi.mov`. Sigla, CTA e outro sono
+  rifatti il 15/12/2026 da `crea_clip.py` (logo 3D, pezzi grafici in `logo3d.py`); le vecchie sono `*-vecchia-qdi.mp4`. I riquadri
+  dell'outro stanno dove stavano prima, il cerchio al centro è per il pulsante Iscriviti di YouTube. `transizione.mp4` ha ancora la vecchia mascotte.
 - **Font unico dal 15/12/2026 (scelto da Secondo): QuizTondo** (`assets/fonts/QuizTondo-Regular.ttf`), per video, copertine,
   logo e banner. È Luckiest Guy (Google Fonts) sistemato da `crea_font.py`: solo maiuscole e accenti centrati. Non usare il
   Luckiest Guy originale: le minuscole escono miste. Non ha il simbolo √. Anton e Bebas restano solo per i video vecchi.
