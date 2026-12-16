@@ -19,6 +19,11 @@ REL  = ".tmp"          # i filtri ffmpeg vedono solo percorsi relativi: su Windo
 AUDIO_EXT = (".mp3", ".m4a", ".wav", ".aac", ".ogg")
 REG_MUSICA = os.path.join(ROOT, "musica-usata.json")
 
+# archivio unico della musica (solo sul PC: nel cloud manca e si usano i brani del progetto)
+sys.path.append(os.path.join(os.path.dirname(ROOT), "00 MUSICA"))
+try: import musica as archivio
+except ImportError: archivio = None
+
 
 def sh(args):
     r = subprocess.run(args, capture_output=True, text=True, cwd=ROOT)
@@ -638,12 +643,25 @@ class Factory:
 
 
 # ---------- musica a rotazione ----------
-def scegli_musica(cartella, chiave):
+def gruppo_musica(data, base):
+    """Gruppo dell'archivio per questo quiz: campo "musica_gruppo" del quiz, altrimenti
+    NATALE per i quiz di Natale e ALLEGRA per tutti gli altri."""
+    if data.get("musica_gruppo"): return data["musica_gruppo"]
+    return "NATALE" if re.search("natale|christmas", base + " " + data.get("titolo", ""), re.I) else "ALLEGRA"
+
+
+def scegli_musica(cartella, chiave, gruppo=None):
     """Ogni quiz nuovo parte dal brano successivo a quello usato dal quiz precedente.
     Lo stesso quiz rigenerato tiene il suo brano. Registro: musica-usata.json."""
     brani = sorted(x for x in os.listdir(os.path.join(ROOT, cartella)) if x.lower().endswith(AUDIO_EXT))
-    if not brani: return []
     reg = json.load(open(REG_MUSICA, encoding="utf-8")) if os.path.exists(REG_MUSICA) else {}
+    if archivio and gruppo and reg.get(chiave) not in brani:    # i quiz gia' fatti tengono i loro brani
+        cat = archivio.catalogo()
+        nuovi = [(g, f) for g, f in archivio.brani(gruppo) if cat.get(f, {}).get("cantata") != "si"]
+        if nuovi:
+            cartella = os.path.join(archivio.QUI, nuovi[0][0]).replace("\\", "/")
+            brani = [f for g, f in nuovi if g == nuovi[0][0]]
+    if not brani: return []
     if chiave in reg and reg[chiave] in brani:
         i = brani.index(reg[chiave])
     elif reg:
@@ -663,7 +681,9 @@ def letto_musicale(playlist, dur, out):
         scelti.append(p); tot += durata(p) - 3
         if tot >= dur: break
     args = sum((["-i", p] for p in scelti), [])
-    norm = ";".join(f"[{i}:a]aresample=44100,aformat=channel_layouts=stereo[m{i}]" for i in range(len(scelti)))
+    norm = ";".join(f"[{i}:a]aresample=44100,aformat=channel_layouts=stereo"
+                    + (",loudnorm=I=-11:TP=-1:LRA=11,aresample=44100" if os.path.isabs(scelti[i]) else "")   # archivio: volumi diversi
+                    + f"[m{i}]" for i in range(len(scelti)))
     if len(scelti) == 1:
         fc = norm + ";[m0]anull[out]"
     else:
@@ -699,7 +719,7 @@ def main():
     musica_dir = brand.get("risorse", {}).get("musica")
     playlist = []
     if not a.music and not a.no_music and musica_dir and os.path.isdir(os.path.join(ROOT, musica_dir)):
-        playlist = scegli_musica(musica_dir, base)
+        playlist = scegli_musica(musica_dir, base, gruppo_musica(data, base))
     rot = len(json.load(open(REG_MUSICA, encoding="utf-8"))) - 1 if os.path.exists(REG_MUSICA) else 0
 
     fac = Factory(brand, a.formato, rotazione=max(rot, 0)); fac.make_bg()
@@ -835,7 +855,8 @@ def main():
     caps = [(round(s, 2), n) for s, n in fac.capitoli]
     if caps: caps[0] = (0.0, caps[0][1])          # YouTube vuole il primo capitolo a 0:00
     caps.append((round(fine, 2), voce.T["cap_punteggio" if voti else "cap_fine"]))
-    json.dump({"durata": round(durata(out), 2), "capitoli": caps, "musica": brani},
+    json.dump({"durata": round(durata(out), 2), "capitoli": caps, "musica": brani,
+               "citazioni_musica": [c for c in (archivio.citazione(b) for b in brani) if c] if archivio else []},
               open(os.path.splitext(out)[0] + ".json", "w", encoding="utf-8"),
               ensure_ascii=False, indent=2)
 

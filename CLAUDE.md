@@ -102,7 +102,9 @@ Valgono per OGNI video e OGNI sessione. Non si derogano senza un ordine esplicit
 - Se la voce non è disponibile: **solo musica di sottofondo** + effetti QDI
   (`assets/sfx`: pop alla domanda, click a ogni numero della barra, brillio alla
   risposta giusta, whoosh sui cartelli). Mai video muti.
-- Musica: solo da `assets/musica` (Libreria audio di YouTube), **a rotazione**: ogni quiz
+- Musica: sul PC dall'archivio `..\00 MUSICA` (gruppo ALLEGRA; NATALE se il titolo parla di Natale;
+  altro gruppo col campo `"musica_gruppo"` nel quiz). Nel cloud e per i quiz già fatti da `assets/musica`.
+  Le citazioni Creative Commons entrano da sole in descrizione. Sempre **a rotazione**: ogni quiz
   nuovo parte dal brano dopo quello del quiz precedente, i brani si susseguono con
   dissolvenza. Registro in `musica-usata.json`. La musica tace sotto le clip QDI che
   hanno il loro audio. Mai musica coperta da copyright.

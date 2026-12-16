@@ -89,6 +89,10 @@ def metadati(quiz, brand, timeline=None):
     parti.append("💬 " + (yt.get("commento_cta") or "Quante ne hai indovinate? Scrivi il tuo punteggio nei commenti!"))
     if brand.get("descrizione_footer"): parti.append(brand["descrizione_footer"].strip())
     if yt.get("crediti_foto"): parti.append(yt["crediti_foto"])     # foto dei bonus: la citazione e' obbligatoria
+    if timeline and os.path.exists(timeline):      # brani con licenza Creative Commons: citazione obbligatoria
+        cit = json.load(open(timeline, encoding="utf-8")).get("citazioni_musica", [])
+        cit = [c for c in dict.fromkeys(cit) if c not in "\n".join(parti)]
+        if cit: parti.append("🎵 Musica:\n" + "\n".join(cit))
     if brand.get("hashtag"): parti.append(brand["hashtag"])
     desc = "\n\n".join(p for p in parti if p)
     if len(desc) > 5000: sys.exit("Descrizione oltre 5000 caratteri.")
