@@ -65,6 +65,7 @@ Non due video di fila con lo stesso gioco. In un quiz lungo, un minigioco divers
   Corto, diverso ogni volta, mai lo stesso testo copiato.
 - Italiano: campo `youtube.commento_fisso` nel quiz. Panda: sezione `COMMENT` in `TITOLO-DESCRIZIONE-TAG.txt`. Se mancano parte un testo semplice di riserva.
 - I video programmati non accettano commenti prima dell'uscita: li pubblica dopo `python commento_canale.py` (entrambi i canali, una volta sola; `--prova` per vedere).
+  **Automatico dal 16/12/2026 (ok di David)**: lo lanciano gli appuntamenti `notizie-carica-ore-18` e `notizie-carica-ore-21`, ogni giorno dopo le notizie.
 - Fissarlo in alto si può solo a mano in YouTube: ricordarlo a David.
 
 ## 7. Musica, diritti, controlli
