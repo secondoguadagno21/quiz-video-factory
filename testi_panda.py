@@ -19,7 +19,7 @@ In this quiz you'll find:
 
 💬 How many did you get right? Drop your score below ⬇️ and challenge your friends!
 
-📂 MORE PANDA QUIZZES:
+📂 MORE FROM ULTIMATE PANDA QUIZ:
 ▶️ {PL}
 
 {y['chiusura']}

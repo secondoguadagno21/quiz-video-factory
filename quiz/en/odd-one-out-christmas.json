@@ -7,15 +7,27 @@
  "voce_titolo": "Can you find the odd one out? Christmas edition! Let's go!",
  "voci": "assets/brand-panda/voce-natale",
  "secondi": 6.5,
+ "tempi": {
+  "EASY": 6.5,
+  "MEDIUM": 7.5,
+  "HARD": 9,
+  "IMPOSSIBLE": 11
+ },
+ "respiro": 1.0,
  "musica": [
   "12 Days of Christmas",
   "Silly Snickerdoodle",
   "We Wish You A Merry Xmas",
   "Jingle Bells",
   "Carousel Canoodle",
-  "Carol of the Bells",
+  "Zoobeedoo",
+  [
+   "Carol of the Bells",
+   47
+  ],
   "Christmas Village",
-  "Deck the Halls B"
+  "Deck the Halls B",
+  "Baby Animals Playing"
  ],
  "livelli": [
   {
@@ -171,6 +183,23 @@
    "a": 3.4
   },
   {
+   "tipo": "cartello",
+   "testo": [
+    "KEEP YOUR",
+    "SCORE!"
+   ],
+   "voce": "Are you keeping score? One point for every level. Panda is counting too!",
+   "sotto": "1 LEVEL = 1 POINT",
+   "posa": "risata",
+   "colore": 0,
+   "aria": 1.2,
+   "giro": [
+    "1f31f",
+    "1f3c6",
+    "2b50"
+   ]
+  },
+  {
    "tipo": "nascosto",
    "testo": [
     "FIND THE",
@@ -212,7 +241,18 @@
     "pexels | snow igloo | 6"
    ],
    "panda": "a",
-   "secondi": 5
+   "secondi": 4.5,
+   "voce2": "Gingerbread house? Hit the like button! Igloo? Write igloo in the comments!",
+   "azioni": [
+    [
+     "LIKE",
+     "1f44d"
+    ],
+    [
+     "COMMENT: IGLOO",
+     "1f4ac"
+    ]
+   ]
   },
   {
    "tipo": "coppia",
@@ -287,7 +327,7 @@
     "2615"
    ],
    "sparito": "1f6f7",
-   "secondi": 4.5
+   "secondi": 5.5
   },
   {
    "tipo": "intruso",
@@ -320,7 +360,7 @@
    "svela": "The star, the gift, and the penguin! Did you get all three?",
    "risposta": "GOT ALL 3?",
    "diff": "EASY",
-   "secondi": 9,
+   "secondi": 14,
    "scena": [
     [
      "1f384",
@@ -381,6 +421,12 @@
      "1f425"
     ]
    ]
+  },
+  {
+   "tipo": "marchio",
+   "voce": "This is not just a panda quiz. This is the ULTIMATE Panda Quiz!",
+   "aria": 1.3,
+   "svolta": 0.4
   },
   {
    "tipo": "cartello",
@@ -583,6 +629,24 @@
    "a": 4
   },
   {
+   "tipo": "cartello",
+   "testo": [
+    "FAVORITE",
+    "GAME?"
+   ],
+   "voce": "Quick break! Which game do you like the most? Tell me in the comments!",
+   "sotto": "WRITE IT IN THE COMMENTS!",
+   "posa": "pollice-su",
+   "colore": 1,
+   "aria": 1.4,
+   "giro": [
+    "1f381",
+    "1f9e9",
+    "1f43c",
+    "1f50d"
+   ]
+  },
+  {
    "tipo": "intruso",
    "testo": [
     "FIND THE ODD",
@@ -643,7 +707,7 @@
    "svela": "The moon, the owl, and the glove! Sharp eyes!",
    "risposta": "SHARP EYES!",
    "diff": "MEDIUM",
-   "secondi": 9,
+   "secondi": 15,
    "notte": 1,
    "scena": [
     [
@@ -731,7 +795,18 @@
     "pexels | snowmobile rider | 2"
    ],
    "panda": "a",
-   "secondi": 5
+   "secondi": 4.5,
+   "voce2": "Dog sled? Write puppies in the comments! Snowmobile? Subscribe!",
+   "azioni": [
+    [
+     "COMMENT: PUPPIES",
+     "1f4ac"
+    ],
+    [
+     "SUBSCRIBE",
+     "1f514"
+    ]
+   ]
   },
   {
    "tipo": "intruso",
@@ -773,8 +848,8 @@
     "1f31f"
    ],
    "sparito": "1f56f",
-   "guarda": 4.2,
-   "secondi": 5
+   "guarda": 4.8,
+   "secondi": 6.5
   },
   {
    "tipo": "coppia",
@@ -1062,6 +1137,23 @@
    "giusta": 3
   },
   {
+   "tipo": "cartello",
+   "testo": [
+    "TOO HARD?",
+    "CALL A FRIEND!"
+   ],
+   "voce": "Too hard? Send this video to a friend, and see who finds more!",
+   "sotto": "SEND IT TO A FRIEND!",
+   "posa": "occhiali",
+   "colore": 2,
+   "aria": 1.4,
+   "giro": [
+    "1f4e9",
+    "1f602",
+    "1f440"
+   ]
+  },
+  {
    "tipo": "conta",
    "testo": [
     "HOW MANY",
@@ -1119,7 +1211,7 @@
    "svela": "The snowman flipped, the cookie grew, and the bell is gone!",
    "risposta": "DID YOU SEE IT?",
    "diff": "HARD",
-   "secondi": 10,
+   "secondi": 17,
    "scena": [
     [
      "1f3a0",
@@ -1214,7 +1306,18 @@
     "pexels | snowball fight | 10"
    ],
    "panda": "b",
-   "secondi": 5
+   "secondi": 4.5,
+   "voce2": "Snowman? Send this video to a friend! Snowball fight? Hit like!",
+   "azioni": [
+    [
+     "SHARE IT",
+     "1f4e9"
+    ],
+    [
+     "LIKE",
+     "1f44d"
+    ]
+   ]
   },
   {
    "tipo": "intruso",
@@ -1263,8 +1366,8 @@
     "1f514"
    ],
    "sparito": "1f3bb",
-   "guarda": 5,
-   "secondi": 5
+   "guarda": 6,
+   "secondi": 8
   },
   {
    "tipo": "intruso",
@@ -1316,8 +1419,7 @@
    "posto": 52,
    "mod": {
     "specchio": 1
-   },
-   "secondi": 8
+   }
   },
   {
    "tipo": "manca",
@@ -1348,8 +1450,7 @@
      0.38,
      0.02
     ]
-   ],
-   "secondi": 8
+   ]
   },
   {
    "tipo": "segui",
@@ -1390,8 +1491,7 @@
    "dove": [
     0.52,
     0.7
-   ],
-   "secondi": 8
+   ]
   },
   {
    "tipo": "intruso",
@@ -1411,7 +1511,6 @@
    "mod": {
     "ruota": 13
    },
-   "secondi": 8,
    "carta": [
     196,
     235,
@@ -1419,22 +1518,36 @@
    ]
   },
   {
-   "tipo": "zoom",
+   "tipo": "scegli",
    "testo": [
-    "WHAT IS",
-    "THIS?"
+    "WOULD YOU",
+    "RATHER?"
    ],
-   "voce": "This is super close. What is it?",
-   "svela": "It's a candy cane! On a Christmas tree!",
-   "risposta": "CANDY CANE!",
-   "diff": "IMPOSSIBLE",
-   "foto": "pexels | candy cane | 4",
-   "punto": [
-    0.6,
-    0.42
+   "voce": "Take a breath! White Christmas lights, or colorful lights?",
+   "svela": "Colorful! I want all the colors!",
+   "risposta": "PANDA PICKS THIS!",
+   "diff": "BONUS",
+   "a": [
+    "WHITE LIGHTS",
+    "pexels | christmas tree warm white lights night | 1"
    ],
-   "da": 9,
-   "a": 5
+   "b": [
+    "COLORFUL LIGHTS",
+    "pexels | colorful christmas lights house night | 3"
+   ],
+   "panda": "b",
+   "secondi": 4.5,
+   "voce2": "White? Subscribe! Colorful? Write colors in the comments!",
+   "azioni": [
+    [
+     "SUBSCRIBE",
+     "1f514"
+    ],
+    [
+     "COMMENT: COLORS",
+     "1f4ac"
+    ]
+   ]
   },
   {
    "tipo": "coppia",
@@ -1481,8 +1594,7 @@
     "1f56f",
     "1f9c1"
    ],
-   "seme": 4,
-   "secondi": 9
+   "seme": 4
   },
   {
    "tipo": "intruso",
@@ -1501,8 +1613,7 @@
    "posto": 60,
    "mod": {
     "tinta": 246
-   },
-   "secondi": 8
+   }
   },
   {
    "tipo": "conta",
@@ -1528,8 +1639,7 @@
     "13",
     "14"
    ],
-   "giusta": 1,
-   "secondi": 8
+   "giusta": 1
   },
   {
    "tipo": "ombre",
@@ -1578,7 +1688,7 @@
    "svela": "The house, the candy, and the star! Genius!",
    "risposta": "GENIUS!",
    "diff": "IMPOSSIBLE",
-   "secondi": 11,
+   "secondi": 18,
    "notte": 1,
    "scena": [
     [
@@ -1681,7 +1791,6 @@
    "mod": {
     "scala": 0.82
    },
-   "secondi": 9,
    "carta": [
     38,
     52,
@@ -1710,8 +1819,7 @@
    "dove": [
     0.17,
     0.62
-   ],
-   "secondi": 9
+   ]
   },
   {
    "tipo": "intruso",
@@ -1728,7 +1836,7 @@
    "col": 14,
    "righe": 5,
    "posto": 38,
-   "secondi": 10,
+   "secondi": 13,
    "carta": [
     196,
     235,

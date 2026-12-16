@@ -43,9 +43,9 @@ def quadro(a): return globals()[a[0]](a[1]/FPS).convert("RGB").tobytes()
 C.quadro = quadro
 def logo():
     f = Image.open(os.path.join(BR, "testa", "mascotte-3d-risata.png")).convert("RGBA"); f = f.resize((560, round(560*f.height/f.width)), Image.LANCZOS)
-    im = Image.new("RGBA", (800, 900), (0, 0, 0, 0)); im.alpha_composite(f, (120, 10))
-    p, q = testo("PANDA", "G", w=600), testo("QUIZ", "B", w=430)
-    im.alpha_composite(p, (100, 430)); im.alpha_composite(q, (185, 430+p.height-45)); im.crop(im.getbbox()).save(os.path.join(BR, "logo.png"))
+    im = Image.new("RGBA", (800, 1100), (0, 0, 0, 0)); im.alpha_composite(f, (120, 10))
+    u, p, q = testo("ULTIMATE", "B", w=600), testo("PANDA", "G", w=600), testo("QUIZ", "B", w=430); g = u.height-38   # il nome del canale e' sempre intero
+    im.alpha_composite(p, (100, 430+g)); im.alpha_composite(q, (185, 430+g+p.height-45)); im.alpha_composite(u, (100, 430)); im.crop(im.getbbox()).save(os.path.join(BR, "logo.png"))
 
 if __name__ == "__main__":
     a = sys.argv[1:]; op = lambda k, v: a[a.index(k)+1] if k in a else v

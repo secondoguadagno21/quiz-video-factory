@@ -40,7 +40,7 @@ Say the word on beat... then find out what you REALLY just said! 😂 Four pictu
 
 💬 Which level did you reach? And which sentence made you laugh the most? Tell us below ⬇️
 
-📂 MORE PANDA QUIZZES:
+📂 MORE FROM ULTIMATE PANDA QUIZ:
 ▶️ https://www.youtube.com/playlist?list=PLzCjl6T6FqBW-0hUBAC3U6qKDXxoyx0jB
 
 Original game, music and sentences made for Ultimate Panda Quiz. 🐼

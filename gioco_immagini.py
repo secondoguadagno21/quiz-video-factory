@@ -1,6 +1,7 @@
 """Giochi a immagini (Panda Quiz; stile di famiglia con Quiz Divertenti Italia: font tondo, giallo limone, card bianche, bordi blu scuro).
 Tipi di livello: intruso, ombra, ombre (4 sagome), manca (puzzle), nascosto, scegli (2 foto), conta, coppia, memoria, segui (regali che si
-scambiano), differenze, zoom; "cartello" = scritta di passaggio, "clip" = clip del marchio. Musica SOLO dall'archivio ../00 MUSICA
+scambiano), differenze, zoom; "cartello" = scritta di passaggio o pausa col Panda, "marchio" = presentazione del canale, "clip" = clip del marchio.
+Tempi: "tempi" per difficolta', "respiro" = secondi in piu' dopo la soluzione. Scelte: "voce2" + "azioni" (un'azione diversa per ogni foto). Musica SOLO dall'archivio ../00 MUSICA
 (campo "musica": gruppi o titoli, anche [titolo, numero del livello da cui parte]); citazioni in <uscita>.citazioni.txt, vanno in descrizione.
 Uso: python panda.py gioco_immagini.py quiz/en/x.json uscita.mp4 [--foto 5,12.5 | --livelli 3,7 | --audio]   Ogni pezzo montato resta in
 .tmp/gioco: dopo una correzione si rifanno solo i livelli cambiati. Voci: registra_battute.py. Foto libere: cerca_foto.py."""
@@ -38,12 +39,13 @@ for l in L:
     vo, sv = durata(l.get("voce")), durata(l.get("svela")); tp = l["tipo"]
     if tp == "clip":
         l["file"] = os.path.join(C.QF, "assets", "brand-panda", l["nome"]); l["dur"] = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", l["file"]], capture_output=True, text=True).stdout)
-    elif tp == "cartello": l["dur"] = max(2.2, vo+.8)
+    elif tp in ("cartello", "marchio"): l["dur"] = max(2.2, vo+l.get("aria", .8))
     else:
         num += 1; l["num"] = num; l["inizio"] = max(.9, vo*.6)
         if tp == "memoria": l["guarda"] = max(l.get("guarda", 3.6), vo+.6); l["inizio"] = l["guarda"]+.5
         if tp == "segui": l["mosse"], l["inizio"] = scambi(l)
-        l["sv"] = l["inizio"]+l.get("secondi", GIOCO); l["dur"] = l["sv"]+max(2.3, sv+.55)
+        if l.get("voce2"): l["t2"] = .2+vo+.35; l["inizio"] = l["t2"]+durata(l["voce2"])
+        l["sv"] = l["inizio"]+l.get("secondi", Q.get("tempi", {}).get(l["diff"], GIOCO)); l["dur"] = l["sv"]+max(2.3, sv+.55)+Q.get("respiro", 0)
     l["dur"] = ceil_(l["dur"])
 NL = num; T0 = [INTRO+sum(x["dur"] for x in L[:i]) for i in range(len(L))]; FINE = INTRO+sum(x["dur"] for x in L)
 DFINE = ceil_(max(4.2, durata(Q["voce_fine"])+1)) if Q.get("voce_fine") else 0; DUR = FINE+DFINE
@@ -158,7 +160,7 @@ def prep(k):
     if t == "zoom":
         f = foto(l["foto"]); d = (int(f.height*PW/PH), f.height) if f.width/f.height > PW/PH else (f.width, int(f.width*PH/PW))
         return dict(f=ImageOps.fit(f, d, centering=tuple(l.get("taglio", (.5, .5)))), m=maschera(PW, PH, 44), c=cornice(Image.new("RGB", (PW, PH))))
-    if t in ("segui", "ombre", "cartello", "clip"): return {}
+    if t in ("segui", "ombre", "cartello", "clip", "marchio"): return {}
     w, h = 846, 650
     return dict(carte=[ombra(_scelta(ImageOps.fit(foto(l[c][1]), (w, h), Image.LANCZOS), l[c][0])) for c in "ab"])
 def _giorno(w, h):
@@ -318,9 +320,26 @@ def gioco(im, k, t):
         for i, g in enumerate(p["carte"]):
             mio = "ab"[i] == l["panda"]; x = 500+i*920; q = rimbalzo(t, .1+i*.25, .4)
             posa(im, g, x, cy+6*math.sin(t*2.3+i*2), q*((1.03+.015*math.sin(u*8)) if su and mio else .92 if su else 1), (1 if i else -1)*.8, 1 if mio or not su else .55)
+        for i, (az, ic) in enumerate(l.get("azioni", [])):       # cosa fare per votare: compare quando Kira lo dice
+            q = rimbalzo(t, l["t2"]+(.15 if i == 0 else (l["inizio"]-l["t2"])*.5), .4)*(1+.025*math.sin(t*7+i*2)); posa(im, _azione(az, ic), 500+i*920, cy-285, q)
         if not su: posa(im, pillola("OR", 190, 150, (230, 30, 45), B), 960, cy-40, rimbalzo(t, .75)*(1+.05*math.sin(t*6)))
         else: coriandoli(im, t, l["sv"], 500 if l["panda"] == "a" else 1420, cy, 110, 4+k)
 
+@lru_cache(None)
+def _azione(az, ic):
+    p = pillola(az, max(360, 120+37*len(az)), 112, (230, 30, 45), B); e = em(ic, 140); g = Image.new("RGBA", (p.width+90, max(p.height, 150)), (0, 0, 0, 0)); g.alpha_composite(p, (90, (g.height-p.height)//2)); g.alpha_composite(e, (0, (g.height-e.height)//2)); return g
+def marchio(k, t):                                               # presentazione: non un quiz col panda qualsiasi, l'ULTIMATE
+    l = L[k]; m = l["dur"]*l.get("svolta", .34)
+    if t < m:
+        im = fondo(5, t); posa(im, panda("dispiaciuta", 760), 470, 620+8*math.sin(t*6), rimbalzo(t, 0), 4*math.sin(t*5))
+        posa(im, testo("NOT JUST", "B", w=800), 1270, 330, rimbalzo(t, .1)); posa(im, testo("A PANDA QUIZ...", "B", w=980), 1270, 590, rimbalzo(t, .45)); return neve_chiude(neve_apre(im, t), 9) if t < .28 else im
+    u = t-m; im = fondo(0, t); ro = fondo(1, t); ma = Image.new("L", (W, H), 0); ImageDraw.Draw(ma).polygon([(1010, 0), (W, 0), (W, H), (850, H)], fill=255); im.paste(ro, (0, 0), ma)   # azzurro e rosso, come il banner del canale
+    coriandoli(im, t, m, 1240, 380, 150, 9)
+    posa(im, panda("occhiali" if u < 2.2 else "risata", 860), 430, 600+14*math.sin(u*8), rimbalzo(u, 0), 4*math.sin(u*6))
+    posa(im, testo("ULTIMATE", "B", w=1120), 1310, 240, rimbalzo(u, .02, .45)*(1+.03*math.sin(u*9)), -2); posa(im, testo("PANDA QUIZ!", "G", w=1000), 1300, 520, rimbalzo(u, .3, .45)*(1+.015*math.sin(u*9)))
+    for i, (x, c) in enumerate(l.get("punti", [["MORE FUN", "1f602"], ["MORE GAMES", "1f9e9"], ["YOU PLAY!", "1f3c6"]])):
+        q = rimbalzo(t, m+(l["dur"]-m)*(.42+.14*i), .35); y = 775; X = 925+i*360; posa(im, pillola(x, 340, 104, ((39, 170, 90), (255, 140, 0), (140, 40, 220))[i], B), X, y+75, q); posa(im, emoji(c, 130), X, y-45+8*math.sin(t*5+i), q, 8*math.sin(t*4+i))
+    return neve_chiude(lampo(im, 1-u/.2) if u < .2 else im, l["dur"]-t)
 def sigla(T):
     im = fondo(2, T)
     for i, c in enumerate(Q.get("intro_emoji", ["1f385", "1f384", "1f381", "26c4", "1f36a", "1f514"])): posa(im, emoji(c, 170), (130, 1800, 1810, 745, 110, 1800)[i], (140, 130, 985, 110, 960, 520)[i]+14*math.sin(T*3+i), rimbalzo(T, .1+i*.06), 10*math.sin(T*2.5+i))
@@ -332,13 +351,16 @@ def finale(t):
     im = fondo(0, t); coriandoli(im, t, .1, 1280, 400, 130); posa(im, panda("pollice-su" if t > 1.2 else "risata", 800), 470, 600+10*math.sin(t*7), rimbalzo(t, 0), 3*math.sin(t*6))
     posa(im, testo("HOW MANY DID", "B", w=900), 1280, 260, rimbalzo(t, .1)); posa(im, testo("YOU FIND?", "G", w=900), 1280, 490, rimbalzo(t, .45)*(1+.02*math.sin(t*8))); posa(im, pillola("TELL US IN THE COMMENTS!", 860, 124, (230, 30, 45), B), 1280, 735, rimbalzo(t, 1.2)); return neve_apre(im, t)
 def cartello(k, t):
-    l = L[k]; im = fondo(l.get("colore", k), t); posa(im, panda(l.get("posa", "stupita"), 760), 430, 620+12*math.sin(t*8), rimbalzo(t, 0), 4*math.sin(t*6)); a, b = l["testo"]
-    posa(im, testo(a, "B", w=min(1000, 115*len(a))), 1270, 290, rimbalzo(t, .05)); posa(im, testo(b, "G", w=min(1150, 220*len(b))), 1270, 560, rimbalzo(t, .25)*(1+.03*math.sin(t*9)))
+    l = L[k]; im = fondo(l.get("colore", k), t); gi = l.get("giro", [])
+    for i, c in enumerate(gi): posa(im, emoji(c, 170), 860+i*820/max(1, len(gi)-1), 100+16*math.sin(t*4+i*1.7), rimbalzo(t, .35+i*.12), 12*math.sin(t*3+i))
+    posa(im, panda(l.get("posa", "stupita"), 760), 430, 620+12*math.sin(t*8), rimbalzo(t, 0), 4*math.sin(t*6)); a, b = l["testo"]
+    posa(im, testo(a, "B", w=min(1000, 115*len(a))), 1270, 330 if gi else 290, rimbalzo(t, .05)); posa(im, testo(b, "G", w=min(1150, 220*len(b))), 1270, 580 if gi else 560, rimbalzo(t, .25)*(1+.03*math.sin(t*9)))
     if l.get("sotto"): posa(im, pillola(l["sotto"], 860, 124, tuple(l.get("col_sotto", (230, 30, 45))), B), 1270, 830, rimbalzo(t, .6))
     return neve_chiude(neve_apre(lampo(im, 1-t/.15), t), l["dur"]-t)
 def livello(k, t):
     l = L[k]
     if l["tipo"] == "cartello": return cartello(k, t)
+    if l["tipo"] == "marchio": return marchio(k, t)
     u = t-l["sv"]; im = fondo(l["num"]-1, t+k*3); gioco(im, k, t); q = rimbalzo(t, .05)
     posa(im, testo(l["risposta"], "G", h=158, size=300), 960, 80, rimbalzo(u, .1, .4)*(1+.02*math.sin(u*8))) if u >= 0 else posa(im, titolo(k), 960, 80, q)
     posa(im, numero(l["num"]), 100, 84, q); posa(im, pillola(l["diff"], 250, 78, DC[l["diff"]], B), 1765, 84, q)
@@ -398,7 +420,9 @@ def suono(out, base):
         t = T0[k]; metti(eff, t-.25, sfx["via"][:SR], .3)
         if l["tipo"] == "clip": metti(eff, t, leggi(l["file"]), 1.3); muto[int((t-.3)*SR):int((t+l["dur"])*SR)] = 0; continue
         voce(l.get("voce"), t+.2)
+        if l["tipo"] == "marchio": metti(eff, t+l["dur"]*l.get("svolta", .34), sfx["botto"], .8); continue
         if l["tipo"] == "cartello": metti(eff, t+.2, sfx["botto"], .5); continue
+        if l.get("voce2"): voce(l["voce2"], t+l["t2"])
         metti(eff, t+.2, sfx["pop"], .35); voce(l.get("svela"), t+l["sv"]+.2); metti(eff, t+l["sv"], sfx["bello"], .5)
         for j in range(1, 4): metti(eff, t+l["sv"]-j, sfx["clic"], .45)
         for a0, *_ in l.get("mosse", []): metti(eff, t+a0, sfx["pop"][:tic], .22)
@@ -441,4 +465,4 @@ if __name__ == "__main__":
         if DFINE: F.append(pezzo_video("finale", DFINE, pool))
     lista = out+".txt"
     with open(lista, "w", encoding="utf-8") as h: h.writelines("file '"+x.replace("\\", "/")+"'\n" for x in F)
-    subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", lista, "-i", out+".wav", "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-aac_coder", "fast", "-b:a", "192k", "-shortest", "-movflags", "+faststart", out], check=True); print("fatto", out)
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", lista, "-i", out+".wav", "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-af", "alimiter=limit=0.62:level=false", "-c:a", "aac", "-aac_coder", "fast", "-b:a", "192k", "-shortest", "-movflags", "+faststart", out], check=True); print("fatto", out)

@@ -5,7 +5,7 @@ import difflib, hashlib, json, os, re, sys, wave
 import numpy as np
 import voce, importa_voce as iv
 from analizza_video import carica_env
-def battute(q): return list(dict.fromkeys(x for x in [q["voce_titolo"]]+[l.get(c) for l in q["livelli"] for c in ("voce", "svela")]+[q.get("voce_fine")] if x))
+def battute(q): return list(dict.fromkeys(x for x in [q["voce_titolo"]]+[l.get(c) for l in q["livelli"] for c in ("voce", "voce2", "svela")]+[q.get("voce_fine")] if x))
 nome = lambda d, x: os.path.join(d, hashlib.sha1(x.encode()).hexdigest()[:10]+".wav")
 norm = lambda s: re.sub(r"[^a-z0-9 ]", "", s.lower().replace("-", " ")); att = lambda x: x[0] if isinstance(x, (tuple, list)) else x
 def scrivi(f, rate, x):
