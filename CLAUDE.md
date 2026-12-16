@@ -171,6 +171,23 @@ Valgono per OGNI video e OGNI sessione. Non si derogano senza un ordine esplicit
 - **Durata**: con curiosità e bonus va bene fino a 20 minuti (questo vale più dei "10-15 minuti" scritti altrove).
 - Da provare a vedere dai numeri: se sui bonus la curva di YouTube scende, se ne mettono meno.
 
+## Quiz misti con scene di film (ordine di Secondo, 16/12/2026: vale per italiano e inglese)
+Da sfruttare per i temi in tendenza (Natale, film, TV, cartoni). Modello: Fun Quiz Questions, "Can You Pass This Ultimate Christmas Quiz?"
+(youtu.be/ytNRJLuPhkM: 65 domande, 19:51, 117.000 visualizzazioni in 11 giorni, canale da 296.000 iscritti). Si copia la **struttura**, mai montaggio o domande.
+- **4 giochi che si alternano a ogni domanda**, ognuno col suo colore e il titolo del gioco in alto; circa 18 s a domanda; niente A/B/C/D:
+  1. *Cultura generale*: immagine a sinistra, domanda a destra, barra, risposta scritta sotto.
+  2. *Indovina il film*: scena di 5-8 s in cornice dorata → "IN PAUSA" con scena scurita e barra di 5 s → locandina o scena famosa col titolo.
+  3. *Chi ha parlato?*: tabellone di 14 personaggi, onda sonora con la battuta, barra → personaggio evidenziato → scena col nome.
+  4. *Come si chiama?*: una foto grande di un oggetto.
+- Inizio: 12 secondi, "tieni il conto e scrivi il punteggio alla fine", poi subito la domanda 1. Voce pochissima ("Che film è?").
+- **Clip**: siti in `FONTI-CLIP.md`. Audio in italiano per il canale italiano, in inglese per Panda. Scene diverse da quelle degli altri quiz e da quelle già usate da noi.
+- **Diritti**: nessuno di quei siti dà il permesso di riuso, e il fatto che altri usino le scene non le rende libere. Possibili reclami (guadagni al
+  proprietario), blocchi o rimozioni. Quindi: scene più corte possibile, sempre dentro la nostra grafica, mai canzoni, al massimo metà delle domande con
+  scene; dopo il caricamento guardare in Studio la colonna "Restrizioni" PRIMA dell'uscita e sostituire le scene segnalate.
+- **SEO del modello**: titolo con sfida + parola chiave + numero ("Riesci a superare questo quiz di Natale? | 65 domande"); prime righe con la sfida e l'elenco
+  dei giochi; circa 20 tag tutti sul tema (quiz di Natale, indovina il film di Natale, quiz di Natale per famiglie...); 3 hashtag; capitoli "Quiz di Natale parte 1...".
+- Il nostro quiz di Natale con le voci dei film (02/12) ha fatto 235 visualizzazioni: le scene da sole non bastano, contano semplicità, varietà, titolo e copertina.
+
 ## Contenuto
 - Formato YouTube di riferimento: 10–15 minuti, ~50 domande, 3 livelli di difficoltà
   crescente, capitoli in descrizione (vedi `ANALISI-RIFERIMENTI.md`).
