@@ -55,7 +55,7 @@ def quiz_simili(quiz, tema, quanti=2):
     """Ultimi video lunghi pubblicati (stesso tema se indicato), esclusi gli short e questo quiz."""
     if not os.path.exists(REGISTRO): return []
     reg = [v for v in json.load(open(REGISTRO, encoding="utf-8"))
-           if "short" not in v["quiz"] and v.get("uscita") not in ("private", "unlisted") and v.get("titolo") not in (quiz.get("titolo"), quiz.get("youtube", {}).get("titolo"))]
+           if "short" not in v["quiz"] and v.get("uscita") not in ("private", "unlisted") and v.get("stato") != "non in elenco" and v.get("titolo") not in (quiz.get("titolo"), quiz.get("youtube", {}).get("titolo"))]
     if tema: reg = [v for v in reg if v.get("tema", tema) == tema] or reg
     return [(v["titolo"], v["url"]) for v in reg[-quanti:][::-1]]
 
