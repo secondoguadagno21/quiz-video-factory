@@ -60,7 +60,14 @@ Non due video di fila con lo stesso gioco. In un quiz lungo, un minigioco divers
 - Deve **mostrare il gioco**: una domanda vera con la sua foto e le risposte, massimo 4-5 parole di titolo. Niente faccine che coprono le risposte.
 - Nel modello B: `"miniatura": {"domanda": 1, "foto_b": "assets/bonus/<quiz>/d02d.jpg"}`. Faccine a tema: `faccia_a`, `faccia_b`, `faccia_c`, `emoji_a`, `emoji_c`.
 
-## 6. Musica, diritti, controlli
+## 6. Primo commento del canale: sempre (David, 16/12/2026)
+- Sotto **ogni quiz lungo**, italiano e inglese, un commento nostro con: una domanda facile e divertente legata al video + **invito a iscriversi** col nome intero del canale.
+  Corto, diverso ogni volta, mai lo stesso testo copiato.
+- Italiano: campo `youtube.commento_fisso` nel quiz. Panda: sezione `COMMENT` in `TITOLO-DESCRIZIONE-TAG.txt`. Se mancano parte un testo semplice di riserva.
+- I video programmati non accettano commenti prima dell'uscita: li pubblica dopo `python commento_canale.py` (entrambi i canali, una volta sola; `--prova` per vedere).
+- Fissarlo in alto si può solo a mano in YouTube: ricordarlo a David.
+
+## 7. Musica, diritti, controlli
 - Musica solo da `00 MUSICA`, brani variati, citazione in descrizione se il Word la chiede.
 - Mai copiare video, montaggi o domande di altri canali: si copia solo l'idea.
 - Fatti verificati, niente domande ambigue. Volume -14 LUFS, picco sotto 0. Guardare un fotogramma di ogni domanda e di ogni risposta.

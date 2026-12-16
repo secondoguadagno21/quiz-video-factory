@@ -8,7 +8,7 @@ Per ogni domanda, facoltativi: "foto_domanda" (si vede mentre si gioca: non deve
 "| 2" in fondo a wiki e pexels prende il secondo risultato.
 Per vedere le alternative: python cerca_foto.py --prova "wiki | Totò" -> out/prova-foto.jpg, numerate.
 Uso: python cerca_foto.py quiz/x.json   -> assets/bonus/<quiz>/, campi img_a/img_b e crediti nel quiz, provino da guardare SEMPRE."""
-import io, json, os, re, sys, types
+import html, io, json, os, re, sys, types
 from PIL import Image, ImageDraw, ImageOps
 ROOT = os.path.dirname(os.path.abspath(__file__))
 # le ricerche sono quelle del canale notizie: si caricano solo le funzioni, senza far partire quel programma
@@ -39,7 +39,7 @@ def wiki(q):
     for p in pagine:
         i = p["imageinfo"][0]; m = i["extmetadata"]; lic = m.get("LicenseShortName", {}).get("value", "")
         if p["title"] in visti or min(i["width"], i["height"]) < 400 or not lic.lower().startswith(cm.LICENZE_OK) or VIA.search(p["title"]): continue
-        visti.add(p["title"]); aut = re.sub("<[^>]+>", "", m.get("Artist", {}).get("value", "")).strip().split("\n")[0][:60] or "autore non indicato"
+        visti.add(p["title"]); aut = html.unescape(re.sub("<[^>]+>", "", m.get("Artist", {}).get("value", ""))).strip().split("\n")[0][:60] or "autore non indicato"
         out.append((i["thumburl"], f"{aut} / Wikimedia Commons ({lic}, modificata)", i["descriptionurl"], "jpg"))
     return out
 

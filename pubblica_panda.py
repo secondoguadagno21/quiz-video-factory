@@ -76,6 +76,15 @@ def testi(cartella):
     return dict(title=titolo, description=desc, tags=tag, categoryId="24", defaultLanguage="en", defaultAudioLanguage="en")
 
 
+def commento_di(cartella):
+    """Sezione COMMENT del file dei testi; se manca, un invito semplice. Il nome del canale sempre intero."""
+    s = open(os.path.join(cartella, "TITOLO-DESCRIZIONE-TAG.txt"), encoding="utf-8-sig").read()
+    for pezzo in re.split(r"(?m)^={6,}\s*\n", s):
+        nome, _, corpo = pezzo.partition("\n")
+        if nome.split("(")[0].strip().upper() == "COMMENT" and corpo.strip(): return corpo.strip()
+    return "How many did you get right? Be honest! 🐼👇\n\n🔔 Subscribe to Ultimate Panda Quiz so you don't miss the next challenge!"
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("cartella", nargs="?")
@@ -99,13 +108,15 @@ def main():
     if a.programma: stato["publishAt"] = P.ora_utc(a.programma)
     print(f"CANALE  Ultimate Panda Quiz\nTITOLO  {meta['title']}\nUSCITA  {a.programma or stato['privacyStatus']}\n"
           f"VIDEO   {os.path.getsize(video)/1e6:.0f} MB\n\n{meta['description']}\n\nTAG  {', '.join(meta['tags'])}")
+    commento = commento_di(cart)
+    print(f"\nPRIMO COMMENTO (parte dopo l'uscita, con commento_canale.py)\n{commento}")
     if a.prova: return print("\n--prova: niente caricato.")
     prima = P.gia_pubblicato(nome)
     if prima and not a.forza: sys.exit(f"Gia' caricato il {prima['quando']}: {prima['url']}")
     token, _ = token_panda()
     v = P.carica(video, meta, stato, token); url = f"https://youtu.be/{v['id']}"
     print("CARICATO:", url)
-    P.registra(dict(quiz=nome, id=v["id"], url=url, titolo=meta["title"],
+    P.registra(dict(quiz=nome, id=v["id"], url=url, titolo=meta["title"], commento=commento,
                     uscita=stato.get("publishAt") or stato["privacyStatus"], quando=datetime.date.today().isoformat()))
     if P.miniatura(v["id"], img, token): print("  miniatura caricata")
 

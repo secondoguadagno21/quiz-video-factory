@@ -257,6 +257,9 @@ def main(argv=None):
     print(f"TITOLO   {meta['title']}\nUSCITA   {uscita}\nVIDEO    {video} "
           f"({os.path.getsize(video)/1e6:.0f} MB)\nMINIATURA {img if os.path.exists(img) else '(nessuna)'}"
           f"\n\n{meta['description']}\n\nTAG      {', '.join(meta['tags'])}\n")
+    import commento_canale
+    commento = None if "short" in base else commento_canale.italiano(quiz, brand)
+    if commento: print(f"PRIMO COMMENTO (parte dopo l'uscita, con commento_canale.py)\n{commento}\n")
     if a.prova: print("--prova: niente caricato."); return
 
     prima = gia_pubblicato(a.quiz)
@@ -276,6 +279,7 @@ def main(argv=None):
     pl = playlist_del_tema(brand, tema)
     if pl and in_playlist(vid, pl[0][1], token): print(f"  aggiunto alla playlist {pl[0][0]}")
     registra(dict(quiz=os.path.basename(a.quiz), id=vid, url=url, titolo=meta["title"], tema=tema,
+                  **({"commento": commento} if commento else {}),
                   uscita=status.get("publishAt") or status["privacyStatus"],
                   quando=datetime.date.today().isoformat()))
     return url
