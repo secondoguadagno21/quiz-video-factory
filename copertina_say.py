@@ -10,11 +10,12 @@ posa(im, faccia("stupita", 720), 250, 480, 1, 6); posa(im, testo("SAY THE WORD",
 posa(im, testo("ON BEAT!", "B", w=690), 1010, 375); posa(im, pillola("10 LEVELS", 430, 130, R, B), 1640, 375, 1, -4)
 for c, w in enumerate(("eye", "saw", "bear", "poop")): posa(im, s.casella(w, "si" if c == 3 else "no"), 270+c*460, 725, 1.22, (4, -3, 3, -5)[c])
 posa(im, pillola("WHAT DOES IT SAY?!", 900, 120, B, NAVY), 960, 1000); salva(im, "copertina-A.jpg")
-# B: la sfida 6-7
+# B: solo 6 e 7 giganti col panda in mezzo (David, 16/12/2026: e' la battuta finale del livello 10)
 im = s.raggiera(len(s.COL)-1).crop((190, 610, 2110, 1690)).convert("RGBA")
-posa(im, faccia("risata", 760), 330, 480, 1, 5); posa(im, testo("SAY IT", "B", w=600), 1260, 140); posa(im, testo("ON BEAT!", "G", w=1080), 1260, 375)
-for c, w in enumerate(("six", "seven", "eight", "nine")): posa(im, s.casella(w, "si" if c == 1 else "no"), 270+c*460, 735, 1.22, (-5, 4, -3, 5)[c])
-posa(im, pillola("LEVEL 10 = IMPOSSIBLE", 900, 118, B, NAVY), 960, 1003); salva(im, "copertina-B.jpg")
+def gigante(c, col, alto):
+    n = testo(c, col, w=600); return n.resize((int(n.width*alto/n.height), alto), s.Image.LANCZOS)
+posa(im, faccia("risata", 1120), 960, 720, 1, 0); posa(im, gigante("6", "G", 960), 390, 540, 1, 7); posa(im, gigante("7", "B", 960), 1530, 540, 1, -7)
+salva(im, "copertina-B.jpg")
 cap = "\n".join(s.capitoli())
 open(os.path.join(dest, "TITOLO-DESCRIZIONE-TAG.txt"), "w", encoding="utf-8").write(f"""TITLE
 Say The Word On Beat, But It Makes A SILLY Sentence! 🐼 10 Levels
