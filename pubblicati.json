@@ -220,5 +220,14 @@
     "tema": null,
     "uscita": "2026-12-20T12:00:00Z",
     "quando": "2026-12-13"
+  },
+  {
+    "quiz": "indovina-canzone-sanremo.json",
+    "id": "iX5hBjwjtac",
+    "url": "https://youtu.be/iX5hBjwjtac",
+    "titolo": "INDOVINA LA CANZONE 🎤 50 domande su Sanremo: solo i veri esperti le sanno tutte!",
+    "tema": "cultura",
+    "uscita": "2026-12-17T17:00:00Z",
+    "quando": "2026-12-16"
   }
 ]
