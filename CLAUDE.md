@@ -122,7 +122,7 @@ Valgono per OGNI video e OGNI sessione. Non si derogano senza un ordine esplicit
   concorrenti (`notizie-video-factory/scripts/concorrenti.py`, 10/12/2026): i video andati meglio escono
   di sabato e giovedì, verso le 16-18, e durano 10-15 minuti.
 - **Rinforzo di Natale 2026 (ordine di Secondo, 16/12/2026)**: il calendario normale resta, in più un quiz al giorno il 24, 25 e 26/12.
-  Giovedì 24 ore 16:00 (uscita extra): cartoni animati di ieri e di oggi, da giocare nonni, genitori e figli. Venerdì 25 ore 18:00: cucina e
+  Giovedì 24 ore 16:00 (uscita extra): quiz di Natale con le scene dei film (`quiz/natale-scene-film.json`, già montato; i cartoni animati restano un'idea per dopo). Venerdì 25 ore 18:00: cucina e
   dolci italiani. Sabato 26 ore 16:00: TV e spettacolo italiani dagli anni '60 ai '90. Si preparano in anticipo il 19, 21 e 23/12.
   Sono quiz per tutta la famiglia, NON "per bambini": l'impostazione YouTube resta "non per bambini". Il piano della settimana riporta questi temi.
 - **Regola della costanza (Secondo, 16/12/2026)**: conta pubblicare con regolarità, non il tema o l'orario esatto. Tema e orario li
@@ -192,6 +192,8 @@ Da sfruttare per i temi in tendenza (Natale, film, TV, cartoni). Modello: Fun Qu
 - **Diritti**: nessuno di quei siti dà il permesso di riuso, e il fatto che altri usino le scene non le rende libere. Possibili reclami (guadagni al
   proprietario), blocchi o rimozioni. Quindi: scene più corte possibile, sempre dentro la nostra grafica, mai canzoni, al massimo metà delle domande con
   scene; dopo il caricamento guardare in Studio la colonna "Restrizioni" PRIMA dell'uscita e sostituire le scene segnalate.
+- **Programma**: `python quiz_misto.py quiz/x.json uscita.mp4` (esempio `quiz/natale-scene-film.json`; `--foto 3:2,3:r1.5` per i fotogrammi di prova), copertine `python copertina_misto.py quiz/x.json`.
+  Controllare ogni scena: marchi, tricolori o sottotitoli stampati sopra, un solo personaggio che parla. Se la foto svela la risposta: `"copri": true`. Scene dei film senza audio.
 - **SEO del modello**: titolo con sfida + parola chiave + numero ("Riesci a superare questo quiz di Natale? | 65 domande"); prime righe con la sfida e l'elenco
   dei giochi; circa 20 tag tutti sul tema (quiz di Natale, indovina il film di Natale, quiz di Natale per famiglie...); 3 hashtag; capitoli "Quiz di Natale parte 1...".
 - Il nostro quiz di Natale con le voci dei film (02/12) ha fatto 235 visualizzazioni: le scene da sole non bastano, contano semplicità, varietà, titolo e copertina.

@@ -1,0 +1,638 @@
+{
+ "titolo": "QUIZ DI NATALE",
+ "tema": "film",
+ "gancio": "Quiz di Natale con le scene dei film! Quaranta domande: le indovini tutte? Via!",
+ "pagella": [
+  "Elfo in prova",
+  "Aiutante di Babbo Natale",
+  "Babbo Natale in persona"
+ ],
+ "punti": [
+  0,
+  10,
+  20,
+  30
+ ],
+ "domande": [
+  {
+   "tipo": "cultura",
+   "q": "Quante renne trainano la slitta, senza contare Rudolph?",
+   "r": "Otto",
+   "nota": "Cometa e Fulmine sono le più famose",
+   "foto": "pexels | reindeer snow",
+   "kira_q": "Quante renne trainano la slitta, senza contare Rudolph?",
+   "kira_r": "Sono otto renne!"
+  },
+  {
+   "tipo": "film",
+   "r": "Frozen",
+   "src": "elsa",
+   "t": 52,
+   "t2": 135,
+   "nota": "È ispirato a una fiaba di Andersen",
+   "kira_q": "Che film è?",
+   "kira_r": "È Frozen!"
+  },
+  {
+   "tipo": "oggetto",
+   "r": "Ghirlanda",
+   "nota": "Si appende alla porta per dare il benvenuto",
+   "foto": "pexels | christmas wreath door",
+   "kira_q": "Come si chiama?",
+   "kira_r": "È una ghirlanda!"
+  },
+  {
+   "tipo": "voce",
+   "r": "Il Grinch",
+   "src": "grinch",
+   "t": 26.3,
+   "t2": 31.9,
+   "film": "Il Grinch",
+   "nota": "Jim Carrey passava ore al trucco",
+   "kira_q": "Chi ha parlato?",
+   "kira_r": "È Il Grinch!"
+  },
+  {
+   "tipo": "cultura",
+   "q": "In che giorno si apre la prima casella del calendario dell'Avvento?",
+   "r": "Il primo dicembre",
+   "nota": "Nato in Germania nell'Ottocento",
+   "foto": "pexels | advent calendar",
+   "kira_q": "In che giorno si apre la prima casella del calendario dell'Avvento?",
+   "kira_r": "Il primo dicembre!"
+  },
+  {
+   "tipo": "oggetto",
+   "r": "Pigna",
+   "nota": "Si chiude quando l'aria è umida",
+   "foto": "pexels | pine cone",
+   "kira_q": "E questo, come si chiama?",
+   "kira_r": "È una pigna!"
+  },
+  {
+   "tipo": "cultura",
+   "q": "Come si chiama il cane del Grinch?",
+   "r": "Max",
+   "nota": "Gli tocca pure fare la renna!",
+   "foto": "pexels | small brown dog christmas",
+   "kira_q": "Come si chiama il cane del Grinch?",
+   "kira_r": "Max!"
+  },
+  {
+   "tipo": "film",
+   "r": "Mamma, ho perso l'aereo",
+   "src": "kevin2",
+   "t": 97,
+   "t2": 149.0,
+   "nota": "Kevin ha solo otto anni",
+   "kira_q": "Riconosci questo film?",
+   "kira_r": "È Mamma, ho perso l'aereo!"
+  },
+  {
+   "tipo": "oggetto",
+   "r": "Palla di neve",
+   "nota": "Nacque a Vienna verso il 1900",
+   "foto": "pexels | snow globe",
+   "kira_q": "Come si chiama?",
+   "kira_r": "È una palla di neve!"
+  },
+  {
+   "tipo": "voce",
+   "r": "Buddy l'elfo",
+   "src": "buddy",
+   "t": 51.05,
+   "t2": 53.4,
+   "film": "Elf",
+   "nota": "È un uomo cresciuto fra gli elfi",
+   "kira_q": "Di chi è questa voce?",
+   "kira_r": "È Buddy l'elfo!",
+   "tv": 47.2
+  },
+  {
+   "tipo": "cultura",
+   "q": "Quante candele ha la corona dell'Avvento?",
+   "r": "Quattro",
+   "nota": "Se ne accende una ogni domenica",
+   "foto": "pexels | advent wreath four candles",
+   "kira_q": "Quante candele ha la corona dell'Avvento?",
+   "kira_r": "Quattro!",
+   "copri": true
+  },
+  {
+   "tipo": "oggetto",
+   "r": "Omino di pan di zenzero",
+   "nota": "Si dice che piacesse a Elisabetta Prima",
+   "foto": "pexels | gingerbread man cookie",
+   "kira_q": "E questo, come si chiama?",
+   "kira_r": "È un omino di pan di zenzero!"
+  },
+  {
+   "tipo": "film",
+   "r": "Il Grinch",
+   "src": "cindy2",
+   "t": 77,
+   "t2": 93,
+   "nota": "Questo è il cartone del 2018",
+   "kira_q": "Che film è?",
+   "kira_r": "È Il Grinch!"
+  },
+  {
+   "tipo": "voce",
+   "r": "Il controllore",
+   "src": "controllore",
+   "t": 184.5,
+   "t2": 189.4,
+   "film": "Polar Express",
+   "nota": "Nell'originale è Tom Hanks",
+   "kira_q": "Chi ha parlato?",
+   "kira_r": "È il controllore!"
+  },
+  {
+   "tipo": "cultura",
+   "q": "Chi porta i regali ai bambini spagnoli il 6 gennaio?",
+   "r": "I Re Magi",
+   "nota": "I bimbi lasciano le scarpe fuori",
+   "foto": "pexels | three wise men nativity",
+   "kira_q": "Chi porta i regali ai bambini spagnoli il 6 gennaio?",
+   "kira_r": "I Re Magi!",
+   "copri": true
+  },
+  {
+   "tipo": "oggetto",
+   "r": "Bastoncino di zucchero",
+   "nota": "Sa quasi sempre di menta",
+   "foto": "pexels | candy cane",
+   "kira_q": "Come si chiama?",
+   "kira_r": "È un bastoncino di zucchero!"
+  },
+  {
+   "tipo": "cultura",
+   "q": "Quante punte ha un fiocco di neve?",
+   "r": "Sei",
+   "nota": "Dipende da come si gela l'acqua",
+   "foto": "pexels | snowflake macro",
+   "kira_q": "Quante punte ha un fiocco di neve?",
+   "kira_r": "Ha sei punte!"
+  },
+  {
+   "tipo": "film",
+   "r": "Nightmare Before Christmas",
+   "src": "jack",
+   "t": 62,
+   "t2": 104,
+   "nota": "È girato con i pupazzi, un fotogramma alla volta",
+   "kira_q": "Riconosci questo film?",
+   "kira_r": "È Nightmare Before Christmas!"
+  },
+  {
+   "tipo": "voce",
+   "r": "Zio Paperone",
+   "src": "ebenezer7",
+   "t": 138.7,
+   "t2": 145.7,
+   "film": "Canto di Natale di Topolino",
+   "nota": "Il film è del 1983",
+   "kira_q": "Di chi è questa voce?",
+   "kira_r": "È Zio Paperone!",
+   "srcv": "ebenezer6",
+   "tv": 152.5
+  },
+  {
+   "tipo": "oggetto",
+   "r": "Slitta",
+   "nota": "Quella di Babbo Natale la tirano le renne",
+   "foto": "pexels | wooden sled snow",
+   "kira_q": "E questo, come si chiama?",
+   "kira_r": "È una slitta!"
+  },
+  {
+   "tipo": "cultura",
+   "q": "Chi canta \"Last Christmas\"?",
+   "r": "Gli Wham!",
+   "nota": "Uscì nel 1984, la voce è di George Michael",
+   "foto": "wiki | George Michael",
+   "kira_q": "Chi canta \"Last Christmas\"?",
+   "kira_r": "Gli Wham!!",
+   "copri": true
+  },
+  {
+   "tipo": "oggetto",
+   "r": "Schiaccianoci",
+   "nota": "Ha ispirato il balletto di Čajkovskij",
+   "foto": "pexels | nutcracker soldier",
+   "kira_q": "Come si chiama?",
+   "kira_r": "È uno schiaccianoci!"
+  },
+  {
+   "tipo": "film",
+   "r": "Santa Clause",
+   "src": "scott2",
+   "t": 18,
+   "t2": 84,
+   "nota": "Chi indossa il vestito diventa Babbo Natale",
+   "kira_q": "Che film è?",
+   "kira_r": "È Santa Clause!"
+  },
+  {
+   "tipo": "cultura",
+   "q": "Come si dice Buon Natale in spagnolo?",
+   "r": "Feliz Navidad",
+   "nota": "È anche una canzone di José Feliciano",
+   "foto": "pexels | christmas lights city spain",
+   "kira_q": "Come si dice Buon Natale in spagnolo?",
+   "kira_r": "Feliz Navidad!"
+  },
+  {
+   "tipo": "voce",
+   "r": "Babbo Natale",
+   "src": "babbo_kurt",
+   "t": 150.6,
+   "t2": 154.0,
+   "film": "Qualcuno salvi il Natale",
+   "nota": "L'attore è Kurt Russell",
+   "kira_q": "Chi ha parlato?",
+   "kira_r": "È Babbo Natale!",
+   "tv": 65.7
+  },
+  {
+   "tipo": "oggetto",
+   "r": "Agrifoglio",
+   "nota": "Le bacche rosse non si mangiano: sono tossiche",
+   "foto": "pexels | holly berries",
+   "kira_q": "E questo, come si chiama?",
+   "kira_r": "È l'agrifoglio!"
+  },
+  {
+   "tipo": "cultura",
+   "q": "Cosa mangiano gli spagnoli a mezzanotte di Capodanno?",
+   "r": "Dodici chicchi d'uva",
+   "nota": "Uno per ogni rintocco dell'orologio",
+   "foto": "pexels | green grapes bowl",
+   "kira_q": "Cosa mangiano gli spagnoli a mezzanotte di Capodanno?",
+   "kira_r": "Dodici chicchi d'uva!",
+   "copri": true
+  },
+  {
+   "tipo": "film",
+   "r": "Un Natale esplosivo",
+   "src": "clark",
+   "t": 15,
+   "t2": 71,
+   "nota": "Clark mette 25.000 lucine sulla casa",
+   "kira_q": "Riconosci questo film?",
+   "kira_r": "È Un Natale esplosivo!"
+  },
+  {
+   "tipo": "oggetto",
+   "r": "Torrone",
+   "nota": "Cremona gli dedica una festa ogni anno",
+   "foto": "pexels | nougat almonds",
+   "kira_q": "Come si chiama?",
+   "kira_r": "È il torrone!"
+  },
+  {
+   "tipo": "voce",
+   "r": "Howard",
+   "src": "howard",
+   "t": 142.2,
+   "t2": 147.6,
+   "film": "Una promessa è una promessa",
+   "nota": "È Arnold Schwarzenegger",
+   "kira_q": "Di chi è questa voce?",
+   "kira_r": "È Howard!",
+   "tv": 84.0
+  },
+  {
+   "tipo": "cultura",
+   "q": "Chi recita con Christian De Sica nei cinepanettoni?",
+   "r": "Massimo Boldi",
+   "nota": "Insieme hanno fatto decine di film",
+   "foto": "wiki | Massimo Boldi",
+   "kira_q": "Chi recita con Christian De Sica nei cinepanettoni?",
+   "kira_r": "Massimo Boldi!",
+   "copri": true
+  },
+  {
+   "tipo": "cultura",
+   "q": "In che anno è uscito \"Mamma, ho perso l'aereo\"?",
+   "r": "Nel 1990",
+   "nota": "Macaulay Culkin aveva dieci anni",
+   "foto": "pexels | house christmas lights night snow",
+   "kira_q": "In che anno è uscito \"Mamma, ho perso l'aereo\"?",
+   "kira_r": "Nel 1990!"
+  },
+  {
+   "tipo": "film",
+   "r": "Mamma, ho riperso l'aereo",
+   "src": "harry2",
+   "t": 20,
+   "t2": 67,
+   "nota": "Stavolta Kevin finisce a New York",
+   "kira_q": "Che film è?",
+   "kira_r": "È Mamma, ho riperso l'aereo!"
+  },
+  {
+   "tipo": "voce",
+   "r": "Scott Calvin",
+   "src": "scott",
+   "t": 17.3,
+   "t2": 21.4,
+   "film": "The Santa Clauses",
+   "nota": "L'attore è Tim Allen",
+   "kira_q": "Chi ha parlato?",
+   "kira_r": "È Scott Calvin!",
+   "tv": 18.6
+  },
+  {
+   "tipo": "cultura",
+   "q": "Di quale regione sono tipiche le cartellate?",
+   "r": "Della Puglia",
+   "nota": "Si condiscono con vincotto o miele",
+   "foto": "wiki | Cartellate",
+   "kira_q": "Di quale regione sono tipiche le cartellate?",
+   "kira_r": "Della Puglia!"
+  },
+  {
+   "tipo": "oggetto",
+   "r": "Zampogna",
+   "nota": "La suonano gli zampognari a Natale",
+   "foto": "wiki | Zampogna | 2",
+   "kira_q": "E questo, come si chiama?",
+   "kira_r": "È una zampogna!"
+  },
+  {
+   "tipo": "film",
+   "r": "Uno rosso",
+   "src": "callum",
+   "t": 95,
+   "t2": 7.7,
+   "nota": "Babbo Natale viene rapito",
+   "kira_q": "Riconosci questo film?",
+   "kira_r": "È Uno rosso!"
+  },
+  {
+   "tipo": "voce",
+   "r": "Marley",
+   "src": "scrooge",
+   "t": 117.4,
+   "t2": 123.2,
+   "film": "A Christmas Carol",
+   "nota": "È il fantasma del socio di Scrooge",
+   "kira_q": "Di chi è questa voce?",
+   "kira_r": "È Marley!"
+  },
+  {
+   "tipo": "cultura",
+   "q": "Chi ha diretto \"La vita è meravigliosa\"?",
+   "r": "Frank Capra",
+   "nota": "Era nato in Sicilia",
+   "foto": "wiki | Frank Capra",
+   "kira_q": "Chi ha diretto \"La vita è meravigliosa\"?",
+   "kira_r": "Frank Capra!",
+   "copri": true
+  },
+  {
+   "tipo": "cultura",
+   "q": "Quale santo ha scritto \"Tu scendi dalle stelle\"?",
+   "r": "Sant'Alfonso Maria de' Liguori",
+   "nota": "La compose nel Settecento",
+   "foto": "wiki | Alfonso Maria de' Liguori",
+   "kira_q": "Quale santo ha scritto \"Tu scendi dalle stelle\"?",
+   "kira_r": "Sant'Alfonso Maria de' Liguori!",
+   "copri": true
+  }
+ ],
+ "clip": "../YOUTUBE/01 CANALI ATTIVI/Quiz Divertenti Italia/02 VIDEO/2026-12-02-natale-indovina-la-voce/_tmp/ita/src",
+ "fasce": [
+  [
+   0,
+   16
+  ],
+  [
+   17,
+   32
+  ],
+  [
+   33,
+   40
+  ]
+ ],
+ "musica_gruppo": "NATALE",
+ "meta": "Siamo a metà! Quante ne hai indovinate finora? Scrivilo subito nei commenti, e vediamo se tieni fino all'ultima.",
+ "ritagli": {
+  "elsa": [
+   0,
+   26,
+   854,
+   454
+  ],
+  "kevin2": [
+   0,
+   14,
+   1280,
+   706
+  ],
+  "cindy2": [
+   0,
+   92,
+   1280,
+   628
+  ],
+  "jack": [
+   4,
+   8,
+   640,
+   470
+  ],
+  "scott2": [
+   0,
+   0,
+   640,
+   342
+  ],
+  "clark": [
+   0,
+   0,
+   560,
+   304
+  ],
+  "harry2": [
+   0,
+   12,
+   1280,
+   708
+  ],
+  "callum": [
+   0,
+   92,
+   1280,
+   628
+  ],
+  "grinch": [
+   100,
+   60,
+   1280,
+   600
+  ],
+  "buddy": [
+   0,
+   14,
+   1278,
+   708
+  ],
+  "controllore": [
+   0,
+   0,
+   1280,
+   534
+  ],
+  "ebenezer7": [
+   0,
+   0,
+   1280,
+   714
+  ],
+  "babbo_kurt": [
+   0,
+   22,
+   1280,
+   600
+  ],
+  "howard": [
+   0,
+   60,
+   454,
+   360
+  ],
+  "scott": [
+   0,
+   60,
+   1280,
+   600
+  ],
+  "scrooge": [
+   0,
+   94,
+   1280,
+   626
+  ],
+  "ebenezer6": [
+   46,
+   0,
+   1264,
+   565
+  ]
+ },
+ "tabellone": [
+  [
+   "Il Grinch",
+   "assets/bonus/natale-scene-film/t_grinch.png",
+   0.5
+  ],
+  [
+   "Kevin",
+   "assets/bonus/natale-scene-film/t_kevin2.png",
+   0.5
+  ],
+  [
+   "Zio Paperone",
+   "assets/bonus/natale-scene-film/t_ebenezer6.png",
+   0.5
+  ],
+  [
+   "Olaf",
+   "../YOUTUBE/01 CANALI ATTIVI/Quiz Divertenti Italia/02 VIDEO/2026-12-02-natale-indovina-la-voce/clip/olaf.png",
+   0.4
+  ],
+  [
+   "Buddy l'elfo",
+   "assets/bonus/natale-scene-film/t_buddy.png",
+   0.5
+  ],
+  [
+   "Rudolph",
+   "../YOUTUBE/01 CANALI ATTIVI/Quiz Divertenti Italia/02 VIDEO/2026-12-02-natale-indovina-la-voce/clip/rudolph.png",
+   0.4
+  ],
+  [
+   "Howard",
+   "assets/bonus/natale-scene-film/t_howard.png",
+   0.5
+  ],
+  [
+   "Elsa",
+   "../YOUTUBE/01 CANALI ATTIVI/Quiz Divertenti Italia/02 VIDEO/2026-12-02-natale-indovina-la-voce/clip/elsa.png",
+   0.5
+  ],
+  [
+   "Babbo Natale",
+   "assets/bonus/natale-scene-film/t_babbo_kurt.png",
+   0.5
+  ],
+  [
+   "Marley",
+   "assets/bonus/natale-scene-film/t_scrooge.png",
+   0.5
+  ],
+  [
+   "Scott Calvin",
+   "../YOUTUBE/01 CANALI ATTIVI/Quiz Divertenti Italia/02 VIDEO/2026-12-02-natale-indovina-la-voce/clip/scott.png",
+   0.45
+  ],
+  [
+   "Cindy Lou",
+   "assets/bonus/natale-scene-film/t_cindy.png",
+   0.5
+  ],
+  [
+   "Clark",
+   "assets/bonus/natale-scene-film/t_clark.png",
+   0.5
+  ],
+  [
+   "Il controllore",
+   "../YOUTUBE/01 CANALI ATTIVI/Quiz Divertenti Italia/02 VIDEO/2026-12-02-natale-indovina-la-voce/clip/controllore.png",
+   0.33
+  ]
+ ],
+ "copertine": {
+  "titolo": "QUIZ DI NATALE",
+  "sfida": "INDOVINA IL FILM!",
+  "scena": "assets/bonus/natale-scene-film/c_kevin.png",
+  "volti": [
+   "assets/bonus/natale-scene-film/c_grinch.png",
+   "assets/bonus/natale-scene-film/c_kevin.png",
+   "assets/bonus/natale-scene-film/c_elsa.png",
+   "assets/bonus/natale-scene-film/c_buddy.png",
+   "assets/bonus/natale-scene-film/c_jack.png",
+   "assets/bonus/natale-scene-film/c_kurt.png"
+  ]
+ },
+ "youtube": {
+  "titolo": "QUIZ DI NATALE con le SCENE DEI FILM 🎄 40 Domande: Solo i Veri Esperti le Indovinano Tutte!",
+  "tema": "film",
+  "descrizione": "Riesci a superare questo quiz di Natale? 🎄 40 domande per tutta la famiglia: indovina il film di Natale dalla scena, riconosci il personaggio dalla voce, scopri come si chiamano gli oggetti delle feste e rispondi alle domande di cultura generale sul Natale.\nTieni il conto dei punti: alla fine scopri se sei un elfo in prova o Babbo Natale in persona!",
+  "commento_cta": "Quante ne hai indovinate su 40? E qual è il film di Natale che rivedi ogni anno? 🎅",
+  "commento_fisso": "🎬 Qual è il film di Natale che a casa tua non può mancare?\n\nScrivilo qui sotto con il tuo punteggio su 40 👇\n\n🔔 Iscriviti a Quiz Divertenti Italia per i prossimi quiz: https://bit.ly/quizdivertentiita",
+  "tag": [
+   "quiz di natale",
+   "indovina il film di natale",
+   "quiz natale",
+   "film di natale",
+   "indovina il film dalla scena",
+   "indovina il personaggio dalla voce",
+   "quiz di natale per famiglie",
+   "domande sul natale",
+   "quiz film",
+   "quiz natalizio",
+   "cultura generale natale",
+   "personaggi dei film di natale",
+   "quiz per tutta la famiglia",
+   "quiz con domande e risposte",
+   "quiz italiano",
+   "quiz divertenti italia"
+  ],
+  "categoria": 24,
+  "crediti_foto": "Foto: Aleksandr Unikovskiy / Pexels; Matthew Jesús / Pexels; Nati / Pexels; Sergej  ***** / Pexels; Kally Dru / Pexels; Akshay  Nayak / Pexels; Ralf Ruppert / Pexels; Jill Wellington / Pexels; Jonathan Meyer / Pexels; Kristin Morgan / Pexels; Lorenzo Manera / Pexels; University of Houston Digital Library / Wikimedia Commons (Public domain, modificata); Nikolina / Pexels; Alex Hoces / Pexels; Freek Wolsink / Pexels; Jahra Tasfia Reza / Pexels; Vladimir  Gladkov / Pexels; Boldi Massimo 230745 / Wikimedia Commons (CC BY-SA 4.0, modificata); János Csatlós / Pexels; 92bari / Wikimedia Commons (CC BY-SA 3.0, modificata); Jürgen Liepe / Wikimedia Commons (CC BY-SA 4.0, modificata); Columbia Pictures / Wikimedia Commons (Public domain, modificata); Unknown authorUnknown author / Wikimedia Commons (CC BY-SA 3.0, modificata)"
+ }
+}
