@@ -222,7 +222,7 @@ def audio(L, TOT, dest):
     e = np.sqrt(np.convolve((voci[::k]**2).mean(1), np.ones(9)/9, "same")); du = np.interp(np.arange(N), np.arange(len(e))*k, np.where(e > .012, .5, 1)).astype(np.float32)
     x = voci+sfx+mus*(muto*du)[:, None]; w = os.path.join(TMP, "mix.wav")
     with wave.open(w, "wb") as f: f.setnchannels(2); f.setsampwidth(2); f.setframerate(SR); f.writeframes((np.clip(x[:int(TOT*SR)]*.8, -1, 1)*32767).astype(np.int16).tobytes())
-    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", w, "-af", "loudnorm=I=-14:TP=-1.5:LRA=9", "-ar", str(SR), dest], check=True); return usati, cit
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", w, "-af", "loudnorm=I=-14:TP=-2:LRA=9,alimiter=limit=0.7:level=disabled", "-ar", str(SR), dest], check=True); return usati, cit
 
 def monta(l):
     out = os.path.join(TMP, f"p{l['j']:03d}.mp4"); n = round(l["dur"]*FPS); x264 = ["-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-pix_fmt", "yuv420p", "-video_track_timescale", "30000"]
