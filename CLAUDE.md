@@ -4,7 +4,8 @@ Valgono per OGNI video e OGNI sessione. Non si derogano senza un ordine esplicit
 
 ## Prima di tutto: regole comuni ai due canali quiz
 - **Leggi `REGOLE-COMUNI-QUIZ.md` prima di ogni quiz**, italiano o di Ultimate Panda Quiz: immagini, giochi, scene, copertine e controlli validi per entrambi
-  (decisione di Secondo, 16/12/2026). **Mai più quiz di solo testo**: `foto_domanda` e `foto_risposta` nelle domande.
+  (decisione di Secondo, 16/12/2026). **Immagini quasi sempre** (`foto_domanda`, `foto_risposta`);
+  solo testo nei quiz di parole (grammatica, parola difficile), che rendono bene così.
 
 ## Lingua
 - Rispondi sempre in **italiano** (spagnolo solo per contenuti destinati al team spagnolo).

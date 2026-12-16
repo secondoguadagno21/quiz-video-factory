@@ -16,9 +16,17 @@ Tecnica nuova che funziona su un canale: si scrive qui e si prova anche sull'alt
 
 Uguali: font QuizTondo, logo 3D, card bianche col bordo blu scuro, voce femminile squillante, stessa struttura.
 
-## 1. Immagini: mai più quiz di solo testo (David, 16/12/2026)
-- **Ogni quiz nuovo ha le foto.** Obiettivo su 50 domande: circa 10-15 domande con la foto da guardare mentre si gioca, e la foto nella risposta
-  ogni volta che c'è qualcosa da mostrare (persona, città, cibo, animale, oggetto). Le altre restano a testo: serve varietà, non tutto uguale.
+## 1. Immagini: quasi sempre, il solo testo è l'eccezione (David, 16/12/2026)
+Prima di scrivere un quiz si decide in quale dei tre casi rientra:
+
+| Tipo di quiz | Immagini | Esempio di David |
+|---|---|---|
+| **Parole**: grammatica, "indovina la parola difficile", significati, ortografia | **Solo testo**: la parola è il gioco. Nicchia che a David ha reso bene: continuare a farla | "Indovina la parola difficile" |
+| **Conoscenza**: geografia, storia, cibo, cultura generale, feste | **Foto nella risposta**, e in alcune domande anche durante il gioco | "Qual è il capoluogo della Toscana?" -> Firenze, con una veduta della città |
+| **Riconoscimento**: monumenti, animali, bandiere, loghi, personaggi | **Foto nella domanda**: l'immagine è il gioco. Nella risposta il nome e una curiosità | "Indovina il monumento": si vede il monumento, si sceglie il nome |
+
+- Fuori dai quiz di parole, il solo testo resta per poche domande: quando non c'è niente da mostrare, o manca una foto adatta e libera. Meglio nessuna foto che una sbagliata.
+- Nei quiz di conoscenza da 50 domande, indicativamente 10-15 foto nelle domande e una in ogni risposta che ha qualcosa da mostrare.
 - **Nella risposta**: il volto, il luogo o la cosa di cui si parla. Esempio di David: "Chi ha scritto Jingle Bells?" -> foto di James Pierpont col nome.
 - **Nella domanda**: la foto aiuta o incuriosisce, ma **non deve svelare la risposta** (attenzione a scritte, insegne e bandiere).
 - Nel quiz, per ogni domanda: `"foto_domanda"` e `"foto_risposta"`, stesse forme dei bonus: `"wiki | Charles Dickens"`, `"pexels | poinsettia"`,
