@@ -113,6 +113,10 @@ Valgono per OGNI video e OGNI sessione. Non si derogano senza un ordine esplicit
   16/12/2026; prima erano 3: lunedì, giovedì, sabato). Orari e durata dall'analisi dei
   concorrenti (`notizie-video-factory/scripts/concorrenti.py`, 10/12/2026): i video andati meglio escono
   di sabato e giovedì, verso le 16-18, e durano 10-15 minuti.
+- **Rinforzo di Natale 2026 (ordine di Secondo, 16/12/2026)**: il calendario normale resta, in più un quiz al giorno il 24, 25 e 26/12.
+  Giovedì 24 ore 16:00 (uscita extra): cartoni animati di ieri e di oggi, da giocare nonni, genitori e figli. Venerdì 25 ore 18:00: cucina e
+  dolci italiani. Sabato 26 ore 16:00: TV e spettacolo italiani dagli anni '60 ai '90. Si preparano in anticipo il 19, 21 e 23/12.
+  Sono quiz per tutta la famiglia, NON "per bambini": l'impostazione YouTube resta "non per bambini". Il piano della settimana riporta questi temi.
 - **Regola della costanza (Secondo, 16/12/2026)**: conta pubblicare con regolarità, non il tema o l'orario esatto. Tema e orario li
   sceglie Claude senza chiedere; mai saltare un'uscita. Obiettivo: aumentare un po' alla volta fino a **1 quiz al giorno**. L'ok sul video
   finito resta obbligatorio. Prima di preparare un quiz guardare in `pubblicati.json` (`uscita`) e in DA CONTROLLARE se il posto di
