@@ -254,4 +254,6 @@ Valgono per OGNI video e OGNI sessione. Non si derogano senza un ordine esplicit
   copertine `copertina_panda.py`; testi `testi_panda.py`. Curiosità detta a voce in OGNI risposta. **Caricamento**: `python pubblica_panda.py "<cartella>" --programma "AAAA-MM-GG HH:MM"` (chiave separata `YT_PANDA_REFRESH_TOKEN` nel `.env`; si ferma se il canale non è Panda). Solo dopo l'ok di Secondo. Mai `pubblica.py` per Panda.
 - **Say the Word on Beat** (`say_the_word.py`): 4 parole per livello, 5 giri; le 4 parole in fila, dette ad alta voce, formano una **frase buffa**
   svelata alla fine in inglese corretto (cat-eight-hot-dog = "The cat ate a hot dog!"). Musica creata dal programma, mai basi di altri.
+- **Famiglia di canali (Secondo, 16/12/2026)**: Panda e Quiz Italia hanno stesso stile e font; cambiano solo i colori (Panda azzurro e rosso).
+- **Giochi a immagini** (`gioco_immagini.py`, battute con `registra_battute.py`): intruso, ombra, pezzo mancante, oggetto nascosto, scelta fra 2 foto. L'immagine è il gioco: niente versioni a solo testo.
 - Cause della sospensione, idee recuperabili e cosa fare alla risposta di YouTube: `YOUTUBE\01 CANALI ATTIVI\Ultimate Panda Quiz\PIANO DI RIENTRO - leggere prima.md`.

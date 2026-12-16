@@ -1,0 +1,10 @@
+{"titolo": ["FIND THE ODD", "ONE OUT!"], "sottotitolo": "CHRISTMAS EDITION", "voce_titolo": "Can you find the odd one out? Christmas edition! Let's go!",
+ "voce_fine": "How many did you find? Tell us in the comments!", "voci": "assets/brand-panda/voce-natale",
+ "livelli": [
+  {"tipo": "intruso", "testo": ["FIND THE ODD", "SANTA"], "base": "1f385", "diverso": "1f936", "col": 10, "righe": 4, "posto": 27, "diff": "EASY", "voce": "One of these is not Santa!", "svela": "It's Mrs. Claus! Caught you!", "risposta": "MRS. CLAUS!"},
+  {"tipo": "ombra", "testo": ["WHOSE", "SHADOW?"], "foto": "pexels | reindeer portrait snow | 12", "diff": "EASY", "voce": "Whose shadow is this?", "svela": "A reindeer! Girl reindeer have antlers too!", "risposta": "REINDEER!"},
+  {"tipo": "manca", "testo": ["FIND THE", "MISSING PIECE"], "foto": "pexels | christmas living room fireplace tree | 8", "buco": [0.13, 0.34], "giusta": 2, "diff": "MEDIUM", "voce": "Which piece is missing?", "svela": "It's C! A perfect fit!", "risposta": "IT'S C!"},
+  {"tipo": "intruso", "testo": ["FIND THE ODD", "SNOWMAN"], "base": "2603", "diverso": "26c4", "carta": [70, 130, 215], "col": 12, "righe": 4, "posto": 20, "diff": "MEDIUM", "voce": "Which snowman is different?", "svela": "Look! No snowflakes on this one!", "risposta": "NO SNOW!"},
+  {"tipo": "nascosto", "testo": ["FIND THE", "HIDDEN CAT"], "cosa": "1f431", "intorno": ["1f384", "1f381", "1f9e4", "1f514", "1f36c", "1f36a", "1f9e3", "1f31f", "1f98a", "2744"], "diff": "HARD", "voce": "A cat is hiding in here. Find it!", "svela": "There you are, kitty!", "risposta": "MEOW!"},
+  {"tipo": "scegli", "testo": ["WOULD YOU", "RATHER?"], "a": ["GINGERBREAD HOUSE", "pexels | gingerbread house | 3"], "b": ["SNOW IGLOO", "pexels | snow igloo | 6"], "panda": "a", "diff": "BONUS", "voce": "Would you rather live in a gingerbread house, or a snow igloo?", "svela": "I would eat my house! Yum!", "risposta": "PANDA PICKS THIS!"}
+ ]}
