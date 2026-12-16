@@ -109,13 +109,17 @@ Valgono per OGNI video e OGNI sessione. Non si derogano senza un ordine esplicit
 - Consegna: stereo 44,1 kHz, −14 LUFS.
 
 ## Calendario e approvazione (decisi da Secondo il 10/12/2026)
-- **3 quiz lunghi a settimana: lunedì 18:00, giovedì 18:00, sabato 16:00.** Scelti dall'analisi dei
+- **Dal 21/12/2026 4 quiz lunghi a settimana: lunedì 18:00, mercoledì 18:00, venerdì 18:00, sabato 16:00** (deciso da Secondo il
+  16/12/2026; prima erano 3: lunedì, giovedì, sabato). Orari e durata dall'analisi dei
   concorrenti (`notizie-video-factory/scripts/concorrenti.py`, 10/12/2026): i video andati meglio escono
   di sabato e giovedì, verso le 16-18, e durano 10-15 minuti.
 - **Regola della costanza (Secondo, 16/12/2026)**: conta pubblicare con regolarità, non il tema o l'orario esatto. Tema e orario li
   sceglie Claude senza chiedere; mai saltare un'uscita. Obiettivo: aumentare un po' alla volta fino a **1 quiz al giorno**. L'ok sul video
-  finito resta obbligatorio. Prima di preparare un quiz guardare in `pubblicati.json` (`uscita`) se il posto è già occupato da un
-  quiz programmato: in quel caso preparare quello per la prima uscita libera.
+  finito resta obbligatorio. Prima di preparare un quiz guardare in `pubblicati.json` (`uscita`) e in DA CONTROLLARE se il posto di
+  domani è già occupato: in quel caso non si prepara niente.
+- **Titoli (Secondo, 16/12/2026)**: usare parole che la gente conosce e cerca davvero + una sfida. Modello: "50 Domande di CULTURA
+  GENERALE 🇮🇹 Solo i VERI ITALIANI Sanno Rispondere a Tutte!". Prima la parola chiave del tema (domande di cultura generale, quiz...),
+  poi la sfida (solo i veri italiani / i veri esperti sanno rispondere). Stesse parole in descrizione e primi tag.
 - Il giorno prima, la preparazione automatica fa tutto fino al video finito e manda a Secondo
   **"Video pronto per essere caricato: controllalo"**. **Niente caricamento senza il suo ok.** Se chiede
   correzioni si corregge e si rimanda; con l'ok: `python pubblica.py quiz/x.json --programma "AAAA-MM-GG HH:MM"`.
