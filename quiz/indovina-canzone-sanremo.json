@@ -1,0 +1,670 @@
+{
+  "titolo": "INDOVINA LA CANZONE",
+  "sottotitolo": "50 DOMANDE SU SANREMO - 3 LIVELLI",
+  "tema": "musica",
+  "voce": {
+    "hook": "Indovina la canzone di Sanremo! Cinquanta domande: le sai tutte? Via!"
+  },
+  "pagella": [
+    "Canti solo sotto la doccia",
+    "Voce del coro",
+    "Re del Festival"
+  ],
+  "bonus": [
+    {
+      "a": "Al Bano",
+      "b": "Toto Cutugno",
+      "foto_a": "wiki | Al Bano",
+      "foto_b": "wiki | Toto Cutugno",
+      "img_a": "assets/bonus/indovina-canzone-sanremo/1a.jpg",
+      "img_b": "assets/bonus/indovina-canzone-sanremo/1b.jpg"
+    },
+    {
+      "a": "Vasco Rossi",
+      "b": "Ramazzotti",
+      "foto_a": "wiki | Vasco Rossi",
+      "foto_b": "wiki | Eros Ramazzotti",
+      "img_a": "assets/bonus/indovina-canzone-sanremo/2a.jpg",
+      "img_b": "assets/bonus/indovina-canzone-sanremo/2b.jpg"
+    },
+    {
+      "a": "Pippo Baudo",
+      "b": "Mike Bongiorno",
+      "foto_a": "wiki | Pippo Baudo",
+      "foto_b": "wiki | Mike Bongiorno | 6",
+      "img_a": "assets/bonus/indovina-canzone-sanremo/3a.jpg",
+      "img_b": "assets/bonus/indovina-canzone-sanremo/3b.jpg"
+    },
+    {
+      "a": "Modugno",
+      "b": "Claudio Villa",
+      "foto_a": "wiki | Domenico Modugno",
+      "foto_b": "wiki | Claudio Villa",
+      "img_a": "assets/bonus/indovina-canzone-sanremo/4a.jpg",
+      "img_b": "assets/bonus/indovina-canzone-sanremo/4b.jpg"
+    }
+  ],
+  "capitoli": [
+    [
+      0,
+      "Livello 1 - Facile"
+    ],
+    [
+      17,
+      "Livello 2 - Medio"
+    ],
+    [
+      34,
+      "Livello 3 - Difficile"
+    ]
+  ],
+  "finale": {
+    "titolo": "RE DEL FESTIVAL?",
+    "sotto": "SCRIVI IL TUO PUNTEGGIO NEI COMMENTI!"
+  },
+  "youtube": {
+    "titolo": "INDOVINA LA CANZONE 🎤 50 domande su Sanremo: solo i veri esperti le sanno tutte!",
+    "tema": "cultura",
+    "descrizione": "Indovina la canzone di Sanremo! 🎤 50 domande sul Festival, da Nilla Pizzi e Modugno fino ai Måneskin: cantanti, vincitori e canzoni che hanno fatto la storia della musica italiana.\n3 livelli, dal facile al difficile, e 5 secondi per ogni risposta: l'ultima domanda è la più difficile!",
+    "commento_cta": "Quante ne hai indovinate su 50? E qual è la tua canzone di Sanremo preferita di sempre? 🎶",
+    "tag": [
+      "indovina la canzone",
+      "quiz sanremo",
+      "festival di sanremo",
+      "quiz musica italiana",
+      "50 domande",
+      "canzoni di sanremo",
+      "vincitori sanremo",
+      "quiz canzoni italiane",
+      "quiz musicale anni 60 70 80",
+      "quiz per anziani",
+      "quiz italiano",
+      "allena la mente",
+      "quiz divertenti italia"
+    ],
+    "categoria": 24,
+    "miniatura": {
+      "riga1": "CANZONI DI",
+      "riga2": "SANREMO!",
+      "badge": "50 DOMANDE",
+      "righe_c": [
+        "INDOVINA",
+        "LA CANZONE",
+        "QUIZ",
+        "SANREMO"
+      ],
+      "sfida_b": "INDOVINA LA CANZONE DI SANREMO!",
+      "domanda": 20,
+      "espressione": "canta"
+    },
+    "crediti_foto": "Foto: Ja Fryta / Wikimedia Commons (CC BY-SA 2.0, modificata); Michaël Bemelmans / Wikimedia Commons (CC BY-SA 4.0, modificata); Iaconianni family / Wikimedia Commons (CC BY-SA 3.0, modificata); Nuță Lucian from Cluj-Napoca, Romania / Wikimedia Commons (CC BY 2.0, modificata); Franco Ferrajuolo / Wikimedia Commons (CC BY-SA 4.0, modificata); Unknown authorUnknown author / Wikimedia Commons (Public domain, modificata); Sconosciuto / Wikimedia Commons (Public domain, modificata); SconosciutoUnknown author / Wikimedia Commons (Public domain, modificata)"
+  },
+  "domande": [
+    {
+      "q": "Con quale altro titolo è famosa \"Nel blu dipinto di blu\"?",
+      "opzioni": [
+        "Azzurro",
+        "Vola colomba",
+        "Volare",
+        "Il cielo in una stanza"
+      ],
+      "giusta": 2,
+      "spiegazione": "Modugno vinse il Festival del 1958",
+      "voce_risposta": "Risposta C: Volare! Modugno ci vinse il Festival del 1958!"
+    },
+    {
+      "q": "In quale regione si trova Sanremo?",
+      "opzioni": [
+        "Liguria",
+        "Toscana",
+        "Piemonte",
+        "Sardegna"
+      ],
+      "giusta": 0,
+      "spiegazione": "È chiamata anche la Città dei Fiori"
+    },
+    {
+      "q": "Chi canta \"Felicità\" insieme a Romina Power?",
+      "opzioni": [
+        "Pupo",
+        "Toto Cutugno",
+        "Riccardo Fogli",
+        "Al Bano"
+      ],
+      "giusta": 3,
+      "spiegazione": "A Sanremo 1982 arrivò seconda",
+      "voce_risposta": "Risposta D: Al Bano! E pensa che a Sanremo arrivò seconda!"
+    },
+    {
+      "q": "Chi ha portato \"L'italiano\" a Sanremo nel 1983?",
+      "opzioni": [
+        "Franco Califano",
+        "Toto Cutugno",
+        "Lucio Dalla",
+        "Adriano Celentano"
+      ],
+      "giusta": 1,
+      "spiegazione": "Arrivò quinta, ma ha fatto il giro del mondo",
+      "voce_risposta": "Risposta B: Toto Cutugno! Arrivò solo quinta, ma ha fatto il giro del mondo!"
+    },
+    {
+      "q": "In quale teatro si tiene oggi il Festival?",
+      "opzioni": [
+        "La Scala",
+        "Sistina",
+        "Ariston",
+        "Petruzzelli"
+      ],
+      "giusta": 2,
+      "spiegazione": "Ci si tiene dal 1977, tranne nel 1990"
+    },
+    {
+      "q": "Quale gruppo rock ha vinto Sanremo nel 2021?",
+      "opzioni": [
+        "Negramaro",
+        "Måneskin",
+        "Modà",
+        "Subsonica"
+      ],
+      "giusta": 1,
+      "spiegazione": "In danese il nome vuol dire \"chiaro di luna\""
+    },
+    {
+      "q": "Chi ha vinto nel 1986 con \"Adesso tu\"?",
+      "opzioni": [
+        "Eros Ramazzotti",
+        "Luca Carboni",
+        "Zucchero",
+        "Biagio Antonacci"
+      ],
+      "giusta": 0,
+      "spiegazione": "Aveva solo 22 anni"
+    },
+    {
+      "q": "Chi cantò \"Non ho l'età\" a soli 16 anni?",
+      "opzioni": [
+        "Rita Pavone",
+        "Patty Pravo",
+        "Caterina Caselli",
+        "Gigliola Cinquetti"
+      ],
+      "giusta": 3,
+      "spiegazione": "Nel 1964 vinse anche l'Eurovision",
+      "voce_risposta": "Risposta D: Gigliola Cinquetti! Nello stesso anno vinse anche l'Eurovision!"
+    },
+    {
+      "q": "Chi ha vinto nel 1988 con \"Perdere l'amore\"?",
+      "opzioni": [
+        "Fausto Leali",
+        "Nicola Di Bari",
+        "Massimo Ranieri",
+        "Peppino di Capri"
+      ],
+      "giusta": 2,
+      "spiegazione": "L'anno prima la canzone era stata scartata",
+      "voce_risposta": "Risposta C: Massimo Ranieri! L'anno prima quella canzone era stata scartata!"
+    },
+    {
+      "q": "Quale animale c'è sulla statuetta del vincitore?",
+      "opzioni": [
+        "Un'aquila",
+        "Un leone",
+        "Un cavallo",
+        "Un delfino"
+      ],
+      "giusta": 1,
+      "spiegazione": "È il leone dello stemma della città"
+    },
+    {
+      "q": "Chi ha condotto più volte il Festival?",
+      "opzioni": [
+        "Corrado",
+        "Fabio Fazio",
+        "Pippo Baudo",
+        "Mike Bongiorno"
+      ],
+      "giusta": 2,
+      "spiegazione": "Ben 13 edizioni! Mike Bongiorno 11",
+      "voce_risposta": "Risposta C: Pippo Baudo! Ben tredici edizioni!"
+    },
+    {
+      "q": "Chi cantava \"Si può dare di più\" con Tozzi e Ruggeri?",
+      "opzioni": [
+        "Gianni Morandi",
+        "Lucio Dalla",
+        "Claudio Baglioni",
+        "Gino Paoli"
+      ],
+      "giusta": 0,
+      "spiegazione": "Il trio vinse il Festival del 1987"
+    },
+    {
+      "q": "Chi ha vinto nel 2015 con \"Grande amore\"?",
+      "opzioni": [
+        "Modà",
+        "Stadio",
+        "Negramaro",
+        "Il Volo"
+      ],
+      "giusta": 3,
+      "spiegazione": "All'Eurovision di quell'anno arrivarono terzi"
+    },
+    {
+      "q": "Completa il titolo della prima canzone vincitrice: \"Grazie dei...\"",
+      "opzioni": [
+        "Baci",
+        "Fiori",
+        "Sogni",
+        "Ricordi"
+      ],
+      "giusta": 1,
+      "spiegazione": "La cantò Nilla Pizzi nel 1951"
+    },
+    {
+      "q": "Chi ha vinto nel 2019 con \"Soldi\"?",
+      "opzioni": [
+        "Irama",
+        "Ultimo",
+        "Ghali",
+        "Mahmood"
+      ],
+      "giusta": 3,
+      "spiegazione": "Rivinse nel 2022 con Blanco e \"Brividi\""
+    },
+    {
+      "q": "Quale animale ballava sul palco con Francesco Gabbani nel 2017?",
+      "opzioni": [
+        "Un gorilla",
+        "Un orso",
+        "Un leone",
+        "Un pinguino"
+      ],
+      "giusta": 0,
+      "spiegazione": "La canzone era Occidentali's Karma, e vinse"
+    },
+    {
+      "q": "Chi vinse fra i giovani nel 1993 con \"La solitudine\"?",
+      "opzioni": [
+        "Giorgia",
+        "Elisa",
+        "Laura Pausini",
+        "Irene Grandi"
+      ],
+      "giusta": 2,
+      "spiegazione": "Aveva 18 anni: oggi canta in tutto il mondo",
+      "voce_risposta": "Risposta C: Laura Pausini! Aveva solo diciotto anni!"
+    },
+    {
+      "q": "Chi ha vinto nel 1990 con \"Uomini soli\"?",
+      "opzioni": [
+        "Nomadi",
+        "Pooh",
+        "Stadio",
+        "Matia Bazar"
+      ],
+      "giusta": 1,
+      "spiegazione": "Quell'anno il Festival non fu all'Ariston"
+    },
+    {
+      "q": "Chi ha vinto nel 1997 con \"Fiumi di parole\"?",
+      "opzioni": [
+        "Audio 2",
+        "Ricchi e Poveri",
+        "Cugini di Campagna",
+        "Jalisse"
+      ],
+      "giusta": 3,
+      "spiegazione": "Una coppia sul palco e nella vita"
+    },
+    {
+      "q": "Chi cantò \"4 marzo 1943\" al Festival del 1971?",
+      "opzioni": [
+        "Paolo Conte",
+        "Lucio Battisti",
+        "Lucio Dalla",
+        "Francesco De Gregori"
+      ],
+      "giusta": 2,
+      "spiegazione": "È proprio la data di nascita di Dalla",
+      "voce_risposta": "Risposta C: Lucio Dalla! È proprio la sua data di nascita!"
+    },
+    {
+      "q": "Chi portò \"Vita spericolata\" al Festival del 1983?",
+      "opzioni": [
+        "Vasco Rossi",
+        "Ron",
+        "Ligabue",
+        "Zucchero"
+      ],
+      "giusta": 0,
+      "spiegazione": "Arrivò penultima: oggi è un classico",
+      "voce_risposta": "Risposta A: Vasco Rossi! Arrivò penultimo, e oggi è un classico!"
+    },
+    {
+      "q": "Chi cantò \"Chi non lavora non fa l'amore\" con Claudia Mori?",
+      "opzioni": [
+        "Little Tony",
+        "Adriano Celentano",
+        "Johnny Dorelli",
+        "Fred Bongusto"
+      ],
+      "giusta": 1,
+      "spiegazione": "Marito e moglie: vinsero nel 1970"
+    },
+    {
+      "q": "Chi ha vinto nel 1981 con \"Per Elisa\"?",
+      "opzioni": [
+        "Nada",
+        "Anna Oxa",
+        "Marcella Bella",
+        "Alice"
+      ],
+      "giusta": 3,
+      "spiegazione": "Fra gli autori c'è Franco Battiato"
+    },
+    {
+      "q": "Chi cantava \"Maledetta primavera\"?",
+      "opzioni": [
+        "Mia Martini",
+        "Fiordaliso",
+        "Loretta Goggi",
+        "Iva Zanicchi"
+      ],
+      "giusta": 2,
+      "spiegazione": "Nel 1981 arrivò seconda"
+    },
+    {
+      "q": "Chi cantò \"Almeno tu nell'universo\" nel 1989?",
+      "opzioni": [
+        "Mia Martini",
+        "Patty Pravo",
+        "Ornella Vanoni",
+        "Loredana Bertè"
+      ],
+      "giusta": 0,
+      "spiegazione": "Oggi il premio della critica porta il suo nome",
+      "voce_risposta": "Risposta A: Mia Martini! Oggi il premio della critica porta il suo nome!"
+    },
+    {
+      "q": "Chi ha vinto nel 1995 con \"Come saprei\"?",
+      "opzioni": [
+        "Elisa",
+        "Giorgia",
+        "Alexia",
+        "Irene Grandi"
+      ],
+      "giusta": 1,
+      "spiegazione": "Fra gli autori c'è Eros Ramazzotti"
+    },
+    {
+      "q": "Chi cantava \"Papaveri e papere\" nel 1952?",
+      "opzioni": [
+        "Milva",
+        "Betty Curtis",
+        "Wilma De Angelis",
+        "Nilla Pizzi"
+      ],
+      "giusta": 3,
+      "spiegazione": "Quell'anno prese tutti i primi tre posti",
+      "voce_risposta": "Risposta D: Nilla Pizzi! Quell'anno si prese tutti i primi tre posti!"
+    },
+    {
+      "q": "Chi vinse fra i giovani nel 1994 con \"Il mare calmo della sera\"?",
+      "opzioni": [
+        "Andrea Bocelli",
+        "Nek",
+        "Alex Britti",
+        "Gianluca Grignani"
+      ],
+      "giusta": 0,
+      "spiegazione": "Oggi canta nei teatri di tutto il mondo"
+    },
+    {
+      "q": "Quale gruppo cantava \"Vacanze romane\" nel 1983?",
+      "opzioni": [
+        "Pooh",
+        "Matia Bazar",
+        "Ricchi e Poveri",
+        "Homo Sapiens"
+      ],
+      "giusta": 1,
+      "spiegazione": "Vinse il premio della critica"
+    },
+    {
+      "q": "Chi ha vinto nel 1991 con \"Se stiamo insieme\"?",
+      "opzioni": [
+        "Renato Zero",
+        "Marco Masini",
+        "Riccardo Cocciante",
+        "Umberto Tozzi"
+      ],
+      "giusta": 2,
+      "spiegazione": "Secondo arrivò Renato Zero"
+    },
+    {
+      "q": "Con quale canzone vinsero Al Bano e Romina nel 1984?",
+      "opzioni": [
+        "Felicità",
+        "Cara terra mia",
+        "Nostalgia canaglia",
+        "Ci sarà"
+      ],
+      "giusta": 3,
+      "spiegazione": "Fu la loro unica vittoria al Festival"
+    },
+    {
+      "q": "Chi ha vinto nel 2011 con \"Chiamami ancora amore\"?",
+      "opzioni": [
+        "Gino Paoli",
+        "Roberto Vecchioni",
+        "Francesco Guccini",
+        "Luca Barbarossa"
+      ],
+      "giusta": 1,
+      "spiegazione": "Ha insegnato latino e greco per oltre 30 anni",
+      "voce_risposta": "Risposta B: Roberto Vecchioni! Ha insegnato latino e greco per oltre trent'anni!"
+    },
+    {
+      "q": "Chi ha vinto nel 2020 con \"Fai rumore\"?",
+      "opzioni": [
+        "Diodato",
+        "Irama",
+        "Achille Lauro",
+        "Francesco Gabbani"
+      ],
+      "giusta": 0,
+      "spiegazione": "È nato ad Aosta ed è cresciuto in Puglia"
+    },
+    {
+      "q": "Chi ha vinto nel 1998 con \"Senza te o con te\"?",
+      "opzioni": [
+        "Syria",
+        "Paola Turci",
+        "Annalisa Minetti",
+        "Antonella Ruggiero"
+      ],
+      "giusta": 2,
+      "spiegazione": "Ha vinto anche un bronzo alle Paralimpiadi",
+      "voce_risposta": "Risposta C: Annalisa Minetti! Ha vinto anche una medaglia alle Paralimpiadi!"
+    },
+    {
+      "q": "Dove si tenne il primo Festival, nel 1951?",
+      "opzioni": [
+        "Teatro Ariston",
+        "Palafiori",
+        "Teatro Sistina",
+        "Casinò di Sanremo"
+      ],
+      "giusta": 3,
+      "spiegazione": "Si seguiva alla radio: la TV non c'era ancora"
+    },
+    {
+      "q": "Chi presentò il primo Festival, nel 1951?",
+      "opzioni": [
+        "Enzo Tortora",
+        "Nunzio Filogamo",
+        "Mike Bongiorno",
+        "Corrado"
+      ],
+      "giusta": 1,
+      "spiegazione": "Era una voce famosa della radio"
+    },
+    {
+      "q": "Chi cantò \"Nel blu dipinto di blu\" in coppia con Modugno nel 1958?",
+      "opzioni": [
+        "Tony Dallara",
+        "Claudio Villa",
+        "Johnny Dorelli",
+        "Renato Rascel"
+      ],
+      "giusta": 2,
+      "spiegazione": "Allora ogni canzone aveva due interpreti"
+    },
+    {
+      "q": "Chi cantò \"Ciao amore, ciao\" con Luigi Tenco nel 1967?",
+      "opzioni": [
+        "Dalida",
+        "Milva",
+        "Ornella Vanoni",
+        "Sandie Shaw"
+      ],
+      "giusta": 0,
+      "spiegazione": "Nata in Egitto, famosa in Francia"
+    },
+    {
+      "q": "Chi ha vinto quattro Festival, come Domenico Modugno?",
+      "opzioni": [
+        "Al Bano",
+        "Claudio Villa",
+        "Toto Cutugno",
+        "Peppino di Capri"
+      ],
+      "giusta": 1,
+      "spiegazione": "Le sue vittorie: 1955, 1957, 1962 e 1967"
+    },
+    {
+      "q": "Chi ha vinto nel 1975 con \"Ragazza del Sud\"?",
+      "opzioni": [
+        "Angela Luce",
+        "Rosanna Fratello",
+        "Marcella Bella",
+        "Gilda"
+      ],
+      "giusta": 3,
+      "spiegazione": "Quell'anno il podio fu tutto di donne"
+    },
+    {
+      "q": "Quale gruppo ha vinto nel 1977 con \"Bella da morire\"?",
+      "opzioni": [
+        "Homo Sapiens",
+        "Collage",
+        "Matia Bazar",
+        "Santo California"
+      ],
+      "giusta": 0,
+      "spiegazione": "Fu la prima edizione all'Ariston"
+    },
+    {
+      "q": "Con quale canzone vinse Sergio Endrigo nel 1968?",
+      "opzioni": [
+        "L'arca di Noè",
+        "Io che amo solo te",
+        "Canzone per te",
+        "Lontano dagli occhi"
+      ],
+      "giusta": 2,
+      "spiegazione": "In coppia col brasiliano Roberto Carlos"
+    },
+    {
+      "q": "Quale donna ha vinto più volte il Festival?",
+      "opzioni": [
+        "Anna Oxa",
+        "Iva Zanicchi",
+        "Nilla Pizzi",
+        "Gigliola Cinquetti"
+      ],
+      "giusta": 1,
+      "spiegazione": "Tre vittorie: 1967, 1969 e 1974",
+      "voce_risposta": "Risposta B: Iva Zanicchi! Tre vittorie, nessuna come lei!"
+    },
+    {
+      "q": "Chi ha vinto nel 1979 con \"Amare\"?",
+      "opzioni": [
+        "Enzo Carella",
+        "Alan Sorrenti",
+        "Franco Fanigliulo",
+        "Mino Vergnaghi"
+      ],
+      "giusta": 3,
+      "spiegazione": "Poi scrisse con Zucchero la musica di Diamante"
+    },
+    {
+      "q": "Chi cantò \"Un'avventura\" nel 1969?",
+      "opzioni": [
+        "Don Backy",
+        "Mino Reitano",
+        "Lucio Battisti",
+        "Nicola Di Bari"
+      ],
+      "giusta": 2,
+      "spiegazione": "Fu la sua unica volta in gara al Festival",
+      "voce_risposta": "Risposta C: Lucio Battisti! Fu la sua unica volta in gara al Festival!"
+    },
+    {
+      "q": "Perché Celentano fece scandalo nel 1961?",
+      "opzioni": [
+        "Voltò le spalle",
+        "Cantò scalzo",
+        "Fumò sul palco",
+        "Lasciò il palco"
+      ],
+      "giusta": 0,
+      "spiegazione": "Cantava \"24 mila baci\", che arrivò seconda"
+    },
+    {
+      "q": "Chi cantò \"Una lacrima sul viso\" nel 1964?",
+      "opzioni": [
+        "Little Tony",
+        "Tony Renis",
+        "Bobby Solo",
+        "Gene Pitney"
+      ],
+      "giusta": 2,
+      "spiegazione": "L'anno dopo vinse con Se piangi, se ridi"
+    },
+    {
+      "q": "Chi ha vinto nel 2000 con \"Sentimento\"?",
+      "opzioni": [
+        "Quintorigo",
+        "Tiromancino",
+        "Subsonica",
+        "Avion Travel"
+      ],
+      "giusta": 3,
+      "spiegazione": "Si chiamavano Piccola Orchestra Avion Travel"
+    },
+    {
+      "q": "Con quale canzone vinse Toto Cutugno nel 1980?",
+      "opzioni": [
+        "Solo noi",
+        "Serenata",
+        "L'italiano",
+        "Emozioni"
+      ],
+      "giusta": 0,
+      "spiegazione": "Fu la sua unica vittoria al Festival"
+    },
+    {
+      "q": "Quale canzone vinse il Festival del 1956, cantata da Franca Raimondi?",
+      "opzioni": [
+        "Vola colomba",
+        "Aprite le finestre",
+        "Buongiorno tristezza",
+        "Casetta in Canadà"
+      ],
+      "giusta": 1,
+      "spiegazione": "Andò al primo Eurovision della storia",
+      "voce_risposta": "Risposta B: Aprite le finestre! Andò al primo Eurovision della storia!"
+    }
+  ]
+}
