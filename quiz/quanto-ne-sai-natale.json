@@ -1,0 +1,678 @@
+{
+  "titolo": "QUANTO NE SAI SUL NATALE?",
+  "sottotitolo": "50 DOMANDE - 3 LIVELLI",
+  "tema": "cultura-generale",
+  "musica_gruppo": "NATALE",
+  "voce": {
+    "hook": "Quanto ne sai sul Natale? Cinquanta domande: le sai tutte? Via!"
+  },
+  "pagella": [
+    "Carbone nella calza",
+    "Aiutante di Babbo Natale",
+    "Babbo Natale in persona"
+  ],
+  "bonus": [
+    {
+      "a": "Panettone",
+      "b": "Pandoro",
+      "foto_a": "pexels | panettone",
+      "foto_b": "pexels | pandoro christmas cake",
+      "img_a": "assets/bonus/quanto-ne-sai-natale/1a.jpg",
+      "img_b": "assets/bonus/quanto-ne-sai-natale/1b.jpg"
+    },
+    {
+      "a": "Albero",
+      "b": "Presepe",
+      "domanda": "A casa tua non manca mai...",
+      "foto_a": "pexels | decorated christmas tree living room",
+      "foto_b": "pexels | nativity scene figurines",
+      "img_a": "assets/bonus/quanto-ne-sai-natale/2a.jpg",
+      "img_b": "assets/bonus/quanto-ne-sai-natale/2b.jpg"
+    },
+    {
+      "a": "Cena della Vigilia",
+      "b": "Pranzo di Natale",
+      "domanda": "Quale aspetti di più?",
+      "foto_a": "pexels | christmas eve dinner candles table",
+      "foto_b": "pexels | family christmas lunch table",
+      "img_a": "assets/bonus/quanto-ne-sai-natale/3a.jpg",
+      "img_b": "assets/bonus/quanto-ne-sai-natale/3b.jpg"
+    }
+  ],
+  "capitoli": [
+    [
+      0,
+      "Livello 1 - Facile"
+    ],
+    [
+      17,
+      "Livello 2 - Medio"
+    ],
+    [
+      34,
+      "Livello 3 - Difficile"
+    ]
+  ],
+  "finale": {
+    "titolo": "ESPERTO DI NATALE?",
+    "sotto": "SCRIVI IL TUO PUNTEGGIO NEI COMMENTI!"
+  },
+  "youtube": {
+    "titolo": "QUANTO NE SAI SUL NATALE? 🎄 50 Domande: Solo i VERI ESPERTI Sanno Rispondere a Tutte!",
+    "tema": "cultura",
+    "descrizione": "Quanto ne sai sul Natale? 🎄 Un quiz di Natale con 50 domande su tradizioni, dolci, canzoni e film: da giocare in famiglia, con nonni, genitori e figli.\n3 livelli, dal facile al difficile, e 5 secondi per ogni risposta: l'ultima domanda è la più difficile!",
+    "commento_cta": "Quante ne hai indovinate su 50? E tu sei da panettone o da pandoro? 🎅",
+    "tag": [
+      "quanto ne sai sul natale",
+      "quiz di natale",
+      "quiz natale",
+      "50 domande",
+      "domande sul natale",
+      "quiz di natale per famiglie",
+      "tradizioni di natale",
+      "film di natale",
+      "dolci di natale",
+      "canzoni di natale",
+      "quiz cultura generale",
+      "quiz per anziani",
+      "quiz italiano",
+      "allena la mente",
+      "quiz divertenti italia"
+    ],
+    "categoria": 24,
+    "miniatura": {
+      "riga1": "QUANTO NE SAI",
+      "riga2": "SUL NATALE?",
+      "badge": "50 DOMANDE",
+      "righe_c": [
+        "QUANTO",
+        "NE SAI",
+        "SUL",
+        "NATALE?"
+      ],
+      "sfida_b": "QUANTO NE SAI SUL NATALE?",
+      "domanda": 39,
+      "faccia_b": "1f385",
+      "emoji_a": [
+        "1f384",
+        "1f385",
+        "1f381",
+        "26c4"
+      ],
+      "emoji_c": "1f384",
+      "pillola_y": 520,
+      "pillola_size": 110,
+      "faccia_c": "1f385"
+    },
+    "crediti_foto": "Foto: Marcelo Verfe / Pexels; Gustavo Peres / Pexels; Bojána Noémi Molnár / Pexels; Bich Tran / Pexels; Johannes Plenio / Pexels; Katie Barget / Pexels"
+  },
+  "domande": [
+    {
+      "q": "In quale giorno arriva la Befana?",
+      "opzioni": [
+        "6 gennaio",
+        "1 gennaio",
+        "26 dicembre",
+        "2 febbraio"
+      ],
+      "giusta": 0,
+      "spiegazione": "Per il proverbio, tutte le feste porta via"
+    },
+    {
+      "q": "Di quale città è il panettone?",
+      "opzioni": [
+        "Torino",
+        "Verona",
+        "Milano",
+        "Genova"
+      ],
+      "giusta": 2,
+      "spiegazione": "In milanese si dice panetton",
+      "voce_risposta": "Risposta C: Milano! Laggiù lo chiamano panettòn!"
+    },
+    {
+      "q": "Chi traina la slitta di Babbo Natale?",
+      "opzioni": [
+        "I cavalli",
+        "Le renne",
+        "Gli alci",
+        "I cani"
+      ],
+      "giusta": 1,
+      "spiegazione": "Anche le renne femmine hanno le corna",
+      "voce_risposta": "Risposta B: Le renne! E pensa: anche le femmine hanno le corna!"
+    },
+    {
+      "q": "Quanti sono i Re Magi secondo la tradizione?",
+      "opzioni": [
+        "Due",
+        "Quattro",
+        "Sette",
+        "Tre"
+      ],
+      "giusta": 3,
+      "spiegazione": "Il Vangelo non dice quanti erano",
+      "voce_risposta": "Risposta D: Tre! Ma il Vangelo non dice quanti erano!"
+    },
+    {
+      "q": "Cosa porta la Befana a chi ha fatto il cattivo?",
+      "opzioni": [
+        "Le cipolle",
+        "I sassi",
+        "Il carbone",
+        "La cenere"
+      ],
+      "giusta": 2,
+      "spiegazione": "Oggi è di zucchero e si mangia volentieri"
+    },
+    {
+      "q": "Come si chiama la renna dal naso rosso?",
+      "opzioni": [
+        "Rudolph",
+        "Bambi",
+        "Sven",
+        "Olaf"
+      ],
+      "giusta": 0,
+      "spiegazione": "È nata nel 1939 in un libretto per bambini",
+      "voce_risposta": "Risposta A: Rudolph! È nata nel millenovecentotrentanove, in un libretto per bambini!"
+    },
+    {
+      "q": "Quale dolce di Natale è nato a Verona?",
+      "opzioni": [
+        "Panforte",
+        "Panettone",
+        "Torrone",
+        "Pandoro"
+      ],
+      "giusta": 3,
+      "spiegazione": "Melegatti lo brevettò nel 1894"
+    },
+    {
+      "q": "Sotto quale pianta ci si bacia a Capodanno?",
+      "opzioni": [
+        "Agrifoglio",
+        "Vischio",
+        "Abete",
+        "Pungitopo"
+      ],
+      "giusta": 1,
+      "spiegazione": "Già i Celti la credevano una pianta magica"
+    },
+    {
+      "q": "Chi ruba il Natale in una famosa storia?",
+      "opzioni": [
+        "Scrooge",
+        "Shrek",
+        "Il Grinch",
+        "Gargamella"
+      ],
+      "giusta": 2,
+      "spiegazione": "È uscito dalla penna del Dr. Seuss nel 1957"
+    },
+    {
+      "q": "Cosa si mangia a Capodanno per portare soldi?",
+      "opzioni": [
+        "Ceci",
+        "Lenticchie",
+        "Castagne",
+        "Piselli"
+      ],
+      "giusta": 1,
+      "spiegazione": "La loro forma ricorda le monete",
+      "voce_risposta": "Risposta B: Le lenticchie! La loro forma ricorda le monete!"
+    },
+    {
+      "q": "Quanti numeri ci sono nella tombola?",
+      "opzioni": [
+        "99",
+        "75",
+        "100",
+        "90"
+      ],
+      "giusta": 3,
+      "spiegazione": "Nella smorfia il 90 è la paura",
+      "voce_risposta": "Risposta D: Novanta! E nella smorfia il novanta è... la paura!"
+    },
+    {
+      "q": "Quali animali scaldano Gesù nella grotta?",
+      "opzioni": [
+        "Bue e asinello",
+        "Pecora e cane",
+        "Cavallo e capra",
+        "Mucca e gallina"
+      ],
+      "giusta": 0,
+      "spiegazione": "I racconti della nascita nei Vangeli non li citano"
+    },
+    {
+      "q": "Di che colore è l'intimo portafortuna di Capodanno?",
+      "opzioni": [
+        "Bianco",
+        "Rosso",
+        "Giallo",
+        "Blu"
+      ],
+      "giusta": 1,
+      "spiegazione": "Per tradizione va buttato il giorno dopo"
+    },
+    {
+      "q": "Come si chiama il bambino di \"Mamma, ho perso l'aereo\"?",
+      "opzioni": [
+        "Dennis",
+        "Michael",
+        "Harry",
+        "Kevin"
+      ],
+      "giusta": 3,
+      "spiegazione": "Lo interpreta Macaulay Culkin"
+    },
+    {
+      "q": "Come continua il canto? \"Tu scendi dalle stelle, o...\"",
+      "opzioni": [
+        "Re del cielo",
+        "Dolce bambino",
+        "Buon Gesù",
+        "Re dei re"
+      ],
+      "giusta": 0,
+      "spiegazione": "Lo scrisse Sant'Alfonso Maria de' Liguori"
+    },
+    {
+      "q": "Quali doni portano i Re Magi?",
+      "opzioni": [
+        "Oro, argento, seta",
+        "Pane, vino, miele",
+        "Oro, incenso, mirra",
+        "Latte, lana, grano"
+      ],
+      "giusta": 2,
+      "spiegazione": "La mirra è una resina profumata"
+    },
+    {
+      "q": "Chi fece il primo presepe vivente, a Greccio?",
+      "opzioni": [
+        "San Benedetto",
+        "San Francesco",
+        "Sant'Antonio",
+        "San Nicola"
+      ],
+      "giusta": 1,
+      "spiegazione": "Era la notte di Natale del 1223",
+      "voce_risposta": "Risposta B: San Francesco! Era la notte di Natale del milleduecentoventitré!"
+    },
+    {
+      "q": "Da quale santo nasce la figura di Babbo Natale?",
+      "opzioni": [
+        "San Martino",
+        "San Silvestro",
+        "San Giuseppe",
+        "San Nicola"
+      ],
+      "giusta": 3,
+      "spiegazione": "Era vescovo di Myra, nell'attuale Turchia",
+      "voce_risposta": "Risposta D: San Nicola! Era un vescovo, nell'attuale Turchia!"
+    },
+    {
+      "q": "In quale città si trova la via dei presepi?",
+      "opzioni": [
+        "Napoli",
+        "Roma",
+        "Palermo",
+        "Lecce"
+      ],
+      "giusta": 0,
+      "spiegazione": "È via San Gregorio Armeno"
+    },
+    {
+      "q": "Chi ha scritto \"Canto di Natale\"?",
+      "opzioni": [
+        "Oscar Wilde",
+        "Mark Twain",
+        "Charles Dickens",
+        "Victor Hugo"
+      ],
+      "giusta": 2,
+      "spiegazione": "Lo pubblicò nel 1843"
+    },
+    {
+      "q": "Di quale città è tipico il panforte?",
+      "opzioni": [
+        "Perugia",
+        "Siena",
+        "Bologna",
+        "Cremona"
+      ],
+      "giusta": 1,
+      "spiegazione": "Un dolce speziato che viene dal Medioevo"
+    },
+    {
+      "q": "Quale festa cade il 26 dicembre?",
+      "opzioni": [
+        "San Silvestro",
+        "Immacolata",
+        "Santa Lucia",
+        "Santo Stefano"
+      ],
+      "giusta": 3,
+      "spiegazione": "Fu il primo martire cristiano"
+    },
+    {
+      "q": "Chi recita con Dan Aykroyd in \"Una poltrona per due\"?",
+      "opzioni": [
+        "Bill Murray",
+        "Tom Hanks",
+        "Eddie Murphy",
+        "Robin Williams"
+      ],
+      "giusta": 2,
+      "spiegazione": "In Italia è un classico della Vigilia in TV",
+      "voce_risposta": "Risposta C: Eddie Murphy! Da noi è un classico della Vigilia in TV!"
+    },
+    {
+      "q": "Quale santa porta i doni il 13 dicembre?",
+      "opzioni": [
+        "Santa Lucia",
+        "Santa Rita",
+        "Santa Chiara",
+        "Sant'Agata"
+      ],
+      "giusta": 0,
+      "spiegazione": "A Bergamo e a Verona arriva con l'asinello"
+    },
+    {
+      "q": "Come si chiama l'avaro del \"Canto di Natale\"?",
+      "opzioni": [
+        "Fagin",
+        "Scrooge",
+        "Marley",
+        "Cratchit"
+      ],
+      "giusta": 1,
+      "spiegazione": "In inglese è il nome di Paperon de' Paperoni",
+      "voce_risposta": "Risposta B: Scrooge! In inglese è anche il nome di Paperon de' Paperoni!"
+    },
+    {
+      "q": "In quale città vola la famiglia di Kevin senza di lui?",
+      "opzioni": [
+        "Londra",
+        "Miami",
+        "Parigi",
+        "Roma"
+      ],
+      "giusta": 2,
+      "spiegazione": "Lui resta a casa, vicino a Chicago"
+    },
+    {
+      "q": "Di chi è la commedia \"Natale in casa Cupiello\"?",
+      "opzioni": [
+        "Totò",
+        "Dario Fo",
+        "Luigi Pirandello",
+        "Eduardo De Filippo"
+      ],
+      "giusta": 3,
+      "spiegazione": "Famosa la domanda: \"Te piace 'o presepe?\""
+    },
+    {
+      "q": "Dove è ambientato \"Vacanze di Natale\" del 1983?",
+      "opzioni": [
+        "Cortina d'Ampezzo",
+        "Courmayeur",
+        "Sestriere",
+        "Madonna di Campiglio"
+      ],
+      "giusta": 0,
+      "spiegazione": "Lo diresse Carlo Vanzina"
+    },
+    {
+      "q": "Da quale paese arriva l'albero di Natale moderno?",
+      "opzioni": [
+        "Spagna",
+        "Grecia",
+        "Germania",
+        "Irlanda"
+      ],
+      "giusta": 2,
+      "spiegazione": "Si diffuse in Europa nell'Ottocento"
+    },
+    {
+      "q": "In quale lingua è nato il canto \"Astro del ciel\"?",
+      "opzioni": [
+        "Inglese",
+        "Tedesco",
+        "Latino",
+        "Francese"
+      ],
+      "giusta": 1,
+      "spiegazione": "È Stille Nacht: Austria, 1818",
+      "voce_risposta": "Risposta B: Tedesco! È nato in Austria, nel milleottocentodiciotto!"
+    },
+    {
+      "q": "Quale di questi NON è un Re Magio?",
+      "opzioni": [
+        "Gaspare",
+        "Melchiorre",
+        "Baldassarre",
+        "Simeone"
+      ],
+      "giusta": 3,
+      "spiegazione": "I nomi dei Magi non sono scritti nel Vangelo"
+    },
+    {
+      "q": "In quale città si trovano le reliquie di San Nicola?",
+      "opzioni": [
+        "Bari",
+        "Venezia",
+        "Ancona",
+        "Brindisi"
+      ],
+      "giusta": 0,
+      "spiegazione": "Dei marinai le portarono lì nel 1087"
+    },
+    {
+      "q": "Chi canta \"All I Want for Christmas Is You\"?",
+      "opzioni": [
+        "Whitney Houston",
+        "Mariah Carey",
+        "Céline Dion",
+        "Madonna"
+      ],
+      "giusta": 1,
+      "spiegazione": "È uscita nel 1994 e torna in classifica ogni anno"
+    },
+    {
+      "q": "Cosa ricopre gli struffoli napoletani?",
+      "opzioni": [
+        "Cioccolato",
+        "Caramello",
+        "Miele",
+        "Panna"
+      ],
+      "giusta": 2,
+      "spiegazione": "Sopra ci vanno i confettini colorati"
+    },
+    {
+      "q": "Da quale paese arriva la pianta Stella di Natale?",
+      "opzioni": [
+        "Messico",
+        "Olanda",
+        "Cina",
+        "Kenya"
+      ],
+      "giusta": 0,
+      "spiegazione": "Le parti rosse sono foglie, non petali",
+      "voce_risposta": "Risposta A: Messico! E le parti rosse non sono petali: sono foglie!"
+    },
+    {
+      "q": "In quale città è il Villaggio di Babbo Natale in Finlandia?",
+      "opzioni": [
+        "Helsinki",
+        "Tampere",
+        "Turku",
+        "Rovaniemi"
+      ],
+      "giusta": 3,
+      "spiegazione": "È in Lapponia, sul Circolo Polare Artico"
+    },
+    {
+      "q": "Quale città umbra accende un albero enorme sul monte?",
+      "opzioni": [
+        "Assisi",
+        "Spoleto",
+        "Gubbio",
+        "Orvieto"
+      ],
+      "giusta": 2,
+      "spiegazione": "È fatto di luci, alto 750 metri",
+      "voce_risposta": "Risposta C: Gubbio! È fatto di luci, ed è alto settecentocinquanta metri!"
+    },
+    {
+      "q": "Quale paese regala ogni anno un albero a Londra?",
+      "opzioni": [
+        "Canada",
+        "Norvegia",
+        "Svezia",
+        "Danimarca"
+      ],
+      "giusta": 1,
+      "spiegazione": "Ringrazia per l'aiuto nella guerra"
+    },
+    {
+      "q": "Quando è il Natale ortodosso in Russia?",
+      "opzioni": [
+        "7 gennaio",
+        "6 dicembre",
+        "1 gennaio",
+        "31 dicembre"
+      ],
+      "giusta": 0,
+      "spiegazione": "La chiesa russa segue il calendario giuliano"
+    },
+    {
+      "q": "Cosa mangiano a Natale molti giapponesi?",
+      "opzioni": [
+        "Sushi",
+        "Ravioli",
+        "Pollo fritto",
+        "Anguilla"
+      ],
+      "giusta": 2,
+      "spiegazione": "Merito di una pubblicità degli anni '70",
+      "voce_risposta": "Risposta C: Pollo fritto! Merito di una pubblicità degli anni settanta!"
+    },
+    {
+      "q": "In che anno ci fu la tregua di Natale in trincea?",
+      "opzioni": [
+        "1866",
+        "1905",
+        "1943",
+        "1914"
+      ],
+      "giusta": 3,
+      "spiegazione": "Inglesi e tedeschi cantarono insieme"
+    },
+    {
+      "q": "Cosa vuol dire Betlemme in ebraico?",
+      "opzioni": [
+        "Città della luce",
+        "Casa del pane",
+        "Stella del sud",
+        "Porta del cielo"
+      ],
+      "giusta": 1,
+      "spiegazione": "Dista meno di 10 km da Gerusalemme"
+    },
+    {
+      "q": "Chi incise la versione più famosa di \"White Christmas\"?",
+      "opzioni": [
+        "Frank Sinatra",
+        "Dean Martin",
+        "Bing Crosby",
+        "Elvis Presley"
+      ],
+      "giusta": 2,
+      "spiegazione": "Si stimano 50 milioni di copie vendute"
+    },
+    {
+      "q": "Di quale paese fa parte l'Isola di Natale?",
+      "opzioni": [
+        "Australia",
+        "Regno Unito",
+        "Stati Uniti",
+        "Francia"
+      ],
+      "giusta": 0,
+      "spiegazione": "Ebbe il nome il giorno di Natale del 1643"
+    },
+    {
+      "q": "Quando arrivò il primo albero in Piazza San Pietro?",
+      "opzioni": [
+        "1950",
+        "1965",
+        "2000",
+        "1982"
+      ],
+      "giusta": 3,
+      "spiegazione": "Lo volle Giovanni Paolo II",
+      "voce_risposta": "Risposta D: Millenovecentottantadue! Lo volle Giovanni Paolo secondo!"
+    },
+    {
+      "q": "Quale popolo festeggiava i Saturnali a dicembre?",
+      "opzioni": [
+        "Egizi",
+        "Romani",
+        "Greci",
+        "Vichinghi"
+      ],
+      "giusta": 1,
+      "spiegazione": "Ci si scambiavano regali, come oggi"
+    },
+    {
+      "q": "Chi ha scritto \"Jingle Bells\"?",
+      "opzioni": [
+        "James Pierpont",
+        "Irving Berlin",
+        "Cole Porter",
+        "Franz Gruber"
+      ],
+      "giusta": 0,
+      "spiegazione": "È del 1857 e non nomina mai il Natale",
+      "voce_risposta": "Risposta A: James Pierpont! E pensa: la canzone non nomina mai il Natale!"
+    },
+    {
+      "q": "In Islanda chi mangia chi non riceve vestiti nuovi?",
+      "opzioni": [
+        "Un troll",
+        "Un orso bianco",
+        "Un gatto gigante",
+        "Un drago"
+      ],
+      "giusta": 2,
+      "spiegazione": "È la leggenda del Gatto di Natale"
+    },
+    {
+      "q": "Chi fu incoronato imperatore il giorno di Natale dell'800?",
+      "opzioni": [
+        "Federico Barbarossa",
+        "Ottone I",
+        "Giustiniano",
+        "Carlo Magno"
+      ],
+      "giusta": 3,
+      "spiegazione": "A Roma, da papa Leone III"
+    },
+    {
+      "q": "Quale paese vietò il Natale nel 1647?",
+      "opzioni": [
+        "Spagna",
+        "Inghilterra",
+        "Russia",
+        "Portogallo"
+      ],
+      "giusta": 1,
+      "spiegazione": "Lo vollero i puritani: tornò legale nel 1660",
+      "voce_risposta": "Risposta B: Inghilterra! Lo vollero i puritani: niente Natale per tredici anni!"
+    }
+  ]
+}

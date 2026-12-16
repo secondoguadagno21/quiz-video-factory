@@ -169,9 +169,9 @@ def modello_sfida(q, out):
         testo3d(img, 640, 52 + int(usato * 1.18), colora(r2, GIALLO), usato,
                 FONT, 840)
     mascotte(img, -12, 455, 265)
-    faccia = con_ombra(emoji("1f631", 285), 12, 9, 130)
+    faccia = con_ombra(emoji(m.get("faccia_a", "1f631"), 285), 12, 9, 130)
     img.alpha_composite(faccia, (W - faccia.width + 4, H - faccia.height + 12))
-    pillola_emoji(img, 640, 640, ["1f9e0", "1f914", "1f3c6", "1f525"], size=72)
+    pillola_emoji(img, 640, m.get("pillola_y", 640), m.get("emoji_a", ["1f9e0", "1f914", "1f3c6", "1f525"]), size=m.get("pillola_size", 72))
     if n: bollino(img, W - 115, 112, 170, n.group(), "DOMANDE")
     img.convert("RGB").save(out, quality=92)
     return out
@@ -212,7 +212,7 @@ def modello_anteprima(q, out):
         _, pad = grafica.card(cw, ch, "ABCD"[i], o, "neutra", b["colori"], b["font"], p)
         img.alpha_composite(Image.open(p).convert("RGBA"), (95 + c * (cw + 50) - pad, 370 + r * (ch + 30) - pad))
         os.remove(p)
-    faccia = con_ombra(emoji("1f914", 210), 10, 8, 130)
+    faccia = con_ombra(emoji(m.get("faccia_b", "1f914"), 210), 10, 8, 130)
     img.alpha_composite(faccia, (W - faccia.width + 10, H - faccia.height + 20))
     img.convert("RGB").save(out, quality=92)
     return out
@@ -242,12 +242,12 @@ def modello_personaggio(q, out, chiave="quiz"):
     # a sinistra il personaggio (o, finche' non c'e', la faccina 3D pensierosa)
     p = personaggio(os.path.join(ROOT, "assets", "personaggi"), chiave,
                     q.get("tema", "cultura-generale"), m.get("espressione"))
-    if p:
+    if p and not m.get("faccia_c"):
         pers = Image.open(p).convert("RGBA")
         pers = pers.resize((int(pers.width * 700 / pers.height), 700), Image.LANCZOS)
         img.alpha_composite(con_ombra(pers, 14, 10, 120), (-30, H - 700))
     else:
-        f = con_ombra(emoji("1f914", 470), 14, 10, 130)
+        f = con_ombra(emoji(m.get("faccia_c", "1f914"), 470), 14, 10, 130)
         img.alpha_composite(f, (-10, H - f.height + 20))
     # a destra le fasce colorate, una per riga
     x0, w, y = 500, 750, 40
@@ -262,7 +262,7 @@ def modello_personaggio(q, out, chiave="quiz"):
                 stroke_width=4 if tcol == "white" else 0, stroke_fill=NAVY)
         fascia = con_ombra(fascia.rotate(-1.5 if i % 2 else 1.5, expand=True, resample=Image.BICUBIC), 8, 6, 120)
         img.alpha_composite(fascia, (x0, y)); y += hb + 16
-    img.alpha_composite(con_ombra(emoji("1f9e0", 130), 8, 6, 120), (W - 150, H - 150))
+    img.alpha_composite(con_ombra(emoji(m.get("emoji_c", "1f9e0"), 130), 8, 6, 120), (W - 150, H - 150))
     bandiera(img, 18, 14, w=150)
     img.convert("RGB").save(out, quality=92)
     return out
