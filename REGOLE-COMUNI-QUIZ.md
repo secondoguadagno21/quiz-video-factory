@@ -64,11 +64,22 @@ Non due video di fila con lo stesso gioco. In un quiz lungo, un minigioco divers
 - Sotto **ogni quiz lungo**, italiano e inglese, un commento nostro con: una domanda facile e divertente legata al video + **invito a iscriversi** col nome intero del canale.
   Corto, diverso ogni volta, mai lo stesso testo copiato.
 - Italiano: campo `youtube.commento_fisso` nel quiz. Panda: sezione `COMMENT` in `TITOLO-DESCRIZIONE-TAG.txt`. Se mancano parte un testo semplice di riserva.
-- I video programmati non accettano commenti prima dell'uscita: li pubblica dopo `python commento_canale.py` (entrambi i canali, una volta sola; `--prova` per vedere).
+- Video caricati non in elenco: il commento si mette subito, al caricamento (sezione 7). I video programmati da YouTube non accettano commenti prima dell'uscita: li pubblica dopo `python commento_canale.py` (entrambi i canali, una volta sola; `--prova` per vedere).
   **Automatico dal 16/12/2026 (ok di David)**: lo lanciano gli appuntamenti `notizie-carica-ore-18` e `notizie-carica-ore-21`, ogni giorno dopo le notizie.
 - Fissarlo in alto si può solo a mano in YouTube: ricordarlo a David.
 
-## 7. Musica, diritti, controlli
+## 7. Pubblicazione: subito, oppure non in elenco e poi pubblico (David, 16/12/2026)
+Vale **dopo l'ok di David sul video** (l'ok resta obbligatorio) e supera le indicazioni più vecchie che dicono di programmare da YouTube con `--programma`.
+- **Il posto è quello giusto** (giorno e ora d'uscita arrivati, nessun altro video troppo vicino): si pubblica subito, con `--pubblico`.
+- **È troppo presto**: si carica **non in elenco** con copertina, descrizione e tag: `--non-in-elenco --uscita-prevista "AAAA-MM-GG HH:MM"`. Il primo commento parte
+  subito, così David può fissarlo prima. All'ora stabilita `python rendi_pubblico.py ID_VIDEO` lo rende pubblico (`--prova` per vedere lo stato).
+- Il cambio lo fa un appuntamento una tantum in Claude, uno per video, creato insieme al caricamento quando David dà l'ok a data e ora. PC acceso e app Claude aperta a quell'ora.
+- Il link non in elenco non si condivide prima dell'uscita. Nel frattempo in Studio si guardano "Restrizioni" e qualità HD.
+- Perché: David preferisce pubblicare sul momento ed essere presente per i primi commenti. Non ci sono prove che programmare da YouTube penalizzi: conta la presenza.
+- Da verificare alla prima uscita (24/12/2026): la data mostrata da YouTube. Per i video non in elenco la documentazione indica la data di caricamento; se risulta quella
+  vecchia, proporre a David di caricare privato.
+
+## 8. Musica, diritti, controlli
 - Musica solo da `00 MUSICA`, brani variati, citazione in descrizione se il Word la chiede.
 - Mai copiare video, montaggi o domande di altri canali: si copia solo l'idea.
 - Fatti verificati, niente domande ambigue. Volume -14 LUFS, picco sotto 0. Guardare un fotogramma di ogni domanda e di ogni risposta.

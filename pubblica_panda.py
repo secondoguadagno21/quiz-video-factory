@@ -5,6 +5,7 @@ nel file .env del PC (YT_PANDA_REFRESH_TOKEN). Si ferma se il canale collegato n
   python pubblica_panda.py --controlla                              # dice su che canale e' collegato
   python pubblica_panda.py "<cartella del video>" --prova           # mostra i dati, non carica
   python pubblica_panda.py "<cartella>" --programma "2026-12-18 18:00"   # ora italiana
+  python pubblica_panda.py "<cartella>" --non-in-elenco --uscita-prevista "2026-12-24 16:30"   # regola di David: poi rendi_pubblico.py
   python pubblica_panda.py "<cartella>" --non-in-elenco | --pubblico     # senza niente: privato
 
 La cartella contiene VIDEO.mp4, copertina-A.jpg e TITOLO-DESCRIZIONE-TAG.txt (sezioni TITLE, DESCRIPTION, TAGS)."""
@@ -92,6 +93,7 @@ def main():
     ap.add_argument("--copertina", default="copertina-A.jpg")
     g = ap.add_mutually_exclusive_group()
     g.add_argument("--programma"); g.add_argument("--pubblico", action="store_true"); g.add_argument("--non-in-elenco", action="store_true")
+    ap.add_argument("--uscita-prevista", help="con --non-in-elenco: ora italiana in cui rendi_pubblico.py lo rendera' pubblico; il commento si mette subito")
     ap.add_argument("--prova", action="store_true"); ap.add_argument("--forza", action="store_true")
     a = ap.parse_args(); carica_env()
     if a.autorizza: return autorizza()
@@ -110,6 +112,8 @@ def main():
           f"VIDEO   {os.path.getsize(video)/1e6:.0f} MB\n\n{meta['description']}\n\nTAG  {', '.join(meta['tags'])}")
     commento = commento_di(cart)
     print(f"\nPRIMO COMMENTO (parte dopo l'uscita, con commento_canale.py)\n{commento}")
+    if a.uscita_prevista and not a.non_in_elenco: sys.exit("--uscita-prevista va insieme a --non-in-elenco")
+    prevista = P.ora_utc(a.uscita_prevista) if a.uscita_prevista else None
     if a.prova: return print("\n--prova: niente caricato.")
     prima = P.gia_pubblicato(nome)
     if prima and not a.forza: sys.exit(f"Gia' caricato il {prima['quando']}: {prima['url']}")
@@ -117,8 +121,12 @@ def main():
     v = P.carica(video, meta, stato, token); url = f"https://youtu.be/{v['id']}"
     print("CARICATO:", url)
     P.registra(dict(quiz=nome, id=v["id"], url=url, titolo=meta["title"], commento=commento,
-                    uscita=stato.get("publishAt") or stato["privacyStatus"], quando=datetime.date.today().isoformat()))
+                    uscita=prevista or stato.get("publishAt") or stato["privacyStatus"], quando=datetime.date.today().isoformat(),
+                    **({"stato": "non in elenco"} if a.non_in_elenco else {})))
     if P.miniatura(v["id"], img, token): print("  miniatura caricata")
+    if prevista:
+        import commento_canale
+        commento_canale.scrivi(P.REGISTRO, dict(id=v["id"], url=url, commento=commento), token)
 
 
 if __name__ == "__main__":

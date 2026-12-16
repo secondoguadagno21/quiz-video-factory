@@ -42,7 +42,8 @@ un tecnico e lavora su Windows.
 
 ## 5. Pubblicazione
 - `python pubblica.py quiz/<nome>.json --video out/<nome>.mp4 --miniatura out/<nome>-miniatura-b.jpg --non-in-elenco`
-  (o `--programma "AAAA-MM-GG HH:MM"`, ora italiana). **Mai `--pubblico` senza ordine esplicito di David.**
+  `--uscita-prevista "AAAA-MM-GG HH:MM"` (ora italiana), poi `python rendi_pubblico.py ID` a quell'ora; se è già l'ora giusta, `--pubblico`.
+  Regola completa: sezione 7 di `REGOLE-COMUNI-QUIZ.md`. **Sempre e solo dopo l'ok di David sul video.**
   `--prova` mostra tutto senza caricare. Ogni caricamento va in `pubblicati.json`.
 - L'accesso ha anche lo scope `youtube.force-ssl`: si possono cambiare stato (videos.update), caricare
   i sottotitoli (captions.insert) e scrivere il primo commento (commentThreads.insert). Fissare il

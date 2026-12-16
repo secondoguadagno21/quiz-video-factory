@@ -55,7 +55,7 @@ def quiz_simili(quiz, tema, quanti=2):
     """Ultimi video lunghi pubblicati (stesso tema se indicato), esclusi gli short e questo quiz."""
     if not os.path.exists(REGISTRO): return []
     reg = [v for v in json.load(open(REGISTRO, encoding="utf-8"))
-           if "short" not in v["quiz"] and v.get("uscita") != "private" and v.get("titolo") not in (quiz.get("titolo"), quiz.get("youtube", {}).get("titolo"))]
+           if "short" not in v["quiz"] and v.get("uscita") not in ("private", "unlisted") and v.get("titolo") not in (quiz.get("titolo"), quiz.get("youtube", {}).get("titolo"))]
     if tema: reg = [v for v in reg if v.get("tema", tema) == tema] or reg
     return [(v["titolo"], v["url"]) for v in reg[-quanti:][::-1]]
 
@@ -234,6 +234,7 @@ def main(argv=None):
     g.add_argument("--pubblico", action="store_true")
     g.add_argument("--non-in-elenco", action="store_true",
                    help="visibile solo a chi ha il link: per controllarlo prima di pubblicare")
+    ap.add_argument("--uscita-prevista", help="con --non-in-elenco: ora italiana in cui rendi_pubblico.py lo rendera' pubblico; il commento si mette subito")
     ap.add_argument("--prova", action="store_true", help="mostra cosa caricherebbe, senza caricare")
     ap.add_argument("--forza", action="store_true", help="ricarica anche se gia' pubblicato")
     a = ap.parse_args(argv)
@@ -260,6 +261,8 @@ def main(argv=None):
     import commento_canale
     commento = None if "short" in base else commento_canale.italiano(quiz, brand)
     if commento: print(f"PRIMO COMMENTO (parte dopo l'uscita, con commento_canale.py)\n{commento}\n")
+    if a.uscita_prevista and not a.non_in_elenco: sys.exit("--uscita-prevista va insieme a --non-in-elenco")
+    prevista = ora_utc(a.uscita_prevista) if a.uscita_prevista else None
     if a.prova: print("--prova: niente caricato."); return
 
     prima = gia_pubblicato(a.quiz)
@@ -280,8 +283,10 @@ def main(argv=None):
     if pl and in_playlist(vid, pl[0][1], token): print(f"  aggiunto alla playlist {pl[0][0]}")
     registra(dict(quiz=os.path.basename(a.quiz), id=vid, url=url, titolo=meta["title"], tema=tema,
                   **({"commento": commento} if commento else {}),
-                  uscita=status.get("publishAt") or status["privacyStatus"],
+                  uscita=prevista or status.get("publishAt") or status["privacyStatus"],
+                  **({"stato": "non in elenco"} if a.non_in_elenco else {}),
                   quando=datetime.date.today().isoformat()))
+    if prevista and commento: commento_canale.scrivi(REGISTRO, dict(id=vid, url=url, commento=commento), token)
     return url
 
 

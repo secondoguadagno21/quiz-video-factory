@@ -35,10 +35,30 @@ def in_attesa(registro, adesso):
     return out
 
 
+def aggiorna(file, vid, **campi):
+    """Si rilegge il registro prima di scriverlo: un'altra chat puo' averci appena aggiunto un video."""
+    reg = json.load(open(file, encoding="utf-8"))
+    for x in reg:
+        if x["id"] == vid: x.update(campi)
+    json.dump(reg, open(file, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
+
+
+def scrivi(file, v, token):
+    """Mette il commento sotto un video pubblico o non in elenco e lo segna nel registro. True se riuscito."""
+    corpo = {"snippet": {"videoId": v["id"], "topLevelComment": {"snippet": {"textOriginal": v["commento"]}}}}
+    try:
+        r = json.load(urllib.request.urlopen(P.richiesta(API + "commentThreads?part=snippet", token, json.dumps(corpo).encode(), "POST",
+                                                         {"Content-Type": "application/json; charset=UTF-8"}), timeout=60))
+    except urllib.error.HTTPError as e:
+        print(f"ERRORE sul commento di {v['url']}: {e.code} {e.read().decode()[:200]}"); return False
+    aggiorna(file, v["id"], commento_id=r["id"])
+    print(f"COMMENTO PUBBLICATO su {v['url']}. Da fissare a mano: aprilo, tre puntini, Fissa."); return True
+
+
 def canale(nome, file, token, prova):
     P_REG = os.path.join(ROOT, file)
     if not os.path.exists(P_REG): return 0
-    reg = json.load(open(P_REG, encoding="utf-8")); fatti = errori = 0
+    reg = json.load(open(P_REG, encoding="utf-8")); errori = 0
     attesa = in_attesa(reg, datetime.datetime.now(datetime.timezone.utc))
     if not attesa: print(f"{nome}: nessun commento da pubblicare"); return 0
     if prova:
@@ -48,18 +68,7 @@ def canale(nome, file, token, prova):
     for v in attesa:
         stato = json.load(urllib.request.urlopen(P.richiesta(f"{API}videos?part=status&id={v['id']}", t), timeout=60))["items"]
         if not stato or stato[0]["status"]["privacyStatus"] != "public": print(f"{nome}: {v['url']} non ancora pubblico"); continue
-        corpo = {"snippet": {"videoId": v["id"], "topLevelComment": {"snippet": {"textOriginal": v["commento"]}}}}
-        try:
-            r = json.load(urllib.request.urlopen(P.richiesta(API + "commentThreads?part=snippet", t, json.dumps(corpo).encode(), "POST",
-                                                             {"Content-Type": "application/json; charset=UTF-8"}), timeout=60))
-        except urllib.error.HTTPError as e:
-            errori += 1; print(f"{nome}: ERRORE su {v['url']}: {e.code} {e.read().decode()[:200]}"); continue
-        # si rilegge il registro prima di scriverlo: un'altra chat puo' averci appena aggiunto un video
-        reg = json.load(open(P_REG, encoding="utf-8"))
-        for x in reg:
-            if x["id"] == v["id"]: x["commento_id"] = r["id"]
-        json.dump(reg, open(P_REG, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
-        fatti += 1; print(f"{nome}: COMMENTO PUBBLICATO su {v['url']}. Da fissare a mano: aprilo, tre puntini, Fissa.")
+        if not scrivi(P_REG, v, t): errori += 1
     return errori
 
 

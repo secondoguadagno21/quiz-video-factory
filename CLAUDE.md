@@ -134,7 +134,8 @@ Valgono per OGNI video e OGNI sessione. Non si derogano senza un ordine esplicit
   poi la sfida (solo i veri italiani / i veri esperti sanno rispondere). Stesse parole in descrizione e primi tag.
 - Il giorno prima, la preparazione automatica fa tutto fino al video finito e manda a Secondo
   **"Video pronto per essere caricato: controllalo"**. **Niente caricamento senza il suo ok.** Se chiede
-  correzioni si corregge e si rimanda; con l'ok: `python pubblica.py quiz/x.json --programma "AAAA-MM-GG HH:MM"`.
+  correzioni si corregge e si rimanda; con l'ok si pubblica come dice la sezione 7 di `REGOLE-COMUNI-QUIZ.md`
+  (subito, oppure non in elenco e poi pubblico all'ora stabilita: `--non-in-elenco --uscita-prevista "AAAA-MM-GG HH:MM"`, poi `rendi_pubblico.py`).
   **Dove li trova Secondo**: video, 3 copertine e `LEGGIMI-cosa-controllare.txt` (titolo, descrizione, tutte le domande con la
   risposta giusta) vanno copiati in `C:\Users\Admin\Desktop\VIDEO AI\YOUTUBE\01 CANALI ATTIVI\Quiz Divertenti Italia\02 VIDEO\DA CONTROLLARE\<data uscita> <giorno> <ora> - <tema>\`
   (`VIDEO.mp4`, `copertina-A/B/C.jpg`); nel messaggio "Video pronto" si scrive quella cartella. Dopo la pubblicazione la cartella
@@ -226,7 +227,7 @@ Da sfruttare per i temi in tendenza (Natale, film, TV, cartoni). Modello: Fun Qu
 
 ## Pubblicazione
 - Default: **non in elenco** (`--non-in-elenco`) finché Secondo non approva, oppure
-  **programmato** (`--programma`). Mai `--pubblico` senza ordine esplicito.
+  **pubblicato** secondo la sezione 7 di `REGOLE-COMUNI-QUIZ.md`. Mai `--pubblico` senza il suo ok sul video.
 - Categoria 24 (Intrattenimento), lingua it, non per bambini.
 - Ogni caricamento finisce in `pubblicati.json`; non si ricarica due volte lo stesso quiz.
 - **Descrizione (modello "SEO 2BIS QDI" del corso La Mucca Rossa, automatico in `pubblica.py`)**:
@@ -278,7 +279,7 @@ Da sfruttare per i temi in tendenza (Natale, film, TV, cartoni). Modello: Fun Qu
 - **Prima di ogni lavoro leggi** `YOUTUBE\01 CANALI ATTIVI\Ultimate Panda Quiz\ISTRUZIONI E PROGRESSI - leggere sempre.md` e aggiornalo alla fine.
 - Stesso motore, lanciato con `python panda.py <programma> ...` (marchio `brand-panda.json`, testi in `lingua_en.py`, grafiche in `assets/brand-panda/`). Senza `panda.py` resta tutto italiano.
 - Quiz in `quiz/en/`. Voce: `python panda.py importa_voce.py quiz/en/x.json --gemini --trascrivi`; video: `python panda.py build.py quiz/en/x.json --formato youtube`;
-  copertine `copertina_panda.py`; testi `testi_panda.py`. Curiosità detta a voce in OGNI risposta. **Caricamento**: `python pubblica_panda.py "<cartella>" --programma "AAAA-MM-GG HH:MM"` (chiave separata `YT_PANDA_REFRESH_TOKEN` nel `.env`; si ferma se il canale non è Panda). Solo dopo l'ok di Secondo. Mai `pubblica.py` per Panda.
+  copertine `copertina_panda.py`; testi `testi_panda.py`. Curiosità detta a voce in OGNI risposta. **Caricamento**: `python pubblica_panda.py "<cartella>" --non-in-elenco --uscita-prevista "AAAA-MM-GG HH:MM"`, poi `rendi_pubblico.py` (chiave separata `YT_PANDA_REFRESH_TOKEN` nel `.env`; si ferma se il canale non è Panda). Solo dopo l'ok di Secondo. Mai `pubblica.py` per Panda.
 - **Say the Word on Beat** (`say_the_word.py`): 4 parole per livello, 5 giri; le 4 parole in fila, dette ad alta voce, formano una **frase buffa**
   svelata alla fine in inglese corretto (cat-eight-hot-dog = "The cat ate a hot dog!"). La prima puntata ha la musica creata dal programma;
   **dalla prossima la base è un brano di `00 MUSICA`** (colonna "battiti" del catalogo): `say_the_word.py` va adattato prima di farne un'altra.
