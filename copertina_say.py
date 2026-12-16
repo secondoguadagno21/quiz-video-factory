@@ -18,7 +18,7 @@ posa(im, faccia("risata", 1120), 960, 720, 1, 0); posa(im, gigante("6", "G", 960
 salva(im, "copertina-B.jpg")
 cap = "\n".join(s.capitoli())
 open(os.path.join(dest, "TITOLO-DESCRIZIONE-TAG.txt"), "w", encoding="utf-8").write(f"""TITLE
-Say The Word On Beat, But It Makes A SILLY Sentence! 🐼 10 Levels
+Say The Word On Beat: Can You Survive The SIX SEVEN Level? 🐼 10 Levels
 
 ==========
 DESCRIPTION
