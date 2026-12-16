@@ -441,4 +441,4 @@ if __name__ == "__main__":
         if DFINE: F.append(pezzo_video("finale", DFINE, pool))
     lista = out+".txt"
     with open(lista, "w", encoding="utf-8") as h: h.writelines("file '"+x.replace("\\", "/")+"'\n" for x in F)
-    subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", lista, "-i", out+".wav", "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", out], check=True); print("fatto", out)
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", lista, "-i", out+".wav", "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-aac_coder", "fast", "-b:a", "192k", "-shortest", "-movflags", "+faststart", out], check=True); print("fatto", out)
