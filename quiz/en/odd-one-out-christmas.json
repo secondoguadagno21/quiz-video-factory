@@ -1,0 +1,1755 @@
+{
+ "titolo": [
+  "FIND THE ODD",
+  "ONE OUT!"
+ ],
+ "sottotitolo": "CHRISTMAS EDITION",
+ "voce_titolo": "Can you find the odd one out? Christmas edition! Let's go!",
+ "voci": "assets/brand-panda/voce-natale",
+ "secondi": 6.5,
+ "musica": [
+  "12 Days of Christmas",
+  "Silly Snickerdoodle",
+  "We Wish You A Merry Xmas",
+  "Jingle Bells",
+  "Carousel Canoodle",
+  "Carol of the Bells",
+  "Christmas Village",
+  "Deck the Halls B"
+ ],
+ "livelli": [
+  {
+   "tipo": "intruso",
+   "testo": [
+    "FIND THE ODD",
+    "SANTA"
+   ],
+   "voce": "One of these is not Santa!",
+   "svela": "It's Mrs. Claus! Caught you!",
+   "risposta": "MRS. CLAUS!",
+   "diff": "EASY",
+   "base": "1f385",
+   "diverso": "1f936",
+   "col": 10,
+   "righe": 4,
+   "posto": 27
+  },
+  {
+   "tipo": "ombra",
+   "testo": [
+    "WHOSE",
+    "SHADOW?"
+   ],
+   "voce": "Whose shadow is this?",
+   "svela": "A reindeer! Girl reindeer have antlers too!",
+   "risposta": "REINDEER!",
+   "diff": "EASY",
+   "foto": "pexels | reindeer portrait snow | 12"
+  },
+  {
+   "tipo": "segui",
+   "testo": [
+    "WHERE IS",
+    "PANDA?"
+   ],
+   "voce": "Keep your eyes on Panda!",
+   "svela": "Peekaboo! There I am!",
+   "risposta": "FOUND ME!",
+   "diff": "EASY",
+   "n": 3,
+   "chi": 1,
+   "scambi": 5,
+   "passo": 0.62,
+   "secondi": 3,
+   "seme": 2
+  },
+  {
+   "tipo": "intruso",
+   "testo": [
+    "FIND THE ODD",
+    "BELL"
+   ],
+   "voce": "Which bell is different?",
+   "svela": "That's a hotel bell! Ding! Room service!",
+   "risposta": "HOTEL BELL!",
+   "diff": "EASY",
+   "base": "1f514",
+   "diverso": "1f6ce",
+   "col": 10,
+   "righe": 4,
+   "posto": 12,
+   "carta": [
+    196,
+    235,
+    205
+   ]
+  },
+  {
+   "tipo": "manca",
+   "testo": [
+    "FIND THE",
+    "MISSING PIECE"
+   ],
+   "voce": "Which piece is missing?",
+   "svela": "It's C! A perfect fit!",
+   "risposta": "IT'S C!",
+   "diff": "EASY",
+   "foto": "pexels | christmas living room fireplace tree | 8",
+   "buco": [
+    0.13,
+    0.34
+   ],
+   "giusta": 2
+  },
+  {
+   "tipo": "conta",
+   "testo": [
+    "HOW MANY",
+    "PENGUINS?"
+   ],
+   "voce": "Quick! Count the penguins!",
+   "svela": "Seven penguins! And they all live far, far away from Santa!",
+   "risposta": "7 PENGUINS!",
+   "diff": "EASY",
+   "cosa": "1f427",
+   "intorno": [
+    "1f384",
+    "1f381",
+    "26c4",
+    "1f36a",
+    "1f514",
+    "1f9e6"
+   ],
+   "quanti": 7,
+   "opzioni": [
+    "6",
+    "7",
+    "8"
+   ],
+   "giusta": 1,
+   "carta": [
+    196,
+    235,
+    205
+   ]
+  },
+  {
+   "tipo": "intruso",
+   "testo": [
+    "FIND THE ODD",
+    "GIFT"
+   ],
+   "voce": "One gift is the wrong color!",
+   "svela": "The blue one! I wonder what is inside!",
+   "risposta": "THE BLUE ONE!",
+   "diff": "EASY",
+   "base": "1f381",
+   "diverso": "1f381",
+   "col": 10,
+   "righe": 4,
+   "posto": 33,
+   "mod": {
+    "tinta": 120
+   }
+  },
+  {
+   "tipo": "zoom",
+   "testo": [
+    "WHAT IS",
+    "THIS?"
+   ],
+   "voce": "What is this? Look closely!",
+   "svela": "A gingerbread man! Run, run, as fast as you can!",
+   "risposta": "GINGERBREAD MAN!",
+   "diff": "EASY",
+   "foto": "pexels | gingerbread man | 3",
+   "punto": [
+    0.34,
+    0.8
+   ],
+   "da": 6.0,
+   "a": 3.4
+  },
+  {
+   "tipo": "nascosto",
+   "testo": [
+    "FIND THE",
+    "HIDDEN CAT"
+   ],
+   "voce": "A cat is hiding in here. Find it!",
+   "svela": "There you are, kitty!",
+   "risposta": "MEOW!",
+   "diff": "EASY",
+   "cosa": "1f431",
+   "intorno": [
+    "1f384",
+    "1f381",
+    "1f9e4",
+    "1f514",
+    "1f36c",
+    "1f36a",
+    "1f9e3",
+    "1f31f",
+    "2744"
+   ]
+  },
+  {
+   "tipo": "scegli",
+   "testo": [
+    "WOULD YOU",
+    "RATHER?"
+   ],
+   "voce": "Would you rather live in a gingerbread house, or a snow igloo?",
+   "svela": "I would eat my house! Yum!",
+   "risposta": "PANDA PICKS THIS!",
+   "diff": "BONUS",
+   "a": [
+    "GINGERBREAD HOUSE",
+    "pexels | gingerbread house | 3"
+   ],
+   "b": [
+    "SNOW IGLOO",
+    "pexels | snow igloo | 6"
+   ],
+   "panda": "a",
+   "secondi": 5
+  },
+  {
+   "tipo": "coppia",
+   "testo": [
+    "FIND THE",
+    "MATCHING PAIR"
+   ],
+   "voce": "Only two of these are the same. Find them!",
+   "svela": "Two cookies! One for me, and one for me!",
+   "risposta": "TWO COOKIES!",
+   "diff": "EASY",
+   "col": 6,
+   "righe": 3,
+   "cose": [
+    "1f36a",
+    "1f384",
+    "1f381",
+    "1f514",
+    "26c4",
+    "1f385",
+    "1f9e6",
+    "1f9e3",
+    "1f31f",
+    "1f98c",
+    "1f427",
+    "1f6f7",
+    "1f36d",
+    "2615",
+    "1f9f8",
+    "1f56f",
+    "26f8"
+   ],
+   "seme": 5
+  },
+  {
+   "tipo": "intruso",
+   "testo": [
+    "FIND THE ODD",
+    "REINDEER"
+   ],
+   "voce": "One of these is not a reindeer!",
+   "svela": "It's a moose! Sorry, buddy, you can't fly!",
+   "risposta": "IT'S A MOOSE!",
+   "diff": "EASY",
+   "base": "1f98c",
+   "diverso": "1face",
+   "col": 10,
+   "righe": 4,
+   "posto": 16,
+   "carta": [
+    196,
+    235,
+    205
+   ]
+  },
+  {
+   "tipo": "memoria",
+   "testo": [
+    "WHAT'S",
+    "GONE?"
+   ],
+   "voce": "Look carefully. One of these will disappear!",
+   "svela": "The sled is gone! Did you catch it?",
+   "risposta": "THE SLED!",
+   "diff": "EASY",
+   "cose": [
+    "1f6f7",
+    "1f384",
+    "1f36a",
+    "1f427",
+    "1f514",
+    "2615"
+   ],
+   "sparito": "1f6f7",
+   "secondi": 4.5
+  },
+  {
+   "tipo": "intruso",
+   "testo": [
+    "FIND THE ODD",
+    "CUPCAKE"
+   ],
+   "voce": "One of these is not a cupcake!",
+   "svela": "A whole birthday cake! Dibs!",
+   "risposta": "WHOLE CAKE!",
+   "diff": "EASY",
+   "base": "1f9c1",
+   "diverso": "1f382",
+   "col": 10,
+   "righe": 4,
+   "posto": 22,
+   "carta": [
+    255,
+    214,
+    214
+   ]
+  },
+  {
+   "tipo": "differenze",
+   "testo": [
+    "SPOT 3",
+    "DIFFERENCES"
+   ],
+   "voce": "Can you spot three differences?",
+   "svela": "The star, the gift, and the penguin! Did you get all three?",
+   "risposta": "GOT ALL 3?",
+   "diff": "EASY",
+   "secondi": 9,
+   "scena": [
+    [
+     "1f384",
+     0.2,
+     0.46,
+     396
+    ],
+    [
+     "2b50",
+     0.62,
+     0.14,
+     144
+    ],
+    [
+     "26c4",
+     0.8,
+     0.5,
+     276
+    ],
+    [
+     "1f381",
+     0.42,
+     0.76,
+     180
+    ],
+    [
+     "1f427",
+     0.64,
+     0.8,
+     180
+    ],
+    [
+     "1f6f7",
+     0.2,
+     0.84,
+     180
+    ],
+    [
+     "1f9f8",
+     0.88,
+     0.84,
+     168
+    ]
+   ],
+   "cambi": [
+    [
+     1,
+     "via"
+    ],
+    [
+     3,
+     {
+      "tinta": 120
+     }
+    ],
+    [
+     4,
+     "1f425"
+    ]
+   ]
+  },
+  {
+   "tipo": "cartello",
+   "testo": [
+    "NEXT LEVEL:",
+    "MEDIUM!"
+   ],
+   "voce": "Too easy? Welcome to medium!",
+   "posa": "occhiali",
+   "colore": 2
+  },
+  {
+   "tipo": "intruso",
+   "testo": [
+    "FIND THE ODD",
+    "SNOWMAN"
+   ],
+   "voce": "Which snowman is different?",
+   "svela": "Look! No snowflakes on this one!",
+   "risposta": "NO SNOW!",
+   "diff": "MEDIUM",
+   "base": "2603",
+   "diverso": "26c4",
+   "col": 12,
+   "righe": 4,
+   "posto": 20,
+   "carta": [
+    70,
+    130,
+    215
+   ]
+  },
+  {
+   "tipo": "ombre",
+   "testo": [
+    "FIND THE RIGHT",
+    "SHADOW"
+   ],
+   "voce": "Which shadow is the right one?",
+   "svela": "It's B! The others are facing the wrong way, or leaning!",
+   "risposta": "IT'S B!",
+   "diff": "MEDIUM",
+   "cosa": "26f8",
+   "ombre": [
+    [
+     "26f8",
+     {
+      "specchio": 1
+     }
+    ],
+    [
+     "26f8",
+     {}
+    ],
+    [
+     "26f8",
+     {
+      "ruota": 24
+     }
+    ],
+    [
+     "26f8",
+     {
+      "largo": 1.35
+     }
+    ]
+   ],
+   "giusta": 1
+  },
+  {
+   "tipo": "intruso",
+   "testo": [
+    "FIND THE ODD",
+    "TREE"
+   ],
+   "voce": "One tree is not ready for Christmas!",
+   "svela": "This one has no lights! Somebody help!",
+   "risposta": "NO LIGHTS!",
+   "diff": "MEDIUM",
+   "base": "1f384",
+   "diverso": "1f332",
+   "col": 12,
+   "righe": 4,
+   "posto": 42
+  },
+  {
+   "tipo": "manca",
+   "testo": [
+    "FIND THE",
+    "MISSING PIECE"
+   ],
+   "voce": "Can you fix this puzzle?",
+   "svela": "It's A! Puzzle fixed!",
+   "risposta": "IT'S A!",
+   "diff": "MEDIUM",
+   "foto": "pexels | christmas cookies plate | 7",
+   "buco": [
+    0.5,
+    0.45
+   ],
+   "giusta": 0,
+   "finti": [
+    [
+     0.18,
+     0.3
+    ],
+    [
+     0.62,
+     0.1
+    ],
+    [
+     0.06,
+     0.62
+    ]
+   ]
+  },
+  {
+   "tipo": "segui",
+   "testo": [
+    "WHERE IS",
+    "PANDA?"
+   ],
+   "voce": "Follow Panda! It's faster now!",
+   "svela": "Hee hee! Right here!",
+   "risposta": "PEEKABOO!",
+   "diff": "MEDIUM",
+   "n": 3,
+   "chi": 0,
+   "scambi": 8,
+   "passo": 0.44,
+   "secondi": 3,
+   "seme": 7
+  },
+  {
+   "tipo": "intruso",
+   "testo": [
+    "FIND THE ODD",
+    "STAR"
+   ],
+   "voce": "One star is shining!",
+   "svela": "This one is glowing! Make a wish!",
+   "risposta": "MAKE A WISH!",
+   "diff": "MEDIUM",
+   "base": "2b50",
+   "diverso": "1f31f",
+   "col": 12,
+   "righe": 4,
+   "posto": 31,
+   "carta": [
+    38,
+    52,
+    110
+   ]
+  },
+  {
+   "tipo": "nascosto",
+   "testo": [
+    "FIND THE",
+    "HIDDEN MOUSE"
+   ],
+   "voce": "A little mouse wants a cookie. Where is it?",
+   "svela": "Squeak squeak! There it is!",
+   "risposta": "SQUEAK!",
+   "diff": "MEDIUM",
+   "cosa": "1f42d",
+   "intorno": [
+    "26c4",
+    "1f36a",
+    "2744",
+    "1f514",
+    "1f9f8",
+    "2615",
+    "1f427"
+   ],
+   "dove": [
+    0.31,
+    0.3
+   ]
+  },
+  {
+   "tipo": "zoom",
+   "testo": [
+    "WHAT IS",
+    "THIS?"
+   ],
+   "voce": "What could this be?",
+   "svela": "It's a pine cone! Trees use it to keep their seeds safe!",
+   "risposta": "PINE CONE!",
+   "diff": "MEDIUM",
+   "foto": "pexels | pine cone close up | 11",
+   "punto": [
+    0.62,
+    0.55
+   ],
+   "taglio": [
+    0.5,
+    0.55
+   ],
+   "da": 7,
+   "a": 4
+  },
+  {
+   "tipo": "intruso",
+   "testo": [
+    "FIND THE ODD",
+    "PENGUIN"
+   ],
+   "voce": "One penguin is looking the other way!",
+   "svela": "Hey penguin! Wrong way!",
+   "risposta": "WRONG WAY!",
+   "diff": "MEDIUM",
+   "base": "1f427",
+   "diverso": "1f427",
+   "col": 12,
+   "righe": 4,
+   "posto": 17,
+   "mod": {
+    "specchio": 1
+   },
+   "carta": [
+    70,
+    130,
+    215
+   ]
+  },
+  {
+   "tipo": "conta",
+   "testo": [
+    "HOW MANY",
+    "TEDDY BEARS?"
+   ],
+   "voce": "How many teddy bears do you see?",
+   "svela": "Nine teddy bears! That is a lot of hugs!",
+   "risposta": "9 TEDDIES!",
+   "diff": "MEDIUM",
+   "cosa": "1f9f8",
+   "intorno": [
+    "1f36a",
+    "1f43b",
+    "1f381",
+    "1f98c",
+    "1f9e3",
+    "1f330"
+   ],
+   "quanti": 9,
+   "opzioni": [
+    "8",
+    "9",
+    "10"
+   ],
+   "giusta": 1
+  },
+  {
+   "tipo": "differenze",
+   "testo": [
+    "SPOT 3",
+    "DIFFERENCES"
+   ],
+   "voce": "Three things changed at night. Find them!",
+   "svela": "The moon, the owl, and the glove! Sharp eyes!",
+   "risposta": "SHARP EYES!",
+   "diff": "MEDIUM",
+   "secondi": 9,
+   "notte": 1,
+   "scena": [
+    [
+     "1f319",
+     0.16,
+     0.15,
+     156
+    ],
+    [
+     "1f384",
+     0.8,
+     0.46,
+     408
+    ],
+    [
+     "1f3e0",
+     0.4,
+     0.48,
+     300
+    ],
+    [
+     "1f989",
+     0.62,
+     0.22,
+     132
+    ],
+    [
+     "26c4",
+     0.16,
+     0.64,
+     252
+    ],
+    [
+     "1f9e4",
+     0.46,
+     0.84,
+     156
+    ],
+    [
+     "1f56f",
+     0.64,
+     0.82,
+     156
+    ],
+    [
+     "1f98c",
+     0.88,
+     0.84,
+     168
+    ]
+   ],
+   "cambi": [
+    [
+     0,
+     "1f315"
+    ],
+    [
+     3,
+     "via"
+    ],
+    [
+     5,
+     {
+      "tinta": 90
+     }
+    ]
+   ]
+  },
+  {
+   "tipo": "scegli",
+   "testo": [
+    "WOULD YOU",
+    "RATHER?"
+   ],
+   "voce": "Would you rather ride a dog sled, or a snowmobile?",
+   "svela": "Puppies! I pick the puppies!",
+   "risposta": "PANDA PICKS THIS!",
+   "diff": "BONUS",
+   "a": [
+    "DOG SLED",
+    "pexels | dog sled snow | 1"
+   ],
+   "b": [
+    "SNOWMOBILE",
+    "pexels | snowmobile rider | 2"
+   ],
+   "panda": "a",
+   "secondi": 5
+  },
+  {
+   "tipo": "intruso",
+   "testo": [
+    "FIND THE ODD",
+    "COOKIE"
+   ],
+   "voce": "One cookie is smaller. Not fair!",
+   "svela": "Who took a bite? It was not me. I promise!",
+   "risposta": "TINY COOKIE!",
+   "diff": "MEDIUM",
+   "base": "1f36a",
+   "diverso": "1f36a",
+   "col": 12,
+   "righe": 4,
+   "posto": 38,
+   "mod": {
+    "scala": 0.78
+   }
+  },
+  {
+   "tipo": "memoria",
+   "testo": [
+    "WHAT'S",
+    "GONE?"
+   ],
+   "voce": "Remember all of these. Ready?",
+   "svela": "The candle! Somebody blew it away!",
+   "risposta": "THE CANDLE!",
+   "diff": "MEDIUM",
+   "cose": [
+    "1f56f",
+    "1f385",
+    "1f9e6",
+    "1f36d",
+    "26c4",
+    "1f381",
+    "1f98c",
+    "1f31f"
+   ],
+   "sparito": "1f56f",
+   "guarda": 4.2,
+   "secondi": 5
+  },
+  {
+   "tipo": "coppia",
+   "testo": [
+    "FIND THE",
+    "MATCHING PAIR"
+   ],
+   "voce": "Find the two that match!",
+   "svela": "Two gloves! Now my paws are warm!",
+   "risposta": "TWO GLOVES!",
+   "diff": "MEDIUM",
+   "col": 8,
+   "righe": 3,
+   "cose": [
+    "1f9e4",
+    "1f9e3",
+    "1f9e6",
+    "1f384",
+    "1f381",
+    "1f514",
+    "26c4",
+    "1f385",
+    "1f31f",
+    "1f98c",
+    "1f427",
+    "1f6f7",
+    "1f36d",
+    "2615",
+    "1f9f8",
+    "1f56f",
+    "26f8",
+    "1f36a",
+    "1f989",
+    "1f9c1",
+    "1fa80",
+    "1f941",
+    "1f3bf"
+   ],
+   "seme": 9
+  },
+  {
+   "tipo": "manca",
+   "testo": [
+    "FIND THE",
+    "MISSING PIECE"
+   ],
+   "voce": "Santa lost a piece! Which one?",
+   "svela": "It's D! Santa says thank you!",
+   "risposta": "IT'S D!",
+   "diff": "MEDIUM",
+   "foto": "pexels | santa claus gifts decoration | 5",
+   "buco": [
+    0.1,
+    0.1
+   ],
+   "giusta": 3,
+   "finti": [
+    [
+     0.52,
+     0.3
+    ],
+    [
+     0.14,
+     0.55
+    ],
+    [
+     0.66,
+     0.55
+    ]
+   ]
+  },
+  {
+   "tipo": "cartello",
+   "testo": [
+    "HOW MANY",
+    "SO FAR?"
+   ],
+   "voce": "Halfway! How many did you get? Write it in the comments!",
+   "sotto": "WRITE YOUR SCORE!",
+   "posa": "pollice-su",
+   "colore": 0
+  },
+  {
+   "tipo": "cartello",
+   "testo": [
+    "NOW IT GETS",
+    "HARD!"
+   ],
+   "voce": "Now it gets hard!",
+   "posa": "stupita",
+   "colore": 1
+  },
+  {
+   "tipo": "intruso",
+   "testo": [
+    "FIND THE ODD",
+    "CLOCK"
+   ],
+   "voce": "One clock is wrong!",
+   "svela": "It's half past! Hurry, Santa is coming!",
+   "risposta": "IT'S LATE!",
+   "diff": "HARD",
+   "base": "1f55b",
+   "diverso": "1f567",
+   "col": 12,
+   "righe": 4,
+   "posto": 9,
+   "carta": [
+    255,
+    214,
+    214
+   ]
+  },
+  {
+   "tipo": "nascosto",
+   "testo": [
+    "FIND THE",
+    "HIDDEN DUCK"
+   ],
+   "voce": "Quack! A duck is hiding in here!",
+   "svela": "Found you, ducky!",
+   "risposta": "QUACK!",
+   "diff": "HARD",
+   "cosa": "1f986",
+   "intorno": [
+    "1f384",
+    "1f332",
+    "1f9e3",
+    "1f56f",
+    "1f427",
+    "1f381",
+    "1f9e4"
+   ],
+   "dove": [
+    0.8,
+    0.3
+   ],
+   "seme": 77,
+   "copre": 140
+  },
+  {
+   "tipo": "segui",
+   "testo": [
+    "WHERE IS",
+    "PANDA?"
+   ],
+   "voce": "Four gifts now! Do not blink!",
+   "svela": "You found me again! You are good!",
+   "risposta": "YOU ARE GOOD!",
+   "diff": "HARD",
+   "n": 4,
+   "chi": 2,
+   "scambi": 9,
+   "passo": 0.42,
+   "secondi": 3,
+   "seme": 12
+  },
+  {
+   "tipo": "intruso",
+   "testo": [
+    "FIND THE ODD",
+    "CANDY"
+   ],
+   "voce": "One candy is facing the wrong way!",
+   "svela": "There it is! Sweet!",
+   "risposta": "SWEET!",
+   "diff": "HARD",
+   "base": "1f36c",
+   "diverso": "1f36c",
+   "col": 13,
+   "righe": 5,
+   "posto": 47,
+   "mod": {
+    "specchio": 1
+   }
+  },
+  {
+   "tipo": "zoom",
+   "testo": [
+    "WHAT IS",
+    "THIS?"
+   ],
+   "voce": "Zoom in! What is it?",
+   "svela": "A Christmas ornament! Long ago, people hung apples on the tree!",
+   "risposta": "ORNAMENT!",
+   "diff": "HARD",
+   "foto": "pexels | christmas bauble red | 12",
+   "punto": [
+    0.45,
+    0.55
+   ],
+   "da": 7,
+   "a": 4
+  },
+  {
+   "tipo": "manca",
+   "testo": [
+    "FIND THE",
+    "MISSING PIECE"
+   ],
+   "voce": "This one is tricky. Which piece fits?",
+   "svela": "It's B! Did you get it?",
+   "risposta": "IT'S B!",
+   "diff": "HARD",
+   "foto": "pexels | christmas street snow village | 3",
+   "buco": [
+    0.45,
+    0.46
+   ],
+   "giusta": 1,
+   "finti": [
+    [
+     0.16,
+     0.46
+    ],
+    [
+     0.7,
+     0.46
+    ],
+    [
+     0.4,
+     0.12
+    ]
+   ]
+  },
+  {
+   "tipo": "intruso",
+   "testo": [
+    "FIND THE ODD",
+    "ELF"
+   ],
+   "voce": "One elf is leaning. Naughty elf!",
+   "svela": "Stand up straight, little elf!",
+   "risposta": "NAUGHTY ELF!",
+   "diff": "HARD",
+   "base": "1f9dd",
+   "diverso": "1f9dd",
+   "col": 13,
+   "righe": 5,
+   "posto": 30,
+   "mod": {
+    "ruota": 14
+   },
+   "carta": [
+    196,
+    235,
+    205
+   ]
+  },
+  {
+   "tipo": "ombre",
+   "testo": [
+    "FIND THE RIGHT",
+    "SHADOW"
+   ],
+   "voce": "Which shadow belongs to the sled?",
+   "svela": "It's D! Look at the shape!",
+   "risposta": "IT'S D!",
+   "diff": "HARD",
+   "cosa": "1f6f7",
+   "ombre": [
+    [
+     "1f6f7",
+     {
+      "largo": 1.3
+     }
+    ],
+    [
+     "1f6f7",
+     {
+      "specchio": 1
+     }
+    ],
+    [
+     "1f6f7",
+     {
+      "ruota": 20
+     }
+    ],
+    [
+     "1f6f7",
+     {}
+    ]
+   ],
+   "giusta": 3
+  },
+  {
+   "tipo": "conta",
+   "testo": [
+    "HOW MANY",
+    "PAIRS OF SOCKS?"
+   ],
+   "voce": "How many pairs of socks did Santa lose?",
+   "svela": "Eleven pairs! Poor Santa, cold feet!",
+   "risposta": "11 PAIRS!",
+   "diff": "HARD",
+   "cosa": "1f9e6",
+   "intorno": [
+    "1f9e4",
+    "1f9e3",
+    "1f36d",
+    "1f381",
+    "1f462",
+    "1f9e2"
+   ],
+   "quanti": 11,
+   "opzioni": [
+    "10",
+    "11",
+    "12"
+   ],
+   "giusta": 1,
+   "carta": [
+    70,
+    130,
+    215
+   ]
+  },
+  {
+   "tipo": "intruso",
+   "testo": [
+    "FIND THE ODD",
+    "TEDDY"
+   ],
+   "voce": "One of these is not a toy!",
+   "svela": "That is a real bear! Run!",
+   "risposta": "REAL BEAR!",
+   "diff": "HARD",
+   "base": "1f9f8",
+   "diverso": "1f43b",
+   "col": 13,
+   "righe": 5,
+   "posto": 23
+  },
+  {
+   "tipo": "differenze",
+   "testo": [
+    "SPOT 3",
+    "DIFFERENCES"
+   ],
+   "voce": "Find three differences. Hurry!",
+   "svela": "The snowman flipped, the cookie grew, and the bell is gone!",
+   "risposta": "DID YOU SEE IT?",
+   "diff": "HARD",
+   "secondi": 10,
+   "scena": [
+    [
+     "1f3a0",
+     0.5,
+     0.32,
+     360
+    ],
+    [
+     "1f332",
+     0.12,
+     0.46,
+     276
+    ],
+    [
+     "1f384",
+     0.88,
+     0.46,
+     336
+    ],
+    [
+     "26c4",
+     0.32,
+     0.62,
+     240
+    ],
+    [
+     "1f36a",
+     0.56,
+     0.8,
+     144
+    ],
+    [
+     "1f514",
+     0.7,
+     0.12,
+     132
+    ],
+    [
+     "1f427",
+     0.16,
+     0.84,
+     156
+    ],
+    [
+     "1f381",
+     0.76,
+     0.82,
+     168
+    ],
+    [
+     "1f6f7",
+     0.38,
+     0.88,
+     144
+    ]
+   ],
+   "cambi": [
+    [
+     3,
+     {
+      "specchio": 1
+     }
+    ],
+    [
+     4,
+     {
+      "scala": 1.4
+     }
+    ],
+    [
+     5,
+     "via"
+    ]
+   ]
+  },
+  {
+   "tipo": "scegli",
+   "testo": [
+    "WOULD YOU",
+    "RATHER?"
+   ],
+   "voce": "Build a giant snowman, or have a snowball fight?",
+   "svela": "Snowball fight! Watch your head!",
+   "risposta": "PANDA PICKS THIS!",
+   "diff": "BONUS",
+   "a": [
+    "GIANT SNOWMAN",
+    "pexels | big snowman | 6"
+   ],
+   "b": [
+    "SNOWBALL FIGHT",
+    "pexels | snowball fight | 10"
+   ],
+   "panda": "b",
+   "secondi": 5
+  },
+  {
+   "tipo": "intruso",
+   "testo": [
+    "FIND THE ODD",
+    "SOCKS"
+   ],
+   "voce": "One pair of socks is a different color!",
+   "svela": "These ones! And they smell like cheese!",
+   "risposta": "STINKY SOCKS!",
+   "diff": "HARD",
+   "base": "1f9e6",
+   "diverso": "1f9e6",
+   "col": 13,
+   "righe": 5,
+   "posto": 41,
+   "mod": {
+    "tinta": 22
+   },
+   "carta": [
+    255,
+    214,
+    214
+   ]
+  },
+  {
+   "tipo": "memoria",
+   "testo": [
+    "WHAT'S",
+    "GONE?"
+   ],
+   "voce": "Ten things. Look really, really hard!",
+   "svela": "The violin! No more music!",
+   "risposta": "THE VIOLIN!",
+   "diff": "HARD",
+   "cose": [
+    "1f3bb",
+    "1f3ba",
+    "1f941",
+    "1fa80",
+    "1f9e9",
+    "1f9f8",
+    "1f6f7",
+    "26f8",
+    "1f36d",
+    "1f514"
+   ],
+   "sparito": "1f3bb",
+   "guarda": 5,
+   "secondi": 5
+  },
+  {
+   "tipo": "intruso",
+   "testo": [
+    "FIND THE ODD",
+    "SCARF"
+   ],
+   "voce": "Which scarf is backwards?",
+   "svela": "This one! Try again, Panda!",
+   "risposta": "BACKWARDS!",
+   "diff": "HARD",
+   "base": "1f9e3",
+   "diverso": "1f9e3",
+   "col": 13,
+   "righe": 5,
+   "posto": 15,
+   "mod": {
+    "specchio": 1
+   }
+  },
+  {
+   "tipo": "clip",
+   "nome": "cta-subscribe.mp4"
+  },
+  {
+   "tipo": "cartello",
+   "testo": [
+    "ONLY GENIUSES:",
+    "IMPOSSIBLE!"
+   ],
+   "voce": "Impossible mode! And the very last one is the hardest!",
+   "posa": "dispiaciuta",
+   "colore": 1
+  },
+  {
+   "tipo": "intruso",
+   "testo": [
+    "FIND THE ODD",
+    "SANTA"
+   ],
+   "voce": "One Santa is facing the other way!",
+   "svela": "Wrong way, Santa! The presents are over there!",
+   "risposta": "WRONG WAY!",
+   "diff": "IMPOSSIBLE",
+   "base": "1f385",
+   "diverso": "1f385",
+   "col": 14,
+   "righe": 5,
+   "posto": 52,
+   "mod": {
+    "specchio": 1
+   },
+   "secondi": 8
+  },
+  {
+   "tipo": "manca",
+   "testo": [
+    "FIND THE",
+    "MISSING PIECE"
+   ],
+   "voce": "So many faces! Which piece is missing?",
+   "svela": "It's C! Wow, if you got that one!",
+   "risposta": "IT'S C!",
+   "diff": "IMPOSSIBLE",
+   "foto": "pexels | nutcracker toys christmas | 7",
+   "buco": [
+    0.38,
+    0.4
+   ],
+   "giusta": 2,
+   "finti": [
+    [
+     0.1,
+     0.4
+    ],
+    [
+     0.66,
+     0.4
+    ],
+    [
+     0.38,
+     0.02
+    ]
+   ],
+   "secondi": 8
+  },
+  {
+   "tipo": "segui",
+   "testo": [
+    "WHERE IS",
+    "PANDA?"
+   ],
+   "voce": "Five gifts! Super speed! Good luck!",
+   "svela": "Here I am! Did you follow me?",
+   "risposta": "SUPER EYES!",
+   "diff": "IMPOSSIBLE",
+   "n": 5,
+   "chi": 3,
+   "scambi": 12,
+   "passo": 0.34,
+   "secondi": 3.5,
+   "seme": 21
+  },
+  {
+   "tipo": "nascosto",
+   "testo": [
+    "FIND THE",
+    "HIDDEN SNOWFLAKE"
+   ],
+   "voce": "Find one tiny snowflake!",
+   "svela": "There! Every snowflake has six sides!",
+   "risposta": "SIX SIDES!",
+   "diff": "IMPOSSIBLE",
+   "cosa": "2744",
+   "intorno": [
+    "26c4",
+    "1f427",
+    "1f9ca",
+    "1f9e3",
+    "1f9e4",
+    "1f31f"
+   ],
+   "dove": [
+    0.52,
+    0.7
+   ],
+   "secondi": 8
+  },
+  {
+   "tipo": "intruso",
+   "testo": [
+    "FIND THE ODD",
+    "GLOVES"
+   ],
+   "voce": "One of these is just a little bit tilted!",
+   "svela": "This one! Your eyes are amazing!",
+   "risposta": "AMAZING!",
+   "diff": "IMPOSSIBLE",
+   "base": "1f9e4",
+   "diverso": "1f9e4",
+   "col": 14,
+   "righe": 5,
+   "posto": 24,
+   "mod": {
+    "ruota": 13
+   },
+   "secondi": 8,
+   "carta": [
+    196,
+    235,
+    205
+   ]
+  },
+  {
+   "tipo": "zoom",
+   "testo": [
+    "WHAT IS",
+    "THIS?"
+   ],
+   "voce": "This is super close. What is it?",
+   "svela": "It's a candy cane! On a Christmas tree!",
+   "risposta": "CANDY CANE!",
+   "diff": "IMPOSSIBLE",
+   "foto": "pexels | candy cane | 4",
+   "punto": [
+    0.6,
+    0.42
+   ],
+   "da": 9,
+   "a": 5
+  },
+  {
+   "tipo": "coppia",
+   "testo": [
+    "FIND THE",
+    "MATCHING PAIR"
+   ],
+   "voce": "Thirty-two pictures. Only two match!",
+   "svela": "Two owls! Hoo hoo!",
+   "risposta": "TWO OWLS!",
+   "diff": "IMPOSSIBLE",
+   "col": 8,
+   "righe": 4,
+   "cose": [
+    "1f989",
+    "1f427",
+    "1f986",
+    "1f425",
+    "1f54a",
+    "1f98c",
+    "1f43b",
+    "1f9f8",
+    "1f431",
+    "1f42d",
+    "1f384",
+    "1f332",
+    "1f381",
+    "1f514",
+    "26c4",
+    "1f385",
+    "1f936",
+    "1f9dd",
+    "1f31f",
+    "1f9e3",
+    "1f9e4",
+    "1f9e6",
+    "1f6f7",
+    "26f8",
+    "1f3bf",
+    "1f36d",
+    "1f36c",
+    "1f36a",
+    "2615",
+    "1f56f",
+    "1f9c1"
+   ],
+   "seme": 4,
+   "secondi": 9
+  },
+  {
+   "tipo": "intruso",
+   "testo": [
+    "FIND THE ODD",
+    "REINDEER"
+   ],
+   "voce": "One reindeer has a different color!",
+   "svela": "Got it! I think this one is blushing!",
+   "risposta": "BLUSHING DEER!",
+   "diff": "IMPOSSIBLE",
+   "base": "1f98c",
+   "diverso": "1f98c",
+   "col": 14,
+   "righe": 5,
+   "posto": 60,
+   "mod": {
+    "tinta": 246
+   },
+   "secondi": 8
+  },
+  {
+   "tipo": "conta",
+   "testo": [
+    "HOW MANY",
+    "BELLS?"
+   ],
+   "voce": "Last count! How many bells?",
+   "svela": "Thirteen bells! Ding dong!",
+   "risposta": "13 BELLS!",
+   "diff": "IMPOSSIBLE",
+   "cosa": "1f514",
+   "intorno": [
+    "1f31f",
+    "2b50",
+    "1f425",
+    "1f36a",
+    "1f9c0"
+   ],
+   "quanti": 13,
+   "opzioni": [
+    "12",
+    "13",
+    "14"
+   ],
+   "giusta": 1,
+   "secondi": 8
+  },
+  {
+   "tipo": "ombre",
+   "testo": [
+    "FIND THE RIGHT",
+    "SHADOW"
+   ],
+   "voce": "One of these is the perfect shadow!",
+   "svela": "It's A! Wow, you are a detective!",
+   "risposta": "IT'S A!",
+   "diff": "IMPOSSIBLE",
+   "cosa": "1f98c",
+   "ombre": [
+    [
+     "1f98c",
+     {}
+    ],
+    [
+     "1f98c",
+     {
+      "largo": 1.18
+     }
+    ],
+    [
+     "1f98c",
+     {
+      "ruota": -12
+     }
+    ],
+    [
+     "1f98c",
+     {
+      "specchio": 1
+     }
+    ]
+   ],
+   "giusta": 0
+  },
+  {
+   "tipo": "differenze",
+   "testo": [
+    "SPOT 3",
+    "DIFFERENCES"
+   ],
+   "voce": "Final differences. Only geniuses find them all!",
+   "svela": "The house, the candy, and the star! Genius!",
+   "risposta": "GENIUS!",
+   "diff": "IMPOSSIBLE",
+   "secondi": 11,
+   "notte": 1,
+   "scena": [
+    [
+     "1f3e0",
+     0.3,
+     0.46,
+     312
+    ],
+    [
+     "1f384",
+     0.66,
+     0.44,
+     360
+    ],
+    [
+     "2b50",
+     0.88,
+     0.16,
+     108
+    ],
+    [
+     "1f332",
+     0.08,
+     0.5,
+     216
+    ],
+    [
+     "1f36d",
+     0.48,
+     0.8,
+     144
+    ],
+    [
+     "26c4",
+     0.88,
+     0.58,
+     228
+    ],
+    [
+     "1f427",
+     0.14,
+     0.82,
+     156
+    ],
+    [
+     "1f381",
+     0.68,
+     0.84,
+     156
+    ],
+    [
+     "1f9f8",
+     0.32,
+     0.84,
+     156
+    ],
+    [
+     "1f319",
+     0.1,
+     0.14,
+     132
+    ]
+   ],
+   "cambi": [
+    [
+     0,
+     {
+      "specchio": 1
+     }
+    ],
+    [
+     4,
+     {
+      "tinta": 128
+     }
+    ],
+    [
+     2,
+     {
+      "ruota": 36
+     }
+    ]
+   ]
+  },
+  {
+   "tipo": "intruso",
+   "testo": [
+    "FIND THE ODD",
+    "SNOWFLAKE"
+   ],
+   "voce": "One snowflake is a bit smaller!",
+   "svela": "Found it! You are unstoppable!",
+   "risposta": "UNSTOPPABLE!",
+   "diff": "IMPOSSIBLE",
+   "base": "2744",
+   "diverso": "2744",
+   "col": 14,
+   "righe": 5,
+   "posto": 18,
+   "mod": {
+    "scala": 0.82
+   },
+   "secondi": 9,
+   "carta": [
+    38,
+    52,
+    110
+   ]
+  },
+  {
+   "tipo": "nascosto",
+   "testo": [
+    "FIND THE",
+    "HIDDEN HEDGEHOG"
+   ],
+   "voce": "Last hidden animal! Find the hedgehog!",
+   "svela": "There! What a cutie!",
+   "risposta": "SO CUTE!",
+   "diff": "IMPOSSIBLE",
+   "cosa": "1f994",
+   "intorno": [
+    "1f330",
+    "1f36a",
+    "1f9f8",
+    "1f43b",
+    "1f98c",
+    "1f9e3"
+   ],
+   "dove": [
+    0.17,
+    0.62
+   ],
+   "secondi": 9
+  },
+  {
+   "tipo": "intruso",
+   "testo": [
+    "FIND THE FAKE",
+    "PANDA"
+   ],
+   "voce": "The last one! One of these pandas is an impostor!",
+   "svela": "It's a bear in disguise! Nice try, bear!",
+   "risposta": "FAKE PANDA!",
+   "diff": "IMPOSSIBLE",
+   "base": "1f43c",
+   "diverso": "panda-finto",
+   "col": 14,
+   "righe": 5,
+   "posto": 38,
+   "secondi": 10,
+   "carta": [
+    196,
+    235,
+    205
+   ]
+  },
+  {
+   "tipo": "cartello",
+   "testo": [
+    "HOW MANY DID",
+    "YOU FIND?"
+   ],
+   "voce": "How many did you find? Tell us in the comments!",
+   "sotto": "TELL US IN THE COMMENTS!",
+   "posa": "pollice-su",
+   "colore": 0
+  },
+  {
+   "tipo": "clip",
+   "nome": "outro.mp4"
+  }
+ ],
+ "livelli_scritta": "60 LEVELS"
+}

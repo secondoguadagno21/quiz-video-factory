@@ -102,6 +102,7 @@ Valgono per OGNI video e OGNI sessione. Non si derogano senza un ordine esplicit
 - Se la voce non è disponibile: **solo musica di sottofondo** + effetti QDI
   (`assets/sfx`: pop alla domanda, click a ogni numero della barra, brillio alla
   risposta giusta, whoosh sui cartelli). Mai video muti.
+- **Regola fissa sulla musica (Secondo, 16/12/2026)**: la musica di sottofondo si prende **sempre e solo** da `00 MUSICA` (decisione di David, 16/12/2026). Mai crearla col programma, mai scaricarne altra. Si **variano e si mescolano** brani e gruppi diversi nello stesso video, partendo da quelli usati meno di recente. Citazione in descrizione se il Word la chiede.
 - Musica: sul PC dall'archivio `..\00 MUSICA` (gruppo ALLEGRA; NATALE se il titolo parla di Natale;
   altro gruppo col campo `"musica_gruppo"` nel quiz). Nel cloud e per i quiz già fatti da `assets/musica`.
   Le citazioni Creative Commons entrano da sole in descrizione. Sempre **a rotazione**: ogni quiz
@@ -272,7 +273,9 @@ Da sfruttare per i temi in tendenza (Natale, film, TV, cartoni). Modello: Fun Qu
 - Quiz in `quiz/en/`. Voce: `python panda.py importa_voce.py quiz/en/x.json --gemini --trascrivi`; video: `python panda.py build.py quiz/en/x.json --formato youtube`;
   copertine `copertina_panda.py`; testi `testi_panda.py`. Curiosità detta a voce in OGNI risposta. **Caricamento**: `python pubblica_panda.py "<cartella>" --programma "AAAA-MM-GG HH:MM"` (chiave separata `YT_PANDA_REFRESH_TOKEN` nel `.env`; si ferma se il canale non è Panda). Solo dopo l'ok di Secondo. Mai `pubblica.py` per Panda.
 - **Say the Word on Beat** (`say_the_word.py`): 4 parole per livello, 5 giri; le 4 parole in fila, dette ad alta voce, formano una **frase buffa**
-  svelata alla fine in inglese corretto (cat-eight-hot-dog = "The cat ate a hot dog!"). Musica creata dal programma, mai basi di altri.
+  svelata alla fine in inglese corretto (cat-eight-hot-dog = "The cat ate a hot dog!"). La prima puntata ha la musica creata dal programma;
+  **dalla prossima la base è un brano di `00 MUSICA`** (colonna "battiti" del catalogo): `say_the_word.py` va adattato prima di farne un'altra.
 - **Famiglia di canali (Secondo, 16/12/2026)**: Panda e Quiz Italia hanno stesso stile e font; cambiano solo i colori (Panda azzurro e rosso).
-- **Giochi a immagini** (`gioco_immagini.py`, battute con `registra_battute.py`): intruso, ombra, pezzo mancante, oggetto nascosto, scelta fra 2 foto. L'immagine è il gioco: niente versioni a solo testo.
+- **Giochi a immagini** (`gioco_immagini.py`, battute con `registra_battute.py`): intruso, ombra, pezzo mancante, oggetto nascosto, scelta fra 2 foto,
+  conta, coppia uguale, memoria, segui il regalo, differenze, zoom. Musica dall'archivio (campo `musica`: titoli o gruppi). Copertine: `copertina_odd.py`. L'immagine è il gioco: niente versioni a solo testo.
 - Cause della sospensione, idee recuperabili e cosa fare alla risposta di YouTube: `YOUTUBE\01 CANALI ATTIVI\Ultimate Panda Quiz\PIANO DI RIENTRO - leggere prima.md`.
