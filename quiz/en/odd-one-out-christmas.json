@@ -1,10 +1,10 @@
-{
+{ "anteprime": [[1.5, 9, 1.5], [2.55, 20, 2.6], [3.55, 60, 1.5]], "via": 5.65,
  "titolo": [
   "FIND THE ODD",
   "ONE OUT!"
  ],
  "sottotitolo": "CHRISTMAS EDITION",
- "voce_titolo": "Can you find the odd one out? Christmas edition! Let's go!",
+ "voce_titolo": "Can you find the odd one out? Christmas edition! And the very last one is the hardest! Let's go!",
  "voci": "assets/brand-panda/voce-natale",
  "secondi": 6.5,
  "tempi": {

@@ -340,12 +340,24 @@ def marchio(k, t):                                               # presentazione
     for i, (x, c) in enumerate(l.get("punti", [["MORE FUN", "1f602"], ["MORE GAMES", "1f9e9"], ["YOU PLAY!", "1f3c6"]])):
         q = rimbalzo(t, m+(l["dur"]-m)*(.42+.14*i), .35); y = 775; X = 925+i*360; posa(im, pillola(x, 340, 104, ((39, 170, 90), (255, 140, 0), (140, 40, 220))[i], B), X, y+75, q); posa(im, emoji(c, 130), X, y-45+8*math.sin(t*5+i), q, 8*math.sin(t*4+i))
     return neve_chiude(lampo(im, 1-u/.2) if u < .2 else im, l["dur"]-t)
+def anteprima(n, t0, t):                                         # un pezzo di gioco vero dentro il gancio, senza numero e senza soluzione
+    k = next(i for i, l in enumerate(L) if l.get("num") == n); l = L[k]; im = fondo(n-1, t0+t); gioco(im, k, min(t0+t, l["sv"]-.05)); posa(im, titolo(k), 960, 94, 1+.02*math.sin(t*8))
+    posa(im, pillola(l["diff"]+"!", 130+75*len(l["diff"]), 132, DC[l["diff"]], B), 960, 985, rimbalzo(t, .04, .25)*(1+.03*math.sin(t*9)))
+    z = 1.0+.03*lim(t/1.5); w, h = W/z, H/z; return im.resize((W, H), Image.BICUBIC, box=((W-w)/2, (H-h)/2, (W+w)/2, (H+h)/2))
 def sigla(T):
+    """Gancio. Con "anteprime" ([[inizio, livello, secondo del livello], ...]) le scene cambiano ogni 1-2 secondi; "via" = quando parte il cartello finale."""
+    for a, n, t0 in reversed(Q.get("anteprime", [])):
+        if T >= Q.get("via", 1e9): break
+        if T >= a: t = T-a; im = anteprima(n, t0, t); return lampo(im, .8*(1-t/.14)) if t < .14 else im
+    if T >= Q.get("via", 1e9):
+        t = T-Q["via"]; im = fondo(1, t); coriandoli(im, t, .05, 1280, 420, 130); posa(im, panda("risata", 860), 450, 600+14*math.sin(t*8), rimbalzo(t, 0, .3), 4*math.sin(t*6))
+        posa(im, testo(Q["livelli_scritta"], "B", w=940), 1290, 340, rimbalzo(t, .02, .3)); posa(im, testo("LET'S GO!", "G", w=1000), 1290, 640, rimbalzo(t, .15, .3)*(1+.03*math.sin(t*10))); im = lampo(im, .8*(1-t/.14)) if t < .14 else im
+        return neve_chiude(im, INTRO-T)
     im = fondo(2, T)
     for i, c in enumerate(Q.get("intro_emoji", ["1f385", "1f384", "1f381", "26c4", "1f36a", "1f514"])): posa(im, emoji(c, 170), (130, 1800, 1810, 745, 110, 1800)[i], (140, 130, 985, 110, 960, 520)[i]+14*math.sin(T*3+i), rimbalzo(T, .1+i*.06), 10*math.sin(T*2.5+i))
     posa(im, panda("stupita" if T < 1.6 else "risata", 800), 470, 600+10*math.sin(T*7), rimbalzo(T, 0), 3*math.sin(T*6)); a, b = Q["titolo"]
-    posa(im, testo(a, "B", w=930), 1280, 220, rimbalzo(T, .1)); posa(im, testo(b, "G", w=830), 1280, 440, rimbalzo(T, .35)*(1+.02*math.sin(T*8))); posa(im, pillola(Q["sottotitolo"], 760, 124, (39, 170, 90), B), 1280, 645, rimbalzo(T, .8))
-    if Q.get("livelli_scritta"): posa(im, testo(Q["livelli_scritta"], "R", h=180), 1290, 865, rimbalzo(T, 1.3)*(1+.03*math.sin(T*9)))
+    posa(im, testo(a, "B", w=930), 1280, 220, rimbalzo(T, .1)); posa(im, testo(b, "G", w=830), 1280, 440, rimbalzo(T, .35)*(1+.02*math.sin(T*8))); posa(im, pillola(Q["sottotitolo"], 760, 124, (39, 170, 90), B), 1280, 645, rimbalzo(T, .4 if "anteprime" in Q else .8))
+    if Q.get("livelli_scritta") and "anteprime" not in Q: posa(im, testo(Q["livelli_scritta"], "R", h=180), 1290, 865, rimbalzo(T, 1.3)*(1+.03*math.sin(T*9)))
     return neve_chiude(im, INTRO-T)
 def finale(t):
     im = fondo(0, t); coriandoli(im, t, .1, 1280, 400, 130); posa(im, panda("pollice-su" if t > 1.2 else "risata", 800), 470, 600+10*math.sin(t*7), rimbalzo(t, 0), 3*math.sin(t*6))
@@ -436,7 +448,7 @@ def suono(out, base):
 ENC = ["-r", str(FPS), "-c:v", "libx264", "-crf", "20", "-preset", "medium", "-pix_fmt", "yuv420p", "-video_track_timescale", "15360"]
 def pezzo_video(q, dur, pool):
     """Monta un pezzo solo se non c'e' gia' uguale in .tmp/gioco."""
-    d = os.path.join(C.QF, ".tmp", "gioco"); os.makedirs(d, exist_ok=True); l = L[q] if isinstance(q, int) else {x: Q.get(x) for x in ("titolo", "sottotitolo", "livelli_scritta", "intro_emoji")}
+    d = os.path.join(C.QF, ".tmp", "gioco"); os.makedirs(d, exist_ok=True); l = L[q] if isinstance(q, int) else {x: Q.get(x) for x in ("titolo", "sottotitolo", "livelli_scritta", "intro_emoji")+(("anteprime", "via") if "anteprime" in Q else ())}
     f = os.path.join(d, hashlib.sha1(json.dumps([q, l, dur, Q.get("versione", 1)], sort_keys=True).encode()).hexdigest()[:14]+".mp4")
     if os.path.exists(f): return f
     if l.get("tipo") == "clip": subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", l["file"], "-an", "-vf", f"scale={W}:{H},fps={FPS},tpad=stop_mode=clone:stop_duration=1", "-t", f"{dur:.4f}"]+ENC+[f+".tmp.mp4"], check=True)
@@ -465,4 +477,4 @@ if __name__ == "__main__":
         if DFINE: F.append(pezzo_video("finale", DFINE, pool))
     lista = out+".txt"
     with open(lista, "w", encoding="utf-8") as h: h.writelines("file '"+x.replace("\\", "/")+"'\n" for x in F)
-    subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", lista, "-i", out+".wav", "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-af", "alimiter=limit=0.62:level=false", "-c:a", "aac", "-aac_coder", "fast", "-b:a", "192k", "-shortest", "-movflags", "+faststart", out], check=True); print("fatto", out)
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", lista, "-i", out+".wav", "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-af", "alimiter=limit=0.56:level=false", "-c:a", "aac", "-aac_coder", "fast", "-b:a", "192k", "-shortest", "-movflags", "+faststart", out], check=True); print("fatto", out)
