@@ -45,7 +45,12 @@ Non due video di fila con lo stesso gioco. In un quiz lungo, un minigioco divers
 - **Quiz misto con scene di film**: regole e limiti in `CLAUDE.md`.
 
 ## 3. Struttura del video
-- Gancio di 4-5 secondi con la sfida, niente saluti, sempre diverso; prima domanda entro 10 secondi; la sigla solo a un cambio livello.
+- **Gancio (David, 16/12/2026, dall'analisi dei suoi 2 video migliori di Panda)**: 6-8 secondi, niente saluti, prima domanda entro 10 secondi, sigla solo a un cambio livello.
+  1. **Le prime parole dette e scritte sono il nome del quiz** (parola chiave del titolo): "Quiz di cultura generale!", "Would You Rather, Junk Food Edition!".
+  2. **Cosa si fa**: numero di domande, livelli o giochi ("50 domande: facile, medio, difficile", "indovina l'attore, indovina la voce").
+  3. **Sfida e via**: "Sei pronto? Via!". Frasi sempre diverse da un video all'altro.
+  - **Una scena nuova ogni 1,5-2 secondi** (4-5 scene), prese dal gioco vero: una domanda con foto, un'immagine da indovinare, un personaggio. Non un cartello fermo.
+  - Niente "iscriviti" nei primi 30 secondi.
 - Difficoltà che cresce; l'ultima è la più difficile e si annuncia a metà video.
 - Curiosità vera in ogni risposta, mai la semplice ripetizione della risposta. In italiano Kira dice le 10-15 più belle, su Panda tutte.
 - 3-4 "Chi preferisci?" con due sole scelte, ognuna con un'azione diversa. Iscriviti verso i 3/4, pagella o punteggio alla fine.

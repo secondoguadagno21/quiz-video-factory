@@ -151,6 +151,7 @@ Valgono per OGNI video e OGNI sessione. Non si derogano senza un ordine esplicit
   "50 domande per veri esperti", "L'esame di quinta elementare del 1960: tu lo passeresti?",
   "Sei italiano? Allora devi sapere queste 50 risposte". Parole forti nei titoli: indovina, 50 domande,
   quanto ne sai, in 3 secondi, solo i veri esperti, riesci, davvero, sfida.
+- **Gancio: vale la formula della sezione 3 di `REGOLE-COMUNI-QUIZ.md`** (nome del quiz nelle prime parole, 6-8 s, scene diverse ogni 2 s; 16/12/2026).
 - **Gancio** (`"voce": {"hook"}`): niente "Benvenuto", al massimo 10-12 parole (4-5 secondi): tema con la
   parola chiave + sfida (es. "L'esame di quinta elementare: cinquanta domande. Tu lo passi? Via!"). Il "resta
   fino alla fine, l'ultima è la più difficile" non va più nel gancio: lo dice Kira in mezzo al video.
