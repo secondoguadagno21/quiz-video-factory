@@ -109,7 +109,7 @@ Valgono per OGNI video e OGNI sessione. Non si derogano senza un ordine esplicit
 - Consegna: stereo 44,1 kHz, −14 LUFS.
 
 ## Calendario e approvazione (decisi da Secondo il 10/12/2026)
-- **Dal 21/12/2026 4 quiz lunghi a settimana: lunedì 18:00, mercoledì 18:00, venerdì 18:00, sabato 16:00** (deciso da Secondo il
+- **Dal 16/12/2026 4 quiz lunghi a settimana: lunedì 18:00, mercoledì 18:00, venerdì 18:00, sabato 16:00** (deciso da Secondo il
   16/12/2026; prima erano 3: lunedì, giovedì, sabato). Orari e durata dall'analisi dei
   concorrenti (`notizie-video-factory/scripts/concorrenti.py`, 10/12/2026): i video andati meglio escono
   di sabato e giovedì, verso le 16-18, e durano 10-15 minuti.
