@@ -406,7 +406,7 @@ def suono(out, base):
     x = np.tanh(x*.9)[:int(DUR*SR)]; f = int(.5*SR); x[-f:] *= np.linspace(1, 0, f)[:, None]
     com = ["ffmpeg", "-hide_banner", "-y", "-f", "f32le", "-ar", str(SR), "-ac", "2", "-i", "-"]; dati = x.astype(np.float32).tobytes()
     I = float(re.findall(r"I:\s+(-?[\d.]+) LUFS", subprocess.run(com+["-af", "ebur128", "-f", "null", "-"], input=dati, capture_output=True).stderr.decode("utf8", "ignore"))[-1])
-    subprocess.run(com+["-v", "error", "-af", f"volume={-13.8-I:.2f}dB,alimiter=limit=0.8:level=false", "-ar", "44100", out], input=dati, check=True)
+    subprocess.run(com+["-v", "error", "-af", f"volume={-13.8-I:.2f}dB,alimiter=limit=0.68:level=false", "-ar", "44100", out], input=dati, check=True)
     cit = list(dict.fromkeys(c for _, b in usati if (c := A.citazione(b)))); open(base+".citazioni.txt", "w", encoding="utf-8").write("\n".join(cit)); print("musica:", [(f"{int(a)//60}:{int(a)%60:02d}", b) for a, b in usati]); print("citazioni:", cit)
 
 ENC = ["-r", str(FPS), "-c:v", "libx264", "-crf", "20", "-preset", "medium", "-pix_fmt", "yuv420p", "-video_track_timescale", "15360"]
