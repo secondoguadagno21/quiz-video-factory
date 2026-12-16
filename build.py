@@ -13,9 +13,10 @@ import json, os, re, subprocess, sys, textwrap, shutil, argparse, time
 import grafica, voce, schermate
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
-TMP  = os.path.join(ROOT, ".tmp")
-REL  = ".tmp"          # i filtri ffmpeg vedono solo percorsi relativi: su Windows
-                       # "C:/..." ha i due punti, che per ffmpeg separano le opzioni
+REL  = os.environ.get("QDI_TMP", ".tmp")   # QDI_TMP=.tmp_x: due montaggi insieme senza cancellarsi i pezzi
+TMP  = os.path.join(ROOT, REL)
+# i filtri ffmpeg vedono solo percorsi relativi: su Windows
+# "C:/..." ha i due punti, che per ffmpeg separano le opzioni
 AUDIO_EXT = (".mp3", ".m4a", ".wav", ".aac", ".ogg")
 REG_MUSICA = os.path.join(ROOT, "musica-usata.json")
 
@@ -174,7 +175,22 @@ class Factory:
         """Righe e corpo perche' il testo stia in un riquadro (larg e alt in parti di schermo)."""
         return grafica.riquadro(testo, self.f[chiave], size, self.W * larg, self.H * alt)
 
-    def righe(self, tag, lines, font, size, color, y0, lh, bordo=0):
+    def geo_foto(self, soluzione=False):
+        """Misure delle scene con la foto (16:9): foto a sinistra, a destra le 4 risposte in colonna o quella giusta."""
+        W, H, G = self.W, self.H, self.G
+        m = G["opt_x0"]; fw, fh = int(W*0.465), int(H*0.625); x = m + fw + int(W*0.016); w = W - m - x
+        return dict(G, foto=(m, int(H*0.345), fw, fh), card=(w, int(H*(0.165 if soluzione else 0.103))), gap=(0, int(H*0.012)),
+                    opt_x0=x, opt_y0=int(H*(0.36 if soluzione else 0.345)), cols=1, barra_qdi=(x, int(H*0.80), w))
+
+    def png_foto(self, tag, src):
+        x, y, w, h = self.G["foto"]; nome = f"foto_{tag}.png"
+        pad = grafica.foto(os.path.join(ROOT, src), w, h, self.c, os.path.join(TMP, nome))
+        return (f"{REL}/{nome}", x - pad, y - pad)
+
+    def con_foto(self, src):
+        return bool(src) and self.grandi and os.path.exists(os.path.join(ROOT, src))
+
+    def righe(self, tag, lines, font, size, color, y0, lh, bordo=0, cx="w/2"):
         """Un drawtext per riga: solo cosi' ogni riga e' davvero centrata."""
         out = []
         b = f":borderw={bordo}:bordercolor=black@0.6" if bordo else ""
@@ -182,7 +198,7 @@ class Factory:
             tf = txtfile(f"{tag}_{i}.txt", ln)
             # expansion=none: un "78%" nel testo e' testo, non un comando di drawtext
             out.append(f"drawtext=fontfile='{font}':textfile='{tf}':expansion=none:fontsize={size}"
-                       f":fontcolor={color}{b}:y_align=font:x=(w-tw)/2:y={y0 + i*lh}")
+                       f":fontcolor={color}{b}:y_align=font:x={cx}-tw/2:y={y0 + i*lh}")
         return out
 
     def opzioni(self, tag, opzioni, giusta=None):
@@ -235,7 +251,7 @@ class Factory:
     def png_card(self, tag, i, testo, stato, corpo=None):
         G = self.G
         cw, ch = G["card"]; gx, gy = G["gap"]
-        cols = 2 if self.layout == "griglia" else 1
+        cols = G.get("cols") or (2 if self.layout == "griglia" else 1)
         r, col = divmod(i, cols)
         x = G["opt_x0"] + col*(cw + gx); y = G["opt_y0"] + r*(ch + gy)
         nome = f"card_{tag}_{i}_{stato}.png"
@@ -503,7 +519,14 @@ class Factory:
         t = self.c.get("tinte_sfondo") or [0]
         return t[idx % len(t)]
 
-    def domanda(self, idx, q, opzioni, dur, frase=None):
+    def domanda(self, idx, q, opzioni, dur, frase=None, img=None):
+        """img: foto da guardare mentre si risponde, a sinistra delle quattro card."""
+        if not self.con_foto(img): return self._domanda(idx, q, opzioni, dur, frase)
+        G0 = self.G
+        try: self.G = self.geo_foto(); return self._domanda(idx, q, opzioni, dur, frase, img)
+        finally: self.G = G0
+
+    def _domanda(self, idx, q, opzioni, dur, frase=None, img=None):
         G, c, f = self.G, self.c, self.f
         # la domanda riempie lo spazio fra il numero e le risposte, senza mai uscirne
         rq, qfs = self.adatta(q, "domanda", G["q_fs"], G["q_larg"], G["q_alt"])
@@ -521,6 +544,7 @@ class Factory:
         # ogni card entra con un rimbalzo (piccola -> 112% -> 100%)
         liv += [self.anima(self.png_card(f"q{idx}", i, op, "neutra", self.corpo(opzioni)), grafica.POP, f"pq{idx}_{i}")
                 + (entra[i],) for i, op in enumerate(opzioni)]
+        if img: liv.append(self.anima(self.png_foto(f"q{idx}", img), grafica.POP, f"fq{idx}") + (0.15,))
         ev = [("domanda", 0)] + [("tick", t) for t in entra] + ([("voce:" + v, 0.25)] if v else [])
         if self.R["barra"]:
             # la barra QDI ha gia' i numeri 5-4-3-2-1: tick a ogni numero
@@ -536,7 +560,34 @@ class Factory:
         return self.render(f"10_q{idx:04d}.mp4", dur, vf, audio=a, barra=True, livelli=liv,
                            tinta=self.tinta(idx))
 
-    def risposta(self, idx, q, opzioni, giusta, dur, spiega=None, frase=None):
+    def soluzione(self, idx, q, opzioni, giusta, dur, spiega, frase, img):
+        """Risposta con la foto: la persona, il luogo o la cosa a sinistra; a destra la card verde e la curiosita'."""
+        G0 = self.G
+        try:
+            self.G = G = self.geo_foto(True); c, f = self.c, self.f
+            rq, qfs = self.adatta(q, "domanda", G["q_fs"], G["q_larg"], G["q_alt"])
+            qy = G["q_y"] + max(0, int(self.H * G["q_alt"] - len(rq) * qfs * 1.12) // 2)
+            vf = self.righe(f"rt{idx}", rq, f["domanda"], qfs, f"{c['testo']}@0.8", qy, int(qfs * 1.12), bordo=5)
+            cw, ch = G["card"]; x, y = G["opt_x0"], G["opt_y0"]
+            y0 = y + ch + int(self.H*0.03); alt = G["foto"][1] + G["foto"][3] - y0
+            rk, kfs = self.adatta(spiega or voce.T["giusta"], "titolo", G["ok_fs"], cw / self.W, alt / self.H)
+            vf += self.righe(f"rok{idx}", rk, f["titolo"], kfs, c["accento"], y0 + max(0, int(alt - len(rk)*kfs*1.12)//2),
+                             int(kfs*1.12), bordo=5, cx=x + cw//2)
+            nome = f"card_s{idx}.png"
+            _, pad = grafica.card(cw, ch, "ABCD"[giusta], opzioni[giusta], "giusta", c, f, os.path.join(TMP, nome), self.corpo([opzioni[giusta]]))
+            liv = [self.png_badge(idx + 1) + (None,),
+                   self.anima(self.png_foto(f"r{idx}", img), grafica.POP, f"fr{idx}") + (0.05,),
+                   self.anima((f"{REL}/{nome}", x - pad, y - pad), grafica.POP, f"ps{idx}") + (0.0,)]
+            pat, w_, h_ = self.seq_coriandoli()
+            liv.append((pat, x + cw//2 - w_//2, y + ch//2 - h_//2, 0.05))
+            v, vd = self.parla(frase or voce.frase_risposta(opzioni, giusta))
+            dur = max(dur + 0.4, 1.8 + len(spiega or "") / 16, vd + 0.9 if v else 0)
+            a = self.suoni(f"a_r{idx}", dur, [("giusta", 0)] + ([("voce:" + v, 0.35)] if v else []))
+            return self.render(f"20_r{idx:04d}.mp4", dur, vf, audio=a, livelli=liv, tinta=self.tinta(idx))
+        finally: self.G = G0
+
+    def risposta(self, idx, q, opzioni, giusta, dur, spiega=None, frase=None, img=None):
+        if self.con_foto(img): return self.soluzione(idx, q, opzioni, giusta, dur, spiega, frase, img)
         G, c, f = self.G, self.c, self.f
         rq, qfs = self.adatta(q, "domanda", G["q_fs"], G["q_larg"], G["q_alt"])
         qy = G["q_y"] + max(0, int(self.H * G["q_alt"] - len(rq) * qfs * 1.12) // 2)
@@ -769,9 +820,9 @@ def main():
         if i == 0 and not cap: fac.capitoli.append((0.0, voce.T["cap_inizio"]))
         if i % 10 == 0 or len(dom) <= 10:
             print(f"  domanda {i+1}/{len(dom)}", flush=True)
-        segs.append(fac.domanda(i, d["q"], d["opzioni"], t["domanda"], voce.frase_domanda_di(d)))
+        segs.append(fac.domanda(i, d["q"], d["opzioni"], t["domanda"], voce.frase_domanda_di(d), d.get("img_domanda")))
         segs.append(fac.risposta(i, d["q"], d["opzioni"], d["giusta"],
-                                 t["risposta"], d.get("spiegazione"), voce.frase_risposta_di(d)))
+                                 t["risposta"], d.get("spiegazione"), voce.frase_risposta_di(d), d.get("img_risposta")))
     fine = fac.clock
     voti = voce.pagella({**data, "domande": dom}) if yt else None
     if voti:

@@ -91,7 +91,7 @@
         "NATALE?"
       ],
       "sfida_b": "QUANTO NE SAI SUL NATALE?",
-      "domanda": 39,
+      "domanda": 1,
       "faccia_b": "1f385",
       "emoji_a": [
         "1f384",
@@ -102,9 +102,10 @@
       "emoji_c": "1f384",
       "pillola_y": 520,
       "pillola_size": 110,
-      "faccia_c": "1f385"
+      "faccia_c": "1f385",
+      "foto_b": "assets/bonus/quanto-ne-sai-natale/d02d.jpg"
     },
-    "crediti_foto": "Foto: Marcelo Verfe / Pexels; Gustavo Peres / Pexels; Bojána Noémi Molnár / Pexels; Bich Tran / Pexels; Johannes Plenio / Pexels; Katie Barget / Pexels"
+    "crediti_foto": "Foto: Wittylama / Wikimedia Commons (CC BY-SA 4.0, modificata); Walther Otto Müller / Wikimedia Commons (Public domain, modificata); Parzi / Wikimedia Commons (Public domain, modificata); SconosciutoUnknown author / Wikimedia Commons (Public domain, modificata); Luca Aless / Wikimedia Commons (CC BY-SA 4.0, modificata); J. Gurney / Wikimedia Commons (Public domain, modificata); Ellen  Forsyth / Wikimedia Commons (CC BY-SA 2.0, modificata); David Shankbone / Wikimedia Commons (Public domain, modificata); Jacopo Palma il Giovane / Wikimedia Commons (Public domain, modificata); John Leech / Wikimedia Commons (Public domain, modificata); kallerna / Wikimedia Commons (CC BY-SA 4.0, modificata); Berthold Werner / Wikimedia Commons (CC BY-SA 3.0, modificata); John Mathew Smith &amp; www.celebrity-photos.com from Laurel / Wikimedia Commons (CC BY-SA 2.0, modificata); Steve-081 / Wikimedia Commons (Public domain, modificata); Leonhard Lenz / Wikimedia Commons (CC0, modificata); Adri08 / Wikimedia Commons (CC BY-SA 3.0, modificata); trolvag / Wikimedia Commons (CC BY-SA 3.0, modificata); Anneke_B / Wikimedia Commons (CC BY-SA 2.0, modificata); Imperial War Museum / Wikimedia Commons (Public domain, modificata); from Franklin D. Roosevelt Library, Public Domain Photograph / Wikimedia Commons (Public domain, modificata); ChrisBrayPhotography / Wikimedia Commons (CC BY-SA 4.0, modificata); Sunshine city / Wikimedia Commons (CC BY 2.0, modificata); Charlemagne. Autorité émettrice de monnaie / Wikimedia Commons (Public domain, modificata); Pexels: Marcelo Verfe, Gustavo Peres, Bojána Noémi Molnár, Bich Tran, Johannes Plenio, Katie Barget, Diogo Miranda, Aleksandr Unikovskiy, Pavel Danilyuk, Pixabay, Suki Lee, Sóc Năng Động, A. G. Rosales, Jonathan Meyer, Anna Holodna, Petr Ganaj, Denisa Lesniaková, Amar  Preciado, Sebastian Luna, CGXL MEDIA, David Levinson, Gerardo Pantoja, Manish Jain, Bruna Santos, Andrei  Sosnovskii, Terrance Barksdale, freestocks.org, Ben Mack, Valentin Ivantsov, Adam Zamczyk, Jabez Cutamora"
   },
   "domande": [
     {
@@ -128,7 +129,11 @@
       ],
       "giusta": 2,
       "spiegazione": "In milanese si dice panetton",
-      "voce_risposta": "Risposta C: Milano! Laggiù lo chiamano panettòn!"
+      "voce_risposta": "Risposta C: Milano! In milanese si dice panettòn!",
+      "foto_domanda": "pexels | panettone",
+      "foto_risposta": "pexels | Milan cathedral",
+      "img_domanda": "assets/bonus/quanto-ne-sai-natale/d02d.jpg",
+      "img_risposta": "assets/bonus/quanto-ne-sai-natale/d02r.jpg"
     },
     {
       "q": "Chi traina la slitta di Babbo Natale?",
@@ -140,7 +145,9 @@
       ],
       "giusta": 1,
       "spiegazione": "Anche le renne femmine hanno le corna",
-      "voce_risposta": "Risposta B: Le renne! E pensa: anche le femmine hanno le corna!"
+      "voce_risposta": "Risposta B: Le renne! E pensa: anche le femmine hanno le corna!",
+      "foto_risposta": "pexels | reindeer snow",
+      "img_risposta": "assets/bonus/quanto-ne-sai-natale/d03r.jpg"
     },
     {
       "q": "Quanti sono i Re Magi secondo la tradizione?",
@@ -163,7 +170,11 @@
         "La cenere"
       ],
       "giusta": 2,
-      "spiegazione": "Oggi è di zucchero e si mangia volentieri"
+      "spiegazione": "Oggi è di zucchero e si mangia volentieri",
+      "foto_domanda": "pexels | christmas stocking",
+      "foto_risposta": "pexels | coal pieces black | 9",
+      "img_domanda": "assets/bonus/quanto-ne-sai-natale/d05d.jpg",
+      "img_risposta": "assets/bonus/quanto-ne-sai-natale/d05r.jpg"
     },
     {
       "q": "Come si chiama la renna dal naso rosso?",
@@ -186,7 +197,9 @@
         "Pandoro"
       ],
       "giusta": 3,
-      "spiegazione": "Melegatti lo brevettò nel 1894"
+      "spiegazione": "Melegatti lo brevettò nel 1894",
+      "foto_risposta": "wiki | Pandoro",
+      "img_risposta": "assets/bonus/quanto-ne-sai-natale/d07r.jpg"
     },
     {
       "q": "Sotto quale pianta ci si bacia a Capodanno?",
@@ -197,7 +210,9 @@
         "Pungitopo"
       ],
       "giusta": 1,
-      "spiegazione": "Già i Celti la credevano una pianta magica"
+      "spiegazione": "Già i Celti la credevano una pianta magica",
+      "foto_risposta": "wiki | Viscum album",
+      "img_risposta": "assets/bonus/quanto-ne-sai-natale/d08r.jpg"
     },
     {
       "q": "Chi ruba il Natale in una famosa storia?",
@@ -220,7 +235,9 @@
       ],
       "giusta": 1,
       "spiegazione": "La loro forma ricorda le monete",
-      "voce_risposta": "Risposta B: Le lenticchie! La loro forma ricorda le monete!"
+      "voce_risposta": "Risposta B: Le lenticchie! La loro forma ricorda le monete!",
+      "foto_risposta": "pexels | lentils bowl",
+      "img_risposta": "assets/bonus/quanto-ne-sai-natale/d10r.jpg"
     },
     {
       "q": "Quanti numeri ci sono nella tombola?",
@@ -232,7 +249,11 @@
       ],
       "giusta": 3,
       "spiegazione": "Nella smorfia il 90 è la paura",
-      "voce_risposta": "Risposta D: Novanta! E nella smorfia il novanta è... la paura!"
+      "voce_risposta": "Risposta D: Novanta! E nella smorfia il novanta è... la paura!",
+      "foto_domanda": "pexels | bingo cards numbers",
+      "img_domanda": "assets/bonus/quanto-ne-sai-natale/d11d.jpg",
+      "foto_risposta": "pexels | bingo cards numbers",
+      "img_risposta": "assets/bonus/quanto-ne-sai-natale/d11d.jpg"
     },
     {
       "q": "Quali animali scaldano Gesù nella grotta?",
@@ -243,7 +264,9 @@
         "Mucca e gallina"
       ],
       "giusta": 0,
-      "spiegazione": "I racconti della nascita nei Vangeli non li citano"
+      "spiegazione": "I racconti della nascita nei Vangeli non li citano",
+      "foto_risposta": "pexels | donkey and cow | 2",
+      "img_risposta": "assets/bonus/quanto-ne-sai-natale/d12r.jpg"
     },
     {
       "q": "Di che colore è l'intimo portafortuna di Capodanno?",
@@ -287,7 +310,11 @@
         "Latte, lana, grano"
       ],
       "giusta": 2,
-      "spiegazione": "La mirra è una resina profumata"
+      "spiegazione": "La mirra è una resina profumata",
+      "foto_domanda": "pexels | nativity wise men",
+      "img_domanda": "assets/bonus/quanto-ne-sai-natale/d16d.jpg",
+      "foto_risposta": "pexels | nativity wise men",
+      "img_risposta": "assets/bonus/quanto-ne-sai-natale/d16d.jpg"
     },
     {
       "q": "Chi fece il primo presepe vivente, a Greccio?",
@@ -299,7 +326,9 @@
       ],
       "giusta": 1,
       "spiegazione": "Era la notte di Natale del 1223",
-      "voce_risposta": "Risposta B: San Francesco! Era la notte di Natale del milleduecentoventitré!"
+      "voce_risposta": "Risposta B: San Francesco! Era la notte di Natale del milleduecentoventitré!",
+      "foto_risposta": "wiki | Francesco d'Assisi",
+      "img_risposta": "assets/bonus/quanto-ne-sai-natale/d17r.jpg"
     },
     {
       "q": "Da quale santo nasce la figura di Babbo Natale?",
@@ -311,7 +340,9 @@
       ],
       "giusta": 3,
       "spiegazione": "Era vescovo di Myra, nell'attuale Turchia",
-      "voce_risposta": "Risposta D: San Nicola! Era un vescovo, nell'attuale Turchia!"
+      "voce_risposta": "Risposta D: San Nicola! Era un vescovo, nell'attuale Turchia!",
+      "foto_risposta": "wiki | San Nicola di Bari",
+      "img_risposta": "assets/bonus/quanto-ne-sai-natale/d18r.jpg"
     },
     {
       "q": "In quale città si trova la via dei presepi?",
@@ -322,7 +353,11 @@
         "Lecce"
       ],
       "giusta": 0,
-      "spiegazione": "È via San Gregorio Armeno"
+      "spiegazione": "È via San Gregorio Armeno",
+      "foto_domanda": "wiki | Via San Gregorio Armeno",
+      "foto_risposta": "pexels | Naples Italy vesuvius",
+      "img_domanda": "assets/bonus/quanto-ne-sai-natale/d19d.jpg",
+      "img_risposta": "assets/bonus/quanto-ne-sai-natale/d19r.jpg"
     },
     {
       "q": "Chi ha scritto \"Canto di Natale\"?",
@@ -333,7 +368,9 @@
         "Victor Hugo"
       ],
       "giusta": 2,
-      "spiegazione": "Lo pubblicò nel 1843"
+      "spiegazione": "Lo pubblicò nel 1843",
+      "foto_risposta": "wiki | Charles Dickens",
+      "img_risposta": "assets/bonus/quanto-ne-sai-natale/d20r.jpg"
     },
     {
       "q": "Di quale città è tipico il panforte?",
@@ -344,7 +381,11 @@
         "Cremona"
       ],
       "giusta": 1,
-      "spiegazione": "Un dolce speziato che viene dal Medioevo"
+      "spiegazione": "Un dolce speziato che viene dal Medioevo",
+      "foto_domanda": "wiki | Panforte",
+      "foto_risposta": "pexels | Siena piazza del campo",
+      "img_domanda": "assets/bonus/quanto-ne-sai-natale/d21d.jpg",
+      "img_risposta": "assets/bonus/quanto-ne-sai-natale/d21r.jpg"
     },
     {
       "q": "Quale festa cade il 26 dicembre?",
@@ -367,7 +408,9 @@
       ],
       "giusta": 2,
       "spiegazione": "In Italia è un classico della Vigilia in TV",
-      "voce_risposta": "Risposta C: Eddie Murphy! Da noi è un classico della Vigilia in TV!"
+      "voce_risposta": "Risposta C: Eddie Murphy! Da noi è un classico della Vigilia in TV!",
+      "foto_risposta": "wiki | Eddie Murphy",
+      "img_risposta": "assets/bonus/quanto-ne-sai-natale/d23r.jpg"
     },
     {
       "q": "Quale santa porta i doni il 13 dicembre?",
@@ -378,7 +421,9 @@
         "Sant'Agata"
       ],
       "giusta": 0,
-      "spiegazione": "A Bergamo e a Verona arriva con l'asinello"
+      "spiegazione": "A Bergamo e a Verona arriva con l'asinello",
+      "foto_risposta": "wiki | Santa Lucia",
+      "img_risposta": "assets/bonus/quanto-ne-sai-natale/d24r.jpg"
     },
     {
       "q": "Come si chiama l'avaro del \"Canto di Natale\"?",
@@ -390,7 +435,9 @@
       ],
       "giusta": 1,
       "spiegazione": "In inglese è il nome di Paperon de' Paperoni",
-      "voce_risposta": "Risposta B: Scrooge! In inglese è anche il nome di Paperon de' Paperoni!"
+      "voce_risposta": "Risposta B: Scrooge! In inglese è anche il nome di Paperon de' Paperoni!",
+      "foto_risposta": "wiki | Ebenezer Scrooge",
+      "img_risposta": "assets/bonus/quanto-ne-sai-natale/d25r.jpg"
     },
     {
       "q": "In quale città vola la famiglia di Kevin senza di lui?",
@@ -401,7 +448,9 @@
         "Roma"
       ],
       "giusta": 2,
-      "spiegazione": "Lui resta a casa, vicino a Chicago"
+      "spiegazione": "Lui resta a casa, vicino a Chicago",
+      "foto_risposta": "pexels | Paris eiffel tower",
+      "img_risposta": "assets/bonus/quanto-ne-sai-natale/d26r.jpg"
     },
     {
       "q": "Di chi è la commedia \"Natale in casa Cupiello\"?",
@@ -412,7 +461,9 @@
         "Eduardo De Filippo"
       ],
       "giusta": 3,
-      "spiegazione": "Famosa la domanda: \"Te piace 'o presepe?\""
+      "spiegazione": "Famosa la domanda: \"Te piace 'o presepe?\"",
+      "foto_risposta": "wiki | Eduardo De Filippo",
+      "img_risposta": "assets/bonus/quanto-ne-sai-natale/d27r.jpg"
     },
     {
       "q": "Dove è ambientato \"Vacanze di Natale\" del 1983?",
@@ -423,7 +474,9 @@
         "Madonna di Campiglio"
       ],
       "giusta": 0,
-      "spiegazione": "Lo diresse Carlo Vanzina"
+      "spiegazione": "Lo diresse Carlo Vanzina",
+      "foto_risposta": "wiki | Cortina d'Ampezzo",
+      "img_risposta": "assets/bonus/quanto-ne-sai-natale/d28r.jpg"
     },
     {
       "q": "Da quale paese arriva l'albero di Natale moderno?",
@@ -434,7 +487,11 @@
         "Irlanda"
       ],
       "giusta": 2,
-      "spiegazione": "Si diffuse in Europa nell'Ottocento"
+      "spiegazione": "Si diffuse in Europa nell'Ottocento",
+      "foto_domanda": "pexels | decorated christmas tree gifts",
+      "foto_risposta": "pexels | Germany christmas market",
+      "img_domanda": "assets/bonus/quanto-ne-sai-natale/d29d.jpg",
+      "img_risposta": "assets/bonus/quanto-ne-sai-natale/d29r.jpg"
     },
     {
       "q": "In quale lingua è nato il canto \"Astro del ciel\"?",
@@ -468,7 +525,9 @@
         "Brindisi"
       ],
       "giusta": 0,
-      "spiegazione": "Dei marinai le portarono lì nel 1087"
+      "spiegazione": "Dei marinai le portarono lì nel 1087",
+      "foto_risposta": "wiki | Basilica di San Nicola (Bari)",
+      "img_risposta": "assets/bonus/quanto-ne-sai-natale/d32r.jpg"
     },
     {
       "q": "Chi canta \"All I Want for Christmas Is You\"?",
@@ -479,7 +538,9 @@
         "Madonna"
       ],
       "giusta": 1,
-      "spiegazione": "È uscita nel 1994 e torna in classifica ogni anno"
+      "spiegazione": "È uscita nel 1994 e torna in classifica ogni anno",
+      "foto_risposta": "wiki | Mariah Carey",
+      "img_risposta": "assets/bonus/quanto-ne-sai-natale/d33r.jpg"
     },
     {
       "q": "Cosa ricopre gli struffoli napoletani?",
@@ -490,7 +551,11 @@
         "Panna"
       ],
       "giusta": 2,
-      "spiegazione": "Sopra ci vanno i confettini colorati"
+      "spiegazione": "Sopra ci vanno i confettini colorati",
+      "foto_domanda": "wiki | Struffoli",
+      "foto_risposta": "pexels | honey dripping",
+      "img_domanda": "assets/bonus/quanto-ne-sai-natale/d34d.jpg",
+      "img_risposta": "assets/bonus/quanto-ne-sai-natale/d34r.jpg"
     },
     {
       "q": "Da quale paese arriva la pianta Stella di Natale?",
@@ -502,7 +567,11 @@
       ],
       "giusta": 0,
       "spiegazione": "Le parti rosse sono foglie, non petali",
-      "voce_risposta": "Risposta A: Messico! E le parti rosse non sono petali: sono foglie!"
+      "voce_risposta": "Risposta A: Messico! E le parti rosse non sono petali: sono foglie!",
+      "foto_domanda": "pexels | poinsettia",
+      "foto_risposta": "pexels | mexico flag | 1",
+      "img_domanda": "assets/bonus/quanto-ne-sai-natale/d35d.jpg",
+      "img_risposta": "assets/bonus/quanto-ne-sai-natale/d35r.jpg"
     },
     {
       "q": "In quale città è il Villaggio di Babbo Natale in Finlandia?",
@@ -513,7 +582,11 @@
         "Rovaniemi"
       ],
       "giusta": 3,
-      "spiegazione": "È in Lapponia, sul Circolo Polare Artico"
+      "spiegazione": "È in Lapponia, sul Circolo Polare Artico",
+      "foto_domanda": "wiki | Santa Claus Village",
+      "foto_risposta": "pexels | Rovaniemi",
+      "img_domanda": "assets/bonus/quanto-ne-sai-natale/d36d.jpg",
+      "img_risposta": "assets/bonus/quanto-ne-sai-natale/d36r.jpg"
     },
     {
       "q": "Quale città umbra accende un albero enorme sul monte?",
@@ -525,7 +598,11 @@
       ],
       "giusta": 2,
       "spiegazione": "È fatto di luci, alto 750 metri",
-      "voce_risposta": "Risposta C: Gubbio! È fatto di luci, ed è alto settecentocinquanta metri!"
+      "voce_risposta": "Risposta C: Gubbio! È fatto di luci, ed è alto settecentocinquanta metri!",
+      "foto_domanda": "wiki | Albero di Natale di Gubbio",
+      "foto_risposta": "wiki | Palazzo dei Consoli (Gubbio)",
+      "img_domanda": "assets/bonus/quanto-ne-sai-natale/d37d.jpg",
+      "img_risposta": "assets/bonus/quanto-ne-sai-natale/d37r.jpg"
     },
     {
       "q": "Quale paese regala ogni anno un albero a Londra?",
@@ -536,7 +613,11 @@
         "Danimarca"
       ],
       "giusta": 1,
-      "spiegazione": "Ringrazia per l'aiuto nella guerra"
+      "spiegazione": "Ringrazia per l'aiuto nella guerra",
+      "foto_domanda": "wiki | Trafalgar Square Christmas tree",
+      "foto_risposta": "pexels | Norway fjord",
+      "img_domanda": "assets/bonus/quanto-ne-sai-natale/d38d.jpg",
+      "img_risposta": "assets/bonus/quanto-ne-sai-natale/d38r.jpg"
     },
     {
       "q": "Quando è il Natale ortodosso in Russia?",
@@ -547,7 +628,9 @@
         "31 dicembre"
       ],
       "giusta": 0,
-      "spiegazione": "La chiesa russa segue il calendario giuliano"
+      "spiegazione": "La chiesa russa segue il calendario giuliano",
+      "foto_risposta": "pexels | orthodox church snow",
+      "img_risposta": "assets/bonus/quanto-ne-sai-natale/d39r.jpg"
     },
     {
       "q": "Cosa mangiano a Natale molti giapponesi?",
@@ -559,7 +642,9 @@
       ],
       "giusta": 2,
       "spiegazione": "Merito di una pubblicità degli anni '70",
-      "voce_risposta": "Risposta C: Pollo fritto! Merito di una pubblicità degli anni settanta!"
+      "voce_risposta": "Risposta C: Pollo fritto! Merito di una pubblicità degli anni settanta!",
+      "foto_risposta": "pexels | fried chicken",
+      "img_risposta": "assets/bonus/quanto-ne-sai-natale/d40r.jpg"
     },
     {
       "q": "In che anno ci fu la tregua di Natale in trincea?",
@@ -570,7 +655,9 @@
         "1914"
       ],
       "giusta": 3,
-      "spiegazione": "Inglesi e tedeschi cantarono insieme"
+      "spiegazione": "Inglesi e tedeschi cantarono insieme",
+      "foto_risposta": "wiki | Tregua di Natale",
+      "img_risposta": "assets/bonus/quanto-ne-sai-natale/d41r.jpg"
     },
     {
       "q": "Cosa vuol dire Betlemme in ebraico?",
@@ -581,7 +668,9 @@
         "Porta del cielo"
       ],
       "giusta": 1,
-      "spiegazione": "Dista meno di 10 km da Gerusalemme"
+      "spiegazione": "Dista meno di 10 km da Gerusalemme",
+      "foto_risposta": "pexels | bread loaves",
+      "img_risposta": "assets/bonus/quanto-ne-sai-natale/d42r.jpg"
     },
     {
       "q": "Chi incise la versione più famosa di \"White Christmas\"?",
@@ -592,7 +681,9 @@
         "Elvis Presley"
       ],
       "giusta": 2,
-      "spiegazione": "Si stimano 50 milioni di copie vendute"
+      "spiegazione": "Si stimano 50 milioni di copie vendute",
+      "foto_risposta": "wiki | Bing Crosby",
+      "img_risposta": "assets/bonus/quanto-ne-sai-natale/d43r.jpg"
     },
     {
       "q": "Di quale paese fa parte l'Isola di Natale?",
@@ -603,7 +694,11 @@
         "Francia"
       ],
       "giusta": 0,
-      "spiegazione": "Ebbe il nome il giorno di Natale del 1643"
+      "spiegazione": "Ebbe il nome il giorno di Natale del 1643",
+      "foto_domanda": "wiki | Christmas Island red crab",
+      "foto_risposta": "pexels | Australia sydney opera",
+      "img_domanda": "assets/bonus/quanto-ne-sai-natale/d44d.jpg",
+      "img_risposta": "assets/bonus/quanto-ne-sai-natale/d44r.jpg"
     },
     {
       "q": "Quando arrivò il primo albero in Piazza San Pietro?",
@@ -615,7 +710,11 @@
       ],
       "giusta": 3,
       "spiegazione": "Lo volle Giovanni Paolo II",
-      "voce_risposta": "Risposta D: Millenovecentottantadue! Lo volle Giovanni Paolo secondo!"
+      "voce_risposta": "Risposta D: Millenovecentottantadue! Lo volle Giovanni Paolo secondo!",
+      "foto_domanda": "wiki | Christmas tree Saint Peter's Square",
+      "img_domanda": "assets/bonus/quanto-ne-sai-natale/d45d.jpg",
+      "foto_risposta": "wiki | Christmas tree Saint Peter's Square",
+      "img_risposta": "assets/bonus/quanto-ne-sai-natale/d45d.jpg"
     },
     {
       "q": "Quale popolo festeggiava i Saturnali a dicembre?",
@@ -626,7 +725,9 @@
         "Vichinghi"
       ],
       "giusta": 1,
-      "spiegazione": "Ci si scambiavano regali, come oggi"
+      "spiegazione": "Ci si scambiavano regali, come oggi",
+      "foto_risposta": "pexels | roman forum",
+      "img_risposta": "assets/bonus/quanto-ne-sai-natale/d46r.jpg"
     },
     {
       "q": "Chi ha scritto \"Jingle Bells\"?",
@@ -638,7 +739,9 @@
       ],
       "giusta": 0,
       "spiegazione": "È del 1857 e non nomina mai il Natale",
-      "voce_risposta": "Risposta A: James Pierpont! E pensa: la canzone non nomina mai il Natale!"
+      "voce_risposta": "Risposta A: James Pierpont! E pensa: la canzone non nomina mai il Natale!",
+      "foto_risposta": "wiki | James Lord Pierpont",
+      "img_risposta": "assets/bonus/quanto-ne-sai-natale/d47r.jpg"
     },
     {
       "q": "In Islanda chi mangia chi non riceve vestiti nuovi?",
@@ -649,7 +752,9 @@
         "Un drago"
       ],
       "giusta": 2,
-      "spiegazione": "È la leggenda del Gatto di Natale"
+      "spiegazione": "È la leggenda del Gatto di Natale",
+      "foto_risposta": "pexels | black cat face | 12",
+      "img_risposta": "assets/bonus/quanto-ne-sai-natale/d48r.jpg"
     },
     {
       "q": "Chi fu incoronato imperatore il giorno di Natale dell'800?",
@@ -660,7 +765,9 @@
         "Carlo Magno"
       ],
       "giusta": 3,
-      "spiegazione": "A Roma, da papa Leone III"
+      "spiegazione": "A Roma, da papa Leone III",
+      "foto_risposta": "wiki | Carlo Magno",
+      "img_risposta": "assets/bonus/quanto-ne-sai-natale/d49r.jpg"
     },
     {
       "q": "Quale paese vietò il Natale nel 1647?",
@@ -672,7 +779,9 @@
       ],
       "giusta": 1,
       "spiegazione": "Lo vollero i puritani: tornò legale nel 1660",
-      "voce_risposta": "Risposta B: Inghilterra! Lo vollero i puritani: niente Natale per tredici anni!"
+      "voce_risposta": "Risposta B: Inghilterra! Lo vollero i puritani: niente Natale per tredici anni!",
+      "foto_risposta": "pexels | London big ben",
+      "img_risposta": "assets/bonus/quanto-ne-sai-natale/d50r.jpg"
     }
   ]
 }

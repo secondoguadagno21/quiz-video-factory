@@ -206,7 +206,14 @@ def modello_anteprima(q, out):
     fq = grafica.adatta(dr, d["q"], FONT, 74, 1080)
     dr.text((640, 290), d["q"], font=fq, fill=NAVY, anchor="mm")
     cw, ch = 520, 118
+    if m.get("foto_b"):              # la domanda con la sua foto a sinistra e le risposte in colonna: si vede il gioco
+        p = os.path.join(ROOT, ".tmp_foto.png"); pad = grafica.foto(os.path.join(ROOT, m["foto_b"]), 560, 325, b["colori"], p)
+        img.alpha_composite(Image.open(p).convert("RGBA"), (80 - pad, 340 - pad)); os.remove(p)
     for i, o in enumerate(d["opzioni"]):
+        if m.get("foto_b"):
+            p = os.path.join(ROOT, ".tmp_card.png")
+            _, pad = grafica.card(545, 74, "ABCD"[i], o, "neutra", b["colori"], b["font"], p)
+            img.alpha_composite(Image.open(p).convert("RGBA"), (660 - pad, 340 + i * 84 - pad)); os.remove(p); continue
         r, c = divmod(i, 2)
         p = os.path.join(ROOT, ".tmp_card.png")
         _, pad = grafica.card(cw, ch, "ABCD"[i], o, "neutra", b["colori"], b["font"], p)

@@ -2,6 +2,10 @@
 
 Valgono per OGNI video e OGNI sessione. Non si derogano senza un ordine esplicito di Secondo.
 
+## Prima di tutto: regole comuni ai due canali quiz
+- **Leggi `REGOLE-COMUNI-QUIZ.md` prima di ogni quiz**, italiano o di Ultimate Panda Quiz: immagini, giochi, scene, copertine e controlli validi per entrambi
+  (decisione di Secondo, 16/12/2026). **Mai più quiz di solo testo**: `foto_domanda` e `foto_risposta` nelle domande.
+
 ## Lingua
 - Rispondi sempre in **italiano** (spagnolo solo per contenuti destinati al team spagnolo).
 
@@ -276,6 +280,14 @@ Da sfruttare per i temi in tendenza (Natale, film, TV, cartoni). Modello: Fun Qu
   svelata alla fine in inglese corretto (cat-eight-hot-dog = "The cat ate a hot dog!"). La prima puntata ha la musica creata dal programma;
   **dalla prossima la base è un brano di `00 MUSICA`** (colonna "battiti" del catalogo): `say_the_word.py` va adattato prima di farne un'altra.
 - **Famiglia di canali (Secondo, 16/12/2026)**: Panda e Quiz Italia hanno stesso stile e font; cambiano solo i colori (Panda azzurro e rosso).
+- **Nome del canale sempre intero (David, 16/12/2026)**: di "Panda Quiz" ce ne sono tanti, noi siamo **Ultimate Panda Quiz**. Ogni volta che si cita il canale, a voce o
+  scritto (iscriviti, logo, descrizione, commenti): "Subscribe to Ultimate Panda Quiz", mai solo "Panda Quiz". Il logo `logo.png` ha il nome intero. Senza esagerare: non si ripete di continuo.
+- **Gancio e apertura come Quiz Divertenti Italia**: gancio brevissimo sul gioco (4-5 secondi, niente saluti né presentazioni), sempre **diverso da un video all'altro**, primo gioco entro
+  10 secondi. La presentazione (livello `marchio` "Not just a panda quiz... ULTIMATE Panda Quiz!" oppure la sigla `intro.mp4`) va una volta sola, a un cambio livello; frasi da variare, non obbligatoria.
+- **Il Panda è quello del profilo e del banner: non va modificato** (David, 16/12/2026). Il banner lo rifà David col font nuovo.
+- **Ritmo e inviti nei giochi a immagini (David, 16/12/2026)**: tempo di risposta che cresce con la difficoltà (6,5 / 7,5 / 9 / 11 s; 3 differenze 14 / 15 / 17 / 18 s;
+  ultimo livello 13 s), 1 secondo di respiro dopo ogni soluzione, una pausa col Panda ogni 6-8 livelli (tieni il conto, gioco preferito, quante finora, manda a un
+  amico, iscriviti) e circa 4 "preferisci?" con un'azione diversa per ogni foto, detta da Kira (like, commenta X, iscriviti, condividi).
 - **Giochi a immagini** (`gioco_immagini.py`, battute con `registra_battute.py`): intruso, ombra, pezzo mancante, oggetto nascosto, scelta fra 2 foto,
   conta, coppia uguale, memoria, segui il regalo, differenze, zoom. Musica dall'archivio (campo `musica`: titoli o gruppi). Copertine: `copertina_odd.py`. L'immagine è il gioco: niente versioni a solo testo.
 - Cause della sospensione, idee recuperabili e cosa fare alla risposta di YouTube: `YOUTUBE\01 CANALI ATTIVI\Ultimate Panda Quiz\PIANO DI RIENTRO - leggere prima.md`.

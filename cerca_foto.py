@@ -3,6 +3,8 @@ Nel quiz, per ogni bonus: "foto_a" e "foto_b", con una di queste forme:
     "wiki | Totò"                        persone e luoghi reali (Wikimedia Commons, libere con citazione)
     "pexels | espresso coffee"                  oggetti, cibo, paesaggi (Pexels, ricerca in inglese)
     "web | https://.../foto.jpg | Nome sito"    personaggi di film e anime: indirizzo trovato con Google Immagini
+Per ogni domanda, facoltativi: "foto_domanda" (si vede mentre si gioca: non deve svelare la risposta) e "foto_risposta"
+(il personaggio, il luogo o la cosa, accanto alla risposta giusta) -> img_domanda / img_risposta. Se non cambiano non si riscaricano.
 "| 2" in fondo a wiki e pexels prende il secondo risultato.
 Per vedere le alternative: python cerca_foto.py --prova "wiki | Totò" -> out/prova-foto.jpg, numerate.
 Uso: python cerca_foto.py quiz/x.json   -> assets/bonus/<quiz>/, campi img_a/img_b e crediti nel quiz, provino da guardare SEMPRE."""
@@ -59,20 +61,30 @@ def trova(voce):
 def main(quiz):
     d = json.load(open(quiz, encoding="utf-8")); nome = os.path.splitext(os.path.basename(quiz))[0]
     cart = os.path.join(ROOT, "assets", "bonus", nome); os.makedirs(cart, exist_ok=True); crediti, celle = [], []
-    for k, b in enumerate(d.get("bonus") or [], 1):
-        for l in "ab":
-            if not b.get("foto_"+l): continue
+    reg = os.path.join(cart, "_fonti.json"); fonti = json.load(open(reg, encoding="utf-8")) if os.path.exists(reg) else {}
+    posti = [(b, "foto_"+l, "img_"+l, f"{k}{l}", b[l]) for k, b in enumerate(d.get("bonus") or [], 1) for l in "ab"]
+    posti += [(q, "foto_"+t, "img_"+t, f"d{k:02d}{t[0]}", q["q"] if t == "domanda" else q["opzioni"][q["giusta"]])
+              for k, q in enumerate(d["domande"], 1) for t in ("domanda", "risposta")]
+    for o, campo, img, sigla, titolo in posti:
+        if not o.get(campo): o.pop(img, None) if campo in ("foto_domanda", "foto_risposta") else None; continue
+        rel = f"assets/bonus/{nome}/{sigla}.jpg"; p = os.path.join(ROOT, rel)
+        if fonti.get(sigla, [None])[0] == o[campo] and os.path.exists(p): autore = fonti[sigla][1]
+        else:
             try:
-                url, autore, ua = trova(b["foto_"+l]); im = ImageOps.exif_transpose(Image.open(io.BytesIO(cm.scarica(url, ua)))).convert("RGB")
-            except Exception as e: b.pop("img_"+l, None); print(f"[MANCA] {b[l]}: {b['foto_'+l]} ({type(e).__name__}) -> resta il nome scritto"); continue
-            im.thumbnail((1600, 1600)); rel = f"assets/bonus/{nome}/{k}{l}.jpg"; im.save(os.path.join(ROOT, rel), quality=90)
-            b["img_"+l] = rel; crediti.append(autore)
-            c = Image.new("RGB", (480, 330)); c.paste(ImageOps.contain(im, (480, 300)), (0, 30)); ImageDraw.Draw(c).text((6, 8), f"{k}{l} {b[l]}", fill="yellow"); celle.append(c)
-    if crediti: d.setdefault("youtube", {})["crediti_foto"] = "Foto: " + "; ".join(dict.fromkeys(crediti))
+                url, autore, ua = trova(o[campo]); im = ImageOps.exif_transpose(Image.open(io.BytesIO(cm.scarica(url, ua)))).convert("RGB")
+            except Exception as e: o.pop(img, None); print(f"[MANCA] {sigla} {titolo}: {o[campo]} ({type(e).__name__}) -> senza foto"); continue
+            im.thumbnail((1600, 1600)); im.save(p, quality=90); fonti[sigla] = [o[campo], autore]
+            json.dump(fonti, open(reg, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+        o[img] = rel; crediti.append(autore)
+        c = Image.new("RGB", (480, 330)); c.paste(ImageOps.contain(Image.open(p), (480, 300)), (0, 30))
+        ImageDraw.Draw(c).text((6, 8), f"{sigla} {titolo}"[:75], fill="yellow"); celle.append(c)
+    if crediti:                                                          # i nomi di Pexels tutti insieme: la descrizione ha 5000 caratteri
+        u = list(dict.fromkeys(crediti)); px = [x[:-9] for x in u if x.endswith(" / Pexels")]
+        d.setdefault("youtube", {})["crediti_foto"] = "Foto: " + "; ".join([x for x in u if not x.endswith(" / Pexels")] + (["Pexels: " + ", ".join(px)] if px else []))
     json.dump(d, open(quiz, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
     if celle:
-        f = Image.new("RGB", (960, 330*((len(celle)+1)//2)))
-        for i, c in enumerate(celle): f.paste(c, (i % 2*480, i//2*330))
+        n = 2 if len(celle) < 9 else 5; f = Image.new("RGB", (480*n, 330*-(-len(celle)//n)))
+        for i, c in enumerate(celle): f.paste(c, (i % n*480, i//n*330))
         f.save(os.path.join(ROOT, "out", nome+"-provino-foto.jpg")); print(f"{len(celle)} foto. Guarda out/{nome}-provino-foto.jpg")
 
 if __name__ == "__main__": prova(sys.argv[2]) if sys.argv[1] == "--prova" else main(sys.argv[1])

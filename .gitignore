@@ -9,3 +9,4 @@ out/*.json
 .cache_voce/
 
 assets/bonus/
+.tmp_*

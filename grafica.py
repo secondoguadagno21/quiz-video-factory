@@ -285,6 +285,26 @@ def cornice(src, w, c, out):
     return out
 
 
+def foto(src, w, h, c, out):
+    """Foto in un riquadro w x h: bordo bianco, contorno blu scuro, ombra. Le foto molto alte o molto larghe
+    restano intere, sopra una copia sfocata: cosi' non si tagliano le teste."""
+    from PIL import ImageOps
+    im = Image.open(src).convert("RGB"); q = im.width / im.height / (w / h)
+    if 0.72 < q < 1.6: f = ImageOps.fit(im, (w, h), Image.LANCZOS, centering=(0.5, 0.3 if q < 1 else 0.5))
+    else:
+        f = ImageOps.fit(im, (w, h)).filter(ImageFilter.GaussianBlur(28)).point(lambda v: v * 6 // 10)
+        g = ImageOps.contain(im, (w, h), Image.LANCZOS); f.paste(g, ((w - g.width) // 2, (h - g.height) // 2))
+    r, b, pad = h // 16, max(8, h // 60), 24
+    img = Image.new("RGBA", (w + 2 * pad, h + 2 * pad), (0, 0, 0, 0)); d = ImageDraw.Draw(img)
+    d.rounded_rectangle([pad, pad, pad + w - 1, pad + h - 1], r, fill=rgb(c["card_testo"]))
+    d.rounded_rectangle([pad + 4, pad + 4, pad + w - 5, pad + h - 5], r - 3, fill=(255, 255, 255, 255))
+    i = 4 + b; f = f.crop((i, i, w - i, h - i)).convert("RGBA")
+    m = Image.new("L", f.size, 0); ImageDraw.Draw(m).rounded_rectangle([0, 0, f.width - 1, f.height - 1], r - b, fill=255)
+    f.putalpha(m); img.alpha_composite(f, (pad + i, pad + i))
+    ombra(img, 10, 8, 130).save(out)
+    return pad
+
+
 def freccia(d, c, out):
     """Freccia gialla verso il basso, col bordo blu scuro: indica il link sotto lo short."""
     img = Image.new("RGBA", (d, d), (0, 0, 0, 0))
