@@ -79,6 +79,12 @@ Vale **dopo l'ok di David sul video** (l'ok resta obbligatorio) e supera le indi
 - **È troppo presto**: si carica **non in elenco** con copertina, descrizione e tag: `--non-in-elenco --uscita-prevista "AAAA-MM-GG HH:MM"`. Il primo commento parte
   subito, così David può fissarlo prima. All'ora stabilita `python rendi_pubblico.py ID_VIDEO` lo rende pubblico (`--prova` per vedere lo stato).
 - Il cambio lo fa un appuntamento una tantum in Claude, uno per video, creato insieme al caricamento quando David dà l'ok a data e ora. PC acceso e app Claude aperta a quell'ora.
+- **Come si crea l'appuntamento** (ok di David del 16/12/2026 per i quiz futuri: l'ok sul video, con data e ora, vale anche per questo): `create_scheduled_task`, una tantum
+  (`fireAt`, ora italiana col fuso), nome `quiz-pubblica-AAAA-MM-GG` o `panda-pubblica-AAAA-MM-GG`. Nelle istruzioni: titolo, ID e link del video, autorizzazione di David con la data,
+  "se oggi non è quel giorno non pubblicare e chiedi", `python rendi_pubblico.py ID --prova` poi `python rendi_pubblico.py ID`, un solo nuovo tentativo, mai ricaricare il video, schema
+  `segna ID pubblicato Fatto`, nient'altro. Modello già pronto da copiare: `~/.claude/scheduled-tasks/panda-pubblica-2026-12-24/SKILL.md`. Dopo averlo creato, ricordare a David di mettere
+  la modalità automatica all'appuntamento, di fissare il commento e di aggiungere la schermata finale. Se manca meno di mezz'ora all'uscita: `--pubblico`, senza appuntamento.
+- Video sostituito con una versione nuova: il vecchio si mette privato (mai cancellarlo) e l'appuntamento si aggiorna col nuovo ID.
 - Il link non in elenco non si condivide prima dell'uscita. Nel frattempo in Studio si guardano "Restrizioni" e qualità HD.
 - Perché: David preferisce pubblicare sul momento ed essere presente per i primi commenti. Non ci sono prove che programmare da YouTube penalizzi: conta la presenza.
 - Da verificare alla prima uscita (24/12/2026): la data mostrata da YouTube. Per i video non in elenco la documentazione indica la data di caricamento; se risulta quella
