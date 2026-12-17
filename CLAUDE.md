@@ -121,6 +121,13 @@ Valgono per OGNI video e OGNI sessione. Non si derogano senza un ordine esplicit
   16/12/2026; prima erano 3: lunedì, giovedì, sabato). Orari e durata dall'analisi dei
   concorrenti (`notizie-video-factory/scripts/concorrenti.py`, 10/12/2026): i video andati meglio escono
   di sabato e giovedì, verso le 16-18, e durano 10-15 minuti.
+- **Quando il pubblico di Quiz Divertenti Italia è su YouTube** (Studio, ultimi 28 giorni, letto il 17/12/2026, ora italiana; dati solo di
+  questo canale, quelli delle notizie sono diversi):
+  - Punta: lunedì, martedì, mercoledì e venerdì **19-21**; giovedì 20-21; **domenica 18-21, la più lunga**. Sabato nessuna punta, ma pubblico alto e costante dalle 12 alle 22.
+  - Fascia forte: lunedì, mercoledì e giovedì dalle 17 alle 22, martedì e venerdì dalle 16, sabato e domenica dalle 12. Nel fine settimana il pubblico
+    comincia ad arrivare dalle 9, negli altri giorni dalle 13-14.
+  - Gli orari fissi vanno bene così: le 18:00 escono un'ora prima della punta, le 16:00 del sabato stanno nella fascia forte.
+  - YouTube precisa che data e ora non risultano influenzare direttamente il rendimento a lungo termine.
 - **Rinforzo di Natale 2026 (ordine di Secondo, 16/12/2026)**: il calendario normale resta, in più un quiz al giorno il 24, 25 e 26/12.
   Giovedì 24 ore 16:00 (uscita extra): quiz di Natale con le scene dei film (`quiz/natale-scene-film.json`, già montato; i cartoni animati restano un'idea per dopo). Venerdì 25 ore 18:00: cucina e
   dolci italiani. Sabato 26 ore 16:00: TV e spettacolo italiani dagli anni '60 ai '90. Si preparano in anticipo il 19, 21 e 23/12.
