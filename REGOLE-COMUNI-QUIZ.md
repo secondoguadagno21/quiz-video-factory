@@ -50,6 +50,8 @@ Non due video di fila con lo stesso gioco. In un quiz lungo, un minigioco divers
   2. **Cosa si fa**: numero di domande, livelli o giochi ("50 domande: facile, medio, difficile", "indovina l'attore, indovina la voce").
   3. **Sfida e via**: "Sei pronto? Via!". Frasi sempre diverse da un video all'altro.
   - **Una scena nuova ogni 1,5-2 secondi** (4-5 scene), prese dal gioco vero: una domanda con foto, un'immagine da indovinare, un personaggio. Non un cartello fermo.
+  - **Obbligatorio in ogni quiz A/B/C/D (David, 16/12/2026)**: campo `gancio_scene` nel quiz (lo monta `gancio_scene.py`, esempio `quiz/en/home-alone-quiz.json`). Senza quel campo esce ancora il cartello fermo: non consegnarlo.
+    Controllare che la scritta non copra i volti e che la prima domanda parta entro 10 secondi (annuncio del livello 1 corto: `voce.livelli` {"0": "..."}).
   - Niente "iscriviti" nei primi 30 secondi.
 - Difficoltà che cresce; l'ultima è la più difficile e si annuncia a metà video.
 - Curiosità vera in ogni risposta, mai la semplice ripetizione della risposta. In italiano Kira dice le 10-15 più belle, su Panda tutte.

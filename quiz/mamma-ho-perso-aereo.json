@@ -1,0 +1,810 @@
+{
+ "titolo": "QUIZ MAMMA, HO PERSO L'AEREO",
+ "sottotitolo": "50 DOMANDE - 3 LIVELLI",
+ "tema": "film",
+ "musica_gruppo": "NATALE",
+ "voce": {
+  "hook": "Il quiz di Mamma, ho perso l'aereo! Cinquanta domande, solo per i veri fan. Sei pronto? Via!",
+  "livelli": {
+   "0": "Livello 1: facile!"
+  },
+  "solo_registrate": true
+ },
+ "gancio_scene": [
+  {
+   "foto": "assets/bonus/mamma-ho-perso-aereo/cop.jpg",
+   "testo": "MAMMA|HO PERSO|L'AEREO!",
+   "luce": 1.5
+  },
+  {
+   "foto": "assets/bonus/mamma-ho-perso-aereo/d26d.jpg",
+   "testo": "50 DOMANDE",
+   "colore": "B"
+  },
+  {
+   "foto": "assets/bonus/mamma-ho-perso-aereo/d18d.jpg",
+   "testo": "CHI È?",
+   "opzioni": [
+    "Jeff",
+    "Fuller",
+    "Rod"
+   ]
+  },
+  {
+   "foto": "assets/bonus/mamma-ho-perso-aereo/d31r.jpg",
+   "testo": "SOLO VERI FAN",
+   "colore": "B"
+  },
+  {
+   "foto": "assets/bonus/mamma-ho-perso-aereo/d38r.jpg",
+   "testo": "PRONTO? VIA!"
+  }
+ ],
+ "pagella": [
+  "Dimenticato a casa",
+  "Bandito del rubinetto",
+  "Kevin in persona"
+ ],
+ "bonus": [
+  {
+   "a": "Pizza",
+   "b": "Gelato",
+   "domanda": "Cosa mangi davanti al film?",
+   "img_a": "assets/bonus/mamma-ho-perso-aereo/1a.jpg",
+   "img_b": "assets/bonus/mamma-ho-perso-aereo/1b.jpg"
+  },
+  {
+   "a": "Il primo",
+   "b": "Il secondo",
+   "domanda": "Quale film preferisci?",
+   "img_a": "assets/bonus/mamma-ho-perso-aereo/2a.jpg",
+   "img_b": "assets/bonus/mamma-ho-perso-aereo/2b.jpg"
+  },
+  {
+   "a": "Kevin",
+   "b": "Buzz",
+   "domanda": "Da che parte stai?",
+   "img_a": "assets/bonus/mamma-ho-perso-aereo/3a.jpg",
+   "img_b": "assets/bonus/mamma-ho-perso-aereo/3b.jpg"
+  }
+ ],
+ "capitoli": [
+  [
+   0,
+   "Livello 1 - Facile"
+  ],
+  [
+   17,
+   "Livello 2 - Medio"
+  ],
+  [
+   34,
+   "Livello 3 - Difficile"
+  ]
+ ],
+ "copertine_film": [
+  {
+   "foto": "assets/bonus/mamma-ho-perso-aereo/cop.jpg",
+   "testo": "CHI È?",
+   "risposte": [
+    "Peter",
+    "Kevin",
+    "Fuller"
+   ],
+   "cx": 0.42,
+   "luce": 1.5,
+   "luci": true,
+   "pillola": "50 DOMANDE"
+  },
+  {
+   "foto": "assets/bonus/mamma-ho-perso-aereo/d02d.jpg",
+   "testo": "QUANTI FRATELLI?",
+   "risposte": [
+    "2",
+    "4",
+    "6"
+   ],
+   "cx": 0.5,
+   "luci": true,
+   "pillola": "50 DOMANDE"
+  }
+ ],
+ "youtube": {
+  "titolo": "QUIZ MAMMA HO PERSO L'AEREO 🏠 50 Domande: Solo i VERI FAN Sanno Rispondere a Tutte!",
+  "tema": "film",
+  "categoria": 24,
+  "descrizione": "Quanto conosci davvero Mamma, ho perso l'aereo? 🏠 Un quiz con 50 domande sul primo e sul secondo film: Kevin, i banditi del rubinetto, le trappole, New York e i segreti del set.\n3 livelli, dal facile al difficile, 5 secondi per ogni risposta e una curiosità dopo ogni domanda: l'ultima è la più difficile!",
+  "commento_cta": "Quante ne hai indovinate su 50? E quale trappola di Kevin ti fa più ridere? 🏠",
+  "commento_fisso": "🏠 Quante ne hai indovinate su 50?\n\nE quale trappola di Kevin ti fa ridere ancora oggi? Scrivila qui sotto 👇\n\n🔔 Iscriviti a Quiz Divertenti Italia per i prossimi quiz: https://bit.ly/quizdivertentiita",
+  "tag": [
+   "quiz mamma ho perso l'aereo",
+   "mamma ho perso l'aereo",
+   "mamma ho riperso l'aereo",
+   "quiz film",
+   "quiz film di natale",
+   "domande mamma ho perso l'aereo",
+   "quiz di natale",
+   "film di natale",
+   "kevin mccallister",
+   "harry e marv",
+   "macaulay culkin",
+   "quiz per famiglie",
+   "50 domande",
+   "quiz italiano",
+   "quiz divertenti italia"
+  ],
+  "crediti_foto": "Le immagini dei film appartengono ai rispettivi proprietari."
+ },
+ "domande": [
+  {
+   "q": "Completa la frase: \"Ho fatto sparire la mia...\"",
+   "opzioni": [
+    "Pizza",
+    "Valigia",
+    "Famiglia",
+    "Tarantola"
+   ],
+   "giusta": 2,
+   "spiegazione": "Lo dice quando si sveglia e trova la casa vuota",
+   "voce_risposta": "Risposta C: Famiglia! Lo dice quando si sveglia e trova la casa vuota!",
+   "img_domanda": "assets/bonus/mamma-ho-perso-aereo/d01d.jpg",
+   "img_risposta": "assets/bonus/mamma-ho-perso-aereo/d01d.jpg"
+  },
+  {
+   "q": "Quanti fratelli e sorelle ha Kevin?",
+   "opzioni": [
+    "2",
+    "4",
+    "6",
+    "8"
+   ],
+   "giusta": 1,
+   "spiegazione": "Buzz, Megan, Linnie e Jeff: lui è il più piccolo",
+   "img_domanda": "assets/bonus/mamma-ho-perso-aereo/d02d.jpg",
+   "img_risposta": "assets/bonus/mamma-ho-perso-aereo/d02r.jpg"
+  },
+  {
+   "q": "Che animale tiene Buzz in camera?",
+   "opzioni": [
+    "Un serpente",
+    "Un criceto",
+    "Un'iguana",
+    "Una tarantola"
+   ],
+   "giusta": 3,
+   "spiegazione": "Sul set era vera, non un pupazzo!",
+   "voce_risposta": "Risposta D: Una tarantola! Sul set era vera, non un pupazzo!",
+   "img_domanda": "assets/bonus/mamma-ho-perso-aereo/d03d.jpg",
+   "img_risposta": "assets/bonus/mamma-ho-perso-aereo/d03r.jpg"
+  },
+  {
+   "q": "Dove salta Kevin quando resta solo?",
+   "opzioni": [
+    "Sul letto dei genitori",
+    "Sul divano",
+    "Sul tavolo",
+    "Sul letto di Buzz"
+   ],
+   "giusta": 0,
+   "spiegazione": "È una delle cose che gli avevano sempre proibito",
+   "img_domanda": "assets/bonus/mamma-ho-perso-aereo/d04d.jpg",
+   "img_risposta": "assets/bonus/mamma-ho-perso-aereo/d04r.jpg"
+  },
+  {
+   "q": "Chi si accorge che Kevin non c'è?",
+   "opzioni": [
+    "Zio Frank",
+    "Buzz",
+    "La mamma",
+    "La hostess"
+   ],
+   "giusta": 2,
+   "spiegazione": "È già in volo per Parigi quando grida: Kevin!",
+   "img_domanda": "assets/bonus/mamma-ho-perso-aereo/d05d.jpg",
+   "img_risposta": "assets/bonus/mamma-ho-perso-aereo/d05r.jpg"
+  },
+  {
+   "q": "Con che mezzo girano i due ladri?",
+   "opzioni": [
+    "Una moto",
+    "Un furgone",
+    "Un'auto sportiva",
+    "Un camion"
+   ],
+   "giusta": 1,
+   "spiegazione": "Sulla fiancata c'è la scritta di un idraulico",
+   "img_domanda": "assets/bonus/mamma-ho-perso-aereo/d06d.jpg",
+   "img_risposta": "assets/bonus/mamma-ho-perso-aereo/d06r.jpg"
+  },
+  {
+   "q": "Come si fanno chiamare i due ladri?",
+   "opzioni": [
+    "Banditi del rubinetto",
+    "Ladri di Natale",
+    "Banda della neve",
+    "Re della notte"
+   ],
+   "giusta": 0,
+   "spiegazione": "Lasciano i rubinetti aperti come firma",
+   "voce_risposta": "Risposta A: Banditi del rubinetto! Lasciano i rubinetti aperti come firma!",
+   "img_domanda": "assets/bonus/mamma-ho-perso-aereo/d07d.jpg",
+   "img_risposta": "assets/bonus/mamma-ho-perso-aereo/d07r.jpg"
+  },
+  {
+   "q": "Da dove infila la testa Marv?",
+   "opzioni": [
+    "Dal camino",
+    "Dalla finestra",
+    "Dalla gattaiola",
+    "Dal garage"
+   ],
+   "giusta": 2,
+   "spiegazione": "Dall'altra parte c'è Kevin col fucile ad aria",
+   "img_domanda": "assets/bonus/mamma-ho-perso-aereo/d08d.jpg",
+   "img_risposta": "assets/bonus/mamma-ho-perso-aereo/d08r.jpg"
+  },
+  {
+   "q": "Cosa fa scivolare i ladri sui gradini?",
+   "opzioni": [
+    "Il sapone",
+    "L'olio",
+    "Le biglie",
+    "Il ghiaccio"
+   ],
+   "giusta": 3,
+   "spiegazione": "Kevin aveva bagnato le scale con l'acqua",
+   "img_domanda": "assets/bonus/mamma-ho-perso-aereo/d09d.jpg",
+   "img_risposta": "assets/bonus/mamma-ho-perso-aereo/d09r.jpg"
+  },
+  {
+   "q": "Su cosa scivolano i ladri in casa?",
+   "opzioni": [
+    "Bucce di banana",
+    "Macchinine",
+    "Olive",
+    "Monete"
+   ],
+   "giusta": 1,
+   "spiegazione": "Kevin le ha sparse ai piedi della scala",
+   "voce_risposta": "Risposta B: Macchinine! Kevin le ha sparse ai piedi della scala!",
+   "img_domanda": "assets/bonus/mamma-ho-perso-aereo/d10d.jpg",
+   "img_risposta": "assets/bonus/mamma-ho-perso-aereo/d10r.jpg"
+  },
+  {
+   "q": "Cosa perde Marv sulle scale?",
+   "opzioni": [
+    "Le scarpe",
+    "Il cappello",
+    "Un dente",
+    "Le chiavi"
+   ],
+   "giusta": 0,
+   "spiegazione": "Restano incollate al catrame sui gradini",
+   "img_domanda": "assets/bonus/mamma-ho-perso-aereo/d11d.jpg",
+   "img_risposta": "assets/bonus/mamma-ho-perso-aereo/d11r.jpg"
+  },
+  {
+   "q": "Cosa cerca Kevin in aeroporto?",
+   "opzioni": [
+    "Il biglietto",
+    "Un panino",
+    "Le pile",
+    "La giacca"
+   ],
+   "giusta": 2,
+   "spiegazione": "Gli servono per il suo registratore",
+   "img_domanda": "assets/bonus/mamma-ho-perso-aereo/d12d.jpg",
+   "img_risposta": "assets/bonus/mamma-ho-perso-aereo/d12r.jpg"
+  },
+  {
+   "q": "Perché Kevin sbaglia aereo?",
+   "opzioni": [
+    "Si addormenta",
+    "Segue un altro uomo",
+    "Legge male",
+    "È in ritardo"
+   ],
+   "giusta": 1,
+   "spiegazione": "Aveva lo stesso cappotto di papà!",
+   "voce_risposta": "Risposta B: Segue un altro uomo! Aveva lo stesso cappotto di papà!",
+   "img_domanda": "assets/bonus/mamma-ho-perso-aereo/d13d.jpg",
+   "img_risposta": "assets/bonus/mamma-ho-perso-aereo/d13r.jpg"
+  },
+  {
+   "q": "Chi sviene all'aeroporto di Miami?",
+   "opzioni": [
+    "Papà",
+    "Zia Leslie",
+    "Buzz",
+    "La mamma"
+   ],
+   "giusta": 3,
+   "spiegazione": "Ha appena capito che Kevin non c'è, di nuovo!",
+   "img_domanda": "assets/bonus/mamma-ho-perso-aereo/d14d.jpg",
+   "img_risposta": "assets/bonus/mamma-ho-perso-aereo/d14r.jpg"
+  },
+  {
+   "q": "Come fa Kevin la voce da adulto?",
+   "opzioni": [
+    "Col registratore",
+    "Col megafono",
+    "Con una maschera",
+    "Con un tubo"
+   ],
+   "giusta": 0,
+   "spiegazione": "La rallenta e prenota una camera al Plaza",
+   "voce_risposta": "Risposta A: Col registratore! La rallenta e prenota una camera al Plaza!",
+   "img_domanda": "assets/bonus/mamma-ho-perso-aereo/d15d.jpg",
+   "img_risposta": "assets/bonus/mamma-ho-perso-aereo/d15r.jpg"
+  },
+  {
+   "q": "Chi salva Kevin dai ladri a Central Park?",
+   "opzioni": [
+    "Un cane",
+    "La donna dei piccioni",
+    "La mamma",
+    "Babbo Natale"
+   ],
+   "giusta": 1,
+   "spiegazione": "Li copre di mangime e i piccioni fanno il resto",
+   "img_domanda": "assets/bonus/mamma-ho-perso-aereo/d16d.jpg",
+   "img_risposta": "assets/bonus/mamma-ho-perso-aereo/d16r.jpg"
+  },
+  {
+   "q": "Dove Kevin ritrova la mamma?",
+   "opzioni": [
+    "In aeroporto",
+    "Alla stazione",
+    "All'albero di Natale",
+    "In chiesa"
+   ],
+   "giusta": 2,
+   "spiegazione": "È quello gigante del Rockefeller Center",
+   "voce_risposta": "Risposta C: All'albero di Natale! È quello gigante del Rockefeller Center!",
+   "img_domanda": "assets/bonus/mamma-ho-perso-aereo/d17d.jpg",
+   "img_risposta": "assets/bonus/mamma-ho-perso-aereo/d17r.jpg"
+  },
+  {
+   "q": "Come si chiama il cuginetto occhialuto?",
+   "opzioni": [
+    "Rod",
+    "Mitch",
+    "Jeff",
+    "Fuller"
+   ],
+   "giusta": 3,
+   "spiegazione": "È Kieran Culkin, vero fratello di Macaulay!",
+   "voce_risposta": "Risposta D: Fuller! È Kieran Culkin, vero fratello di Macaulay!",
+   "img_domanda": "assets/bonus/mamma-ho-perso-aereo/d18d.jpg",
+   "img_risposta": "assets/bonus/mamma-ho-perso-aereo/d18r.jpg"
+  },
+  {
+   "q": "Chi dice a Kevin \"piccolo delinquente\"?",
+   "opzioni": [
+    "Zio Frank",
+    "Buzz",
+    "Papà",
+    "Harry"
+   ],
+   "giusta": 0,
+   "spiegazione": "È il fratello di papà Peter",
+   "img_domanda": "assets/bonus/mamma-ho-perso-aereo/d19d.jpg",
+   "img_risposta": "assets/bonus/mamma-ho-perso-aereo/d19r.jpg"
+  },
+  {
+   "q": "Chi viene contato al posto di Kevin?",
+   "opzioni": [
+    "Un autista",
+    "Un cugino",
+    "Un vicino di casa",
+    "Un poliziotto"
+   ],
+   "giusta": 2,
+   "spiegazione": "È Mitch: per questo i conti tornano!",
+   "voce_risposta": "Risposta C: Un vicino di casa! È Mitch: per questo i conti tornano!",
+   "img_domanda": "assets/bonus/mamma-ho-perso-aereo/d20d.jpg",
+   "img_risposta": "assets/bonus/mamma-ho-perso-aereo/d20r.jpg"
+  },
+  {
+   "q": "Cosa cena Kevin la sera della vigilia?",
+   "opzioni": [
+    "Tacchino",
+    "Maccheroni",
+    "Zuppa di pesce",
+    "Panettone"
+   ],
+   "giusta": 1,
+   "spiegazione": "Al formaggio, cotti nel microonde",
+   "img_domanda": "assets/bonus/mamma-ho-perso-aereo/d21d.jpg",
+   "img_risposta": "assets/bonus/mamma-ho-perso-aereo/d21r.jpg"
+  },
+  {
+   "q": "Cosa sparge Marley sui marciapiedi?",
+   "opzioni": [
+    "La sabbia",
+    "La cenere",
+    "Il mangime",
+    "Il sale"
+   ],
+   "giusta": 3,
+   "spiegazione": "Serve a sciogliere il ghiaccio, non a fare mummie!",
+   "voce_risposta": "Risposta D: Il sale! Serve a sciogliere il ghiaccio, non a fare mummie!",
+   "img_domanda": "assets/bonus/mamma-ho-perso-aereo/d22d.jpg",
+   "img_risposta": "assets/bonus/mamma-ho-perso-aereo/d22r.jpg"
+  },
+  {
+   "q": "Con chi ha litigato il vecchio Marley?",
+   "opzioni": [
+    "Con suo figlio",
+    "Con Buzz",
+    "Con un fratello",
+    "Col parroco"
+   ],
+   "giusta": 0,
+   "spiegazione": "Kevin lo convince a telefonargli",
+   "img_domanda": "assets/bonus/mamma-ho-perso-aereo/d23d.jpg",
+   "img_risposta": "assets/bonus/mamma-ho-perso-aereo/d23r.jpg"
+  },
+  {
+   "q": "Con cosa Kevin taglia la corda ai ladri?",
+   "opzioni": [
+    "Un coltello",
+    "Le cesoie",
+    "Una sega",
+    "I denti"
+   ],
+   "giusta": 1,
+   "spiegazione": "I due finiscono dritti contro il muro",
+   "img_domanda": "assets/bonus/mamma-ho-perso-aereo/d24d.jpg",
+   "img_risposta": "assets/bonus/mamma-ho-perso-aereo/d24r.jpg"
+  },
+  {
+   "q": "Cosa guarda Kevin in TV al Plaza?",
+   "opzioni": [
+    "Un cartone",
+    "Una partita",
+    "Un film di gangster",
+    "Il telegiornale"
+   ],
+   "giusta": 2,
+   "spiegazione": "È il seguito di quello del primo film",
+   "img_domanda": "assets/bonus/mamma-ho-perso-aereo/d25d.jpg",
+   "img_risposta": "assets/bonus/mamma-ho-perso-aereo/d25r.jpg"
+  },
+  {
+   "q": "Come Kevin fa cadere i ladri in strada?",
+   "opzioni": [
+    "Con delle perline",
+    "Con le monete",
+    "Con le biglie",
+    "Con una corda"
+   ],
+   "giusta": 0,
+   "spiegazione": "Rompe una collana appena comprata",
+   "img_domanda": "assets/bonus/mamma-ho-perso-aereo/d26d.jpg",
+   "img_risposta": "assets/bonus/mamma-ho-perso-aereo/d26r.jpg"
+  },
+  {
+   "q": "Cosa regala il signor Duncan a Kevin?",
+   "opzioni": [
+    "Un trenino",
+    "Un orsacchiotto",
+    "Una slitta",
+    "Due tortorelle"
+   ],
+   "giusta": 3,
+   "spiegazione": "Una si tiene, l'altra si dona a un vero amico",
+   "voce_risposta": "Risposta D: Due tortorelle! Una si tiene, l'altra si dona a un vero amico!",
+   "img_domanda": "assets/bonus/mamma-ho-perso-aereo/d27d.jpg",
+   "img_risposta": "assets/bonus/mamma-ho-perso-aereo/d27r.jpg"
+  },
+  {
+   "q": "Con cosa Kevin rompe la vetrina?",
+   "opzioni": [
+    "Una palla di neve",
+    "Un sasso",
+    "Un martello",
+    "Una slitta"
+   ],
+   "giusta": 1,
+   "spiegazione": "Ci aveva legato una lettera di scuse",
+   "img_domanda": "assets/bonus/mamma-ho-perso-aereo/d28d.jpg",
+   "img_risposta": "assets/bonus/mamma-ho-perso-aereo/d28r.jpg"
+  },
+  {
+   "q": "Cosa colpisce Marv alla porta?",
+   "opzioni": [
+    "Un trapano",
+    "Una fionda",
+    "Una sparapunti",
+    "Un martello"
+   ],
+   "giusta": 2,
+   "spiegazione": "È lui stesso a farla scattare, tirando lo spago",
+   "img_domanda": "assets/bonus/mamma-ho-perso-aereo/d29d.jpg",
+   "img_risposta": "assets/bonus/mamma-ho-perso-aereo/d29r.jpg"
+  },
+  {
+   "q": "Di cosa è imbevuta la corda?",
+   "opzioni": [
+    "Di acqua",
+    "Di colla",
+    "Di olio d'oliva",
+    "Di cherosene"
+   ],
+   "giusta": 3,
+   "spiegazione": "Kevin le dà fuoco e i ladri mollano la presa",
+   "img_domanda": "assets/bonus/mamma-ho-perso-aereo/d30d.jpg",
+   "img_risposta": "assets/bonus/mamma-ho-perso-aereo/d30r.jpg"
+  },
+  {
+   "q": "Cosa fa diventare Marv uno scheletro?",
+   "opzioni": [
+    "La corrente",
+    "Il gelo",
+    "Una pozione",
+    "Il fumo"
+   ],
+   "giusta": 0,
+   "spiegazione": "Kevin aveva elettrificato i rubinetti",
+   "voce_risposta": "Risposta A: La corrente! Kevin aveva elettrificato i rubinetti!",
+   "img_domanda": "assets/bonus/mamma-ho-perso-aereo/d31d.jpg",
+   "img_risposta": "assets/bonus/mamma-ho-perso-aereo/d31r.jpg"
+  },
+  {
+   "q": "Di chi è la casa di New York con le trappole?",
+   "opzioni": [
+    "Dei nonni",
+    "Degli zii",
+    "Di Duncan",
+    "Dei ladri"
+   ],
+   "giusta": 1,
+   "spiegazione": "È vuota perché la stanno ristrutturando",
+   "img_domanda": "assets/bonus/mamma-ho-perso-aereo/d32d.jpg",
+   "img_risposta": "assets/bonus/mamma-ho-perso-aereo/d32r.jpg"
+  },
+  {
+   "q": "Quale quadro ispira la locandina?",
+   "opzioni": [
+    "La Gioconda",
+    "Guernica",
+    "L'urlo",
+    "Il bacio"
+   ],
+   "giusta": 2,
+   "spiegazione": "È il capolavoro di Munch, mani sul viso!",
+   "voce_risposta": "Risposta C: L'urlo! È il capolavoro di Munch, mani sul viso!",
+   "img_domanda": "assets/bonus/mamma-ho-perso-aereo/d33d.jpg",
+   "img_risposta": "assets/bonus/mamma-ho-perso-aereo/d33r.jpg"
+  },
+  {
+   "q": "Quale canale lo diede per primo in Italia?",
+   "opzioni": [
+    "Rai 1",
+    "Italia 1",
+    "Rete 4",
+    "Canale 5"
+   ],
+   "giusta": 3,
+   "spiegazione": "Nel 1993: oltre 13 milioni di spettatori!",
+   "voce_risposta": "Risposta D: Canale 5! Nel 1993: oltre 13 milioni di spettatori!",
+   "img_domanda": "assets/bonus/mamma-ho-perso-aereo/d34d.jpg",
+   "img_risposta": "assets/bonus/mamma-ho-perso-aereo/d34r.jpg"
+  },
+  {
+   "q": "Chi interpreta Harry, il ladro basso?",
+   "opzioni": [
+    "Joe Pesci",
+    "Danny DeVito",
+    "Robert De Niro",
+    "Al Pacino"
+   ],
+   "giusta": 0,
+   "spiegazione": "Vinse l'Oscar per \"Quei bravi ragazzi\"",
+   "img_domanda": "assets/bonus/mamma-ho-perso-aereo/d35d.jpg",
+   "img_risposta": "assets/bonus/mamma-ho-perso-aereo/d35r.jpg"
+  },
+  {
+   "q": "Chi interpreta la mamma di Kevin?",
+   "opzioni": [
+    "Meg Ryan",
+    "Catherine O'Hara",
+    "Sally Field",
+    "Diane Keaton"
+   ],
+   "giusta": 1,
+   "spiegazione": "Era anche in \"Beetlejuice\" di Tim Burton",
+   "img_domanda": "assets/bonus/mamma-ho-perso-aereo/d36d.jpg",
+   "img_risposta": "assets/bonus/mamma-ho-perso-aereo/d36r.jpg"
+  },
+  {
+   "q": "A chi chiede indicazioni Kevin al Plaza?",
+   "opzioni": [
+    "Al sindaco",
+    "Robert De Niro",
+    "Donald Trump",
+    "Frank Sinatra"
+   ],
+   "giusta": 2,
+   "spiegazione": "A quel tempo l'albergo era suo",
+   "voce_risposta": "Risposta C: Donald Trump! A quel tempo l'albergo era suo!",
+   "img_domanda": "assets/bonus/mamma-ho-perso-aereo/d37d.jpg",
+   "img_risposta": "assets/bonus/mamma-ho-perso-aereo/d37r.jpg"
+  },
+  {
+   "q": "Chi interpreta il portiere del Plaza?",
+   "opzioni": [
+    "Bill Murray",
+    "Jim Carrey",
+    "Tim Allen",
+    "Tim Curry"
+   ],
+   "giusta": 3,
+   "spiegazione": "Era il pagliaccio di \"IT\" nella serie del 1990",
+   "img_domanda": "assets/bonus/mamma-ho-perso-aereo/d38d.jpg",
+   "img_risposta": "assets/bonus/mamma-ho-perso-aereo/d38r.jpg"
+  },
+  {
+   "q": "Cosa ha dimenticato a casa zio Frank?",
+   "opzioni": [
+    "Gli occhiali",
+    "Il passaporto",
+    "La valigia",
+    "Le chiavi"
+   ],
+   "giusta": 0,
+   "spiegazione": "Lo dice per consolare la mamma di Kevin!",
+   "img_domanda": "assets/bonus/mamma-ho-perso-aereo/d39d.jpg",
+   "img_risposta": "assets/bonus/mamma-ho-perso-aereo/d39r.jpg"
+  },
+  {
+   "q": "Dove ascolta Kevin il concerto di Natale?",
+   "opzioni": [
+    "Radio City",
+    "Carnegie Hall",
+    "Alla Scala",
+    "Madison Square"
+   ],
+   "giusta": 1,
+   "spiegazione": "Lo ascolta dal sottotetto, in mezzo ai piccioni",
+   "img_domanda": "assets/bonus/mamma-ho-perso-aereo/d40d.jpg",
+   "img_risposta": "assets/bonus/mamma-ho-perso-aereo/d40r.jpg"
+  },
+  {
+   "q": "Quale film incassò di più nel 1990?",
+   "opzioni": [
+    "Pretty Woman",
+    "Balla coi lupi",
+    "Ghost",
+    "Dick Tracy"
+   ],
+   "giusta": 2,
+   "spiegazione": "\"Mamma, ho perso l'aereo\" arrivò secondo",
+   "img_domanda": "assets/bonus/mamma-ho-perso-aereo/d41d.jpg",
+   "img_risposta": "assets/bonus/mamma-ho-perso-aereo/d41r.jpg"
+  },
+  {
+   "q": "Quanti bambini vide il regista per Kevin?",
+   "opzioni": [
+    "10",
+    "50",
+    "100",
+    "200"
+   ],
+   "giusta": 3,
+   "spiegazione": "Poi scelse Macaulay Culkin",
+   "img_domanda": "assets/bonus/mamma-ho-perso-aereo/d42d.jpg",
+   "img_risposta": "assets/bonus/mamma-ho-perso-aereo/d42r.jpg"
+  },
+  {
+   "q": "Dove ricostruirono gli interni della casa?",
+   "opzioni": [
+    "In una palestra",
+    "In un teatro",
+    "In una chiesa",
+    "In un hangar"
+   ],
+   "giusta": 0,
+   "spiegazione": "Era quella di una scuola vicino a Chicago",
+   "voce_risposta": "Risposta A: In una palestra! Era quella di una scuola vicino a Chicago!",
+   "img_domanda": "assets/bonus/mamma-ho-perso-aereo/d43d.jpg",
+   "img_risposta": "assets/bonus/mamma-ho-perso-aereo/d43r.jpg"
+  },
+  {
+   "q": "Quanto fu pagato John Candy?",
+   "opzioni": [
+    "10.000 dollari",
+    "414 dollari",
+    "1 milione",
+    "50.000 dollari"
+   ],
+   "giusta": 1,
+   "spiegazione": "Lo fece come favore a un amico",
+   "voce_risposta": "Risposta B: 414 dollari! Lo fece come favore a un amico!",
+   "img_domanda": "assets/bonus/mamma-ho-perso-aereo/d44d.jpg",
+   "img_risposta": "assets/bonus/mamma-ho-perso-aereo/d44d.jpg"
+  },
+  {
+   "q": "Chi era la \"ragazza\" di Buzz nella foto?",
+   "opzioni": [
+    "Una modella",
+    "La sua vera sorella",
+    "Un ragazzo truccato",
+    "Un manichino"
+   ],
+   "giusta": 2,
+   "spiegazione": "Era il figlio di uno della troupe",
+   "voce_risposta": "Risposta C: Un ragazzo truccato! Era il figlio di uno della troupe!",
+   "img_domanda": "assets/bonus/mamma-ho-perso-aereo/d45d.jpg",
+   "img_risposta": "assets/bonus/mamma-ho-perso-aereo/d45r.jpg"
+  },
+  {
+   "q": "Chi interpreta la donna dei piccioni?",
+   "opzioni": [
+    "Kathy Bates",
+    "Maggie Smith",
+    "Angela Lansbury",
+    "Brenda Fricker"
+   ],
+   "giusta": 3,
+   "spiegazione": "Aveva già vinto l'Oscar, nel 1990",
+   "img_domanda": "assets/bonus/mamma-ho-perso-aereo/d46d.jpg",
+   "img_risposta": "assets/bonus/mamma-ho-perso-aereo/d46r.jpg"
+  },
+  {
+   "q": "Quanto prese Culkin per il secondo film?",
+   "opzioni": [
+    "4,5 milioni",
+    "500 mila",
+    "1 milione",
+    "20 milioni"
+   ],
+   "giusta": 0,
+   "spiegazione": "In dollari, e sul set aveva una scorta",
+   "img_domanda": "assets/bonus/mamma-ho-perso-aereo/d47d.jpg",
+   "img_risposta": "assets/bonus/mamma-ho-perso-aereo/d47r.jpg"
+  },
+  {
+   "q": "Quanto rubano a un Babbo Natale?",
+   "opzioni": [
+    "1 dollaro",
+    "14 centesimi",
+    "50 centesimi",
+    "10 dollari"
+   ],
+   "giusta": 1,
+   "spiegazione": "Marv usa un guanto col nastro adesivo",
+   "voce_risposta": "Risposta B: 14 centesimi! Marv usa un guanto col nastro adesivo!",
+   "img_domanda": "assets/bonus/mamma-ho-perso-aereo/d48d.jpg",
+   "img_risposta": "assets/bonus/mamma-ho-perso-aereo/d48r.jpg"
+  },
+  {
+   "q": "Dove la mamma incontra la band polka?",
+   "opzioni": [
+    "Dallas",
+    "Boston",
+    "Scranton",
+    "Cleveland"
+   ],
+   "giusta": 2,
+   "spiegazione": "Da lì torna a casa in furgone con loro",
+   "img_domanda": "assets/bonus/mamma-ho-perso-aereo/d49d.jpg",
+   "img_risposta": "assets/bonus/mamma-ho-perso-aereo/d49r.jpg"
+  },
+  {
+   "q": "Di dove era \"l'assassino della pala\"?",
+   "opzioni": [
+    "Salem",
+    "Detroit",
+    "Springfield",
+    "South Bend"
+   ],
+   "giusta": 3,
+   "spiegazione": "Lo racconta Buzz: era tutta un'invenzione",
+   "voce_risposta": "Risposta D: South Bend! Lo racconta Buzz: era tutta un'invenzione!",
+   "img_domanda": "assets/bonus/mamma-ho-perso-aereo/d50d.jpg",
+   "img_risposta": "assets/bonus/mamma-ho-perso-aereo/d50r.jpg"
+  }
+ ]
+}

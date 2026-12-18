@@ -431,7 +431,13 @@ class Factory:
         return out
 
     # ---------- spezzoni ----------
-    def intro(self, titolo, sottotitolo, dur, hook, emoji=None, emoji_testo=None):
+    def intro(self, titolo, sottotitolo, dur, hook, emoji=None, emoji_testo=None, scene=None):
+        if scene and self.W > self.H:      # gancio con scene vere del quiz (gancio_scene.py)
+            import gancio_scene
+            v, vd = self.parla(hook); dur = vd + 0.6 if v else 7.5
+            m = gancio_scene.crea(scene, dur, self.FPS, TMP, self.W, self.H)
+            a = self.suoni("a_intro", dur, [("livello", 0)] + ([("voce:" + v, 0.15)] if v else []))
+            return self.render("05_titolo.mp4", dur, [], audio=a, logo=False, livelli=[(f"{REL}/{m}", 0, 0, 0)])
         G, c, f = self.G, self.c, self.f
         y = int(self.H*G.get("intro_y", 0.22))
         liv = []
@@ -794,7 +800,7 @@ def main():
     t0 = time.time(); segs = []
     # prima il gancio di Kira (primi 7 secondi), poi la sigla: corso Mucca Rossa
     segs.append(fac.intro(data["titolo"], data.get("sottotitolo", ""), data.get("durata_intro", t["intro"]),
-                          voce.frase_hook(data), data.get("emoji_intro"), data.get("emoji_testo")))
+                          voce.frase_hook(data), data.get("emoji_intro"), data.get("emoji_testo"), data.get("gancio_scene")))
     # intro brevissimo (Secondo, 11/12/2026): niente sigla all'inizio, la prima domanda entro il 10° secondo.
     # La sigla QDI passa al secondo cambio livello; le frasi di sfida si spalmano fra le domande.
     sigla_i = sorted(cap)[1] if yt and fac.R["intro"] and len(cap) > 1 else -1

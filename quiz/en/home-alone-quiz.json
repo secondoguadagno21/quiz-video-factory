@@ -1,0 +1,799 @@
+{
+  "titolo": "Home Alone Quiz",
+  "sottotitolo": "50 QUESTIONS FOR TRUE FANS",
+  "capitoli": [
+    [
+      0,
+      "Level 1 - Easy"
+    ],
+    [
+      17,
+      "Level 2 - Medium"
+    ],
+    [
+      34,
+      "Level 3 - Hard"
+    ]
+  ],
+  "musica_gruppo": "NATALE",
+  "voce": {
+    "hook": "Home Alone Quiz! Fifty questions: easy, medium, hard. Only true fans get them all. Ready? Go!",
+    "solo_registrate": true,
+    "livelli": {
+      "0": "Level 1: easy!"
+    }
+  },
+  "pagella": [
+    "Sleepy panda",
+    "Wet Bandit",
+    "Kevin McCallister"
+  ],
+  "bonus": [
+    {
+      "a": "Harry",
+      "b": "Marv",
+      "domanda": "Who is funnier?",
+      "img_a": "assets/bonus/home-alone-quiz/1a.jpg",
+      "img_b": "assets/bonus/home-alone-quiz/1b.jpg"
+    },
+    {
+      "a": "Popcorn",
+      "b": "Ice cream",
+      "domanda": "What's your movie snack?",
+      "img_a": "assets/bonus/home-alone-quiz/2a.jpg",
+      "img_b": "assets/bonus/home-alone-quiz/2b.jpg"
+    },
+    {
+      "a": "Home",
+      "b": "New York",
+      "domanda": "Where would you spend Christmas?",
+      "img_a": "assets/bonus/home-alone-quiz/3a.jpg",
+      "img_b": "assets/bonus/home-alone-quiz/3b.jpg"
+    }
+  ],
+  "youtube": {
+    "tema": "film",
+    "titolo": "HOME ALONE QUIZ 🏠 50 Questions: Only TRUE Fans Get Them All!",
+    "apertura": "Think you know Home Alone by heart? Take this Home Alone quiz: 50 trivia questions about Home Alone 1 and 2, three levels, and a fun fact after every single answer. 🏠\nThe first questions are easy. The last one is the hardest... Are you a true fan? 🐼",
+    "punti": [
+      "🍕 Kevin, Buzz and the whole McCallister family",
+      "🪤 Harry, Marv and all the booby traps",
+      "🗽 Home Alone 2: Lost in New York",
+      "💡 A fun fact after every answer",
+      "🏆 Your final rank: Sleepy panda, Wet Bandit or Kevin McCallister"
+    ],
+    "chiusura": "Questions written for Ultimate Panda Quiz. Home Alone images belong to their respective owners.",
+    "hashtag": "#homealone #christmasquiz #ultimatepandaquiz",
+    "tag": [
+      "home alone quiz",
+      "home alone trivia",
+      "christmas movie quiz",
+      "home alone",
+      "home alone 2 quiz",
+      "home alone questions and answers",
+      "christmas quiz",
+      "christmas trivia",
+      "movie quiz",
+      "kevin mccallister",
+      "harry and marv",
+      "lost in new york",
+      "film quiz",
+      "family quiz",
+      "trivia quiz",
+      "ultimate panda quiz"
+    ],
+    "commento_fisso": "🏠 Which Home Alone trap would hurt the most? Tell us with your score out of 50! 👇\n\n🔔 Subscribe to Ultimate Panda Quiz for the next challenge!"
+  },
+  "domande": [
+    {
+      "q": "What is Kevin's last name?",
+      "opzioni": [
+        "McCallister",
+        "McCarthy",
+        "McDonald",
+        "McKenzie"
+      ],
+      "giusta": 0,
+      "spiegazione": "The real house stands in Winnetka, near Chicago.",
+      "img_domanda": "assets/bonus/home-alone-quiz/d01d.jpg",
+      "img_risposta": "assets/bonus/home-alone-quiz/d01r.jpg"
+    },
+    {
+      "q": "Where is the family flying for Christmas?",
+      "opzioni": [
+        "London",
+        "Rome",
+        "Paris",
+        "Madrid"
+      ],
+      "giusta": 2,
+      "spiegazione": "Uncle Rob lives there, and he paid for the trip.",
+      "img_domanda": "assets/bonus/home-alone-quiz/d02d.jpg",
+      "img_risposta": "assets/bonus/home-alone-quiz/d02r.jpg"
+    },
+    {
+      "q": "How old is Kevin in the first movie?",
+      "opzioni": [
+        "6",
+        "8",
+        "10",
+        "12"
+      ],
+      "giusta": 1,
+      "spiegazione": "Macaulay Culkin was nine during filming.",
+      "img_domanda": "assets/bonus/home-alone-quiz/d03d.jpg",
+      "img_risposta": "assets/bonus/home-alone-quiz/d03d.jpg"
+    },
+    {
+      "q": "What kind of pizza does Kevin love?",
+      "opzioni": [
+        "Pepperoni",
+        "Mushroom",
+        "Hawaiian",
+        "Plain cheese"
+      ],
+      "giusta": 3,
+      "spiegazione": "Buzz eats it all, and that starts the big fight.",
+      "img_domanda": "assets/bonus/home-alone-quiz/d04d.jpg",
+      "img_risposta": "assets/bonus/home-alone-quiz/d04r.jpg"
+    },
+    {
+      "q": "Who is Kevin's bossy older brother?",
+      "opzioni": [
+        "Jeff",
+        "Fuller",
+        "Buzz",
+        "Rod"
+      ],
+      "giusta": 2,
+      "spiegazione": "Devin Ratray played him in both movies.",
+      "img_domanda": "assets/bonus/home-alone-quiz/d05d.jpg",
+      "img_risposta": "assets/bonus/home-alone-quiz/d05d.jpg"
+    },
+    {
+      "q": "Where does Kevin sleep on the night before the trip?",
+      "opzioni": [
+        "The attic",
+        "The basement",
+        "The garage",
+        "The sofa"
+      ],
+      "giusta": 0,
+      "spiegazione": "That is why nobody sees him in the morning.",
+      "img_domanda": "assets/bonus/home-alone-quiz/d06d.jpg",
+      "img_risposta": "assets/bonus/home-alone-quiz/d06r.jpg"
+    },
+    {
+      "q": "What does Kevin wish for that night?",
+      "opzioni": [
+        "A new bike",
+        "No more family",
+        "A dog",
+        "More snow"
+      ],
+      "giusta": 1,
+      "spiegazione": "Next morning he thinks it really came true!",
+      "img_domanda": "assets/bonus/home-alone-quiz/d07d.jpg",
+      "img_risposta": "assets/bonus/home-alone-quiz/d07r.jpg"
+    },
+    {
+      "q": "Why does the whole family oversleep?",
+      "opzioni": [
+        "A long party",
+        "A broken window",
+        "A power cut",
+        "A snowstorm"
+      ],
+      "giusta": 2,
+      "spiegazione": "The power cut reset all the alarm clocks.",
+      "img_domanda": "assets/bonus/home-alone-quiz/d08d.jpg",
+      "img_risposta": "assets/bonus/home-alone-quiz/d08r.jpg"
+    },
+    {
+      "q": "What is the name of the pizza place?",
+      "opzioni": [
+        "Pizza Palace",
+        "Tony's",
+        "Little Nero's",
+        "Mario's"
+      ],
+      "giusta": 2,
+      "spiegazione": "Nero was a Roman emperor, hence the name.",
+      "img_domanda": "assets/bonus/home-alone-quiz/d09d.jpg",
+      "img_risposta": "assets/bonus/home-alone-quiz/d09r.jpg"
+    },
+    {
+      "q": "What does Kevin ride down the stairs?",
+      "opzioni": [
+        "A skateboard",
+        "A mattress",
+        "A bike",
+        "A sled"
+      ],
+      "giusta": 3,
+      "spiegazione": "He flies straight out of the front door!",
+      "img_domanda": "assets/bonus/home-alone-quiz/d10d.jpg",
+      "img_risposta": "assets/bonus/home-alone-quiz/d10r.jpg"
+    },
+    {
+      "q": "What makes Kevin scream in the mirror?",
+      "opzioni": [
+        "Aftershave",
+        "A spider",
+        "Hot water",
+        "A mask"
+      ],
+      "giusta": 0,
+      "spiegazione": "Culkin kept his hands on his cheeks by himself.",
+      "img_domanda": "assets/bonus/home-alone-quiz/d11d.jpg",
+      "img_risposta": "assets/bonus/home-alone-quiz/d11r.jpg"
+    },
+    {
+      "q": "Who is Kevin's scary old neighbor?",
+      "opzioni": [
+        "Mr. Duncan",
+        "Marley",
+        "Mr. Hector",
+        "Gus"
+      ],
+      "giusta": 1,
+      "spiegazione": "He just misses his son and granddaughter.",
+      "img_domanda": "assets/bonus/home-alone-quiz/d12d.jpg",
+      "img_risposta": "assets/bonus/home-alone-quiz/d12r.jpg"
+    },
+    {
+      "q": "What do the two burglars call themselves?",
+      "opzioni": [
+        "The Night Foxes",
+        "The Cat Burglars",
+        "The Wet Bandits",
+        "The Snow Gang"
+      ],
+      "giusta": 2,
+      "spiegazione": "Marv leaves the water running in every house.",
+      "img_domanda": "assets/bonus/home-alone-quiz/d13d.jpg",
+      "img_risposta": "assets/bonus/home-alone-quiz/d13r.jpg"
+    },
+    {
+      "q": "Which burglar is the tall one?",
+      "opzioni": [
+        "Harry",
+        "Marv",
+        "Gus",
+        "Cliff"
+      ],
+      "giusta": 1,
+      "spiegazione": "He is played by Daniel Stern.",
+      "img_domanda": "assets/bonus/home-alone-quiz/d14d.jpg",
+      "img_risposta": "assets/bonus/home-alone-quiz/d14r.jpg"
+    },
+    {
+      "q": "What does Kevin give the cashier to save money?",
+      "opzioni": [
+        "A gift card",
+        "A gold coin",
+        "A check",
+        "A coupon"
+      ],
+      "giusta": 3,
+      "spiegazione": "He cut it out of that morning's newspaper.",
+      "img_domanda": "assets/bonus/home-alone-quiz/d15d.jpg",
+      "img_risposta": "assets/bonus/home-alone-quiz/d15d.jpg"
+    },
+    {
+      "q": "Who plays Kevin?",
+      "opzioni": [
+        "Macaulay Culkin",
+        "Elijah Wood",
+        "Haley Joel Osment",
+        "Daniel Radcliffe"
+      ],
+      "giusta": 0,
+      "spiegazione": "His brother Kieran plays cousin Fuller.",
+      "img_domanda": "assets/bonus/home-alone-quiz/d16d.jpg",
+      "img_risposta": "assets/bonus/home-alone-quiz/d16d.jpg"
+    },
+    {
+      "q": "What is Kevin's mom called?",
+      "opzioni": [
+        "Linda",
+        "Megan",
+        "Kate",
+        "Leslie"
+      ],
+      "giusta": 2,
+      "spiegazione": "Catherine O'Hara played her in both films.",
+      "img_domanda": "assets/bonus/home-alone-quiz/d17d.jpg",
+      "img_risposta": "assets/bonus/home-alone-quiz/d17d.jpg"
+    },
+    {
+      "q": "Finish the line: \"Keep the change, ya filthy...\"",
+      "opzioni": [
+        "Thief",
+        "Animal",
+        "Rat",
+        "Liar"
+      ],
+      "giusta": 1,
+      "spiegazione": "That gangster movie was made just for Home Alone.",
+      "img_domanda": "assets/bonus/home-alone-quiz/d18d.jpg",
+      "img_risposta": "assets/bonus/home-alone-quiz/d18r.jpg"
+    },
+    {
+      "q": "What is Harry dressed as at the start?",
+      "opzioni": [
+        "A police officer",
+        "A mailman",
+        "Santa Claus",
+        "A plumber"
+      ],
+      "giusta": 0,
+      "spiegazione": "He wants to know who is leaving for Christmas.",
+      "img_domanda": "assets/bonus/home-alone-quiz/d19d.jpg",
+      "img_risposta": "assets/bonus/home-alone-quiz/d19r.jpg"
+    },
+    {
+      "q": "Where does Kevin hide from the burglars' van?",
+      "opzioni": [
+        "In a tree",
+        "In a trash can",
+        "In a nativity scene",
+        "In a school bus"
+      ],
+      "giusta": 2,
+      "spiegazione": "He stands still among the statues in a shepherd's robe.",
+      "img_domanda": "assets/bonus/home-alone-quiz/d20d.jpg",
+      "img_risposta": "assets/bonus/home-alone-quiz/d20r.jpg"
+    },
+    {
+      "q": "What is written on Kevin's big drawing?",
+      "opzioni": [
+        "House Map",
+        "Battle Plan",
+        "Top Secret",
+        "Night Mission"
+      ],
+      "giusta": 1,
+      "spiegazione": "Every room of the house has its own trap.",
+      "img_domanda": "assets/bonus/home-alone-quiz/d21d.jpg",
+      "img_risposta": "assets/bonus/home-alone-quiz/d21r.jpg"
+    },
+    {
+      "q": "At what time will the burglars come back?",
+      "opzioni": [
+        "7 o'clock",
+        "8 o'clock",
+        "9 o'clock",
+        "Midnight"
+      ],
+      "giusta": 2,
+      "spiegazione": "Kevin hears them say it right outside his window.",
+      "img_domanda": "assets/bonus/home-alone-quiz/d22d.jpg",
+      "img_risposta": "assets/bonus/home-alone-quiz/d22d.jpg"
+    },
+    {
+      "q": "Which toy weapon does Kevin fire through the dog door?",
+      "opzioni": [
+        "A slingshot",
+        "A water gun",
+        "A BB gun",
+        "A bow"
+      ],
+      "giusta": 2,
+      "spiegazione": "It belongs to his brother Buzz.",
+      "img_domanda": "assets/bonus/home-alone-quiz/d23d.jpg",
+      "img_risposta": "assets/bonus/home-alone-quiz/d23r.jpg"
+    },
+    {
+      "q": "What burns Harry's hand?",
+      "opzioni": [
+        "A candle",
+        "The oven",
+        "A hot pan",
+        "The doorknob"
+      ],
+      "giusta": 3,
+      "spiegazione": "It leaves a letter M on his palm!",
+      "img_domanda": "assets/bonus/home-alone-quiz/d24d.jpg",
+      "img_risposta": "assets/bonus/home-alone-quiz/d24r.jpg"
+    },
+    {
+      "q": "What falls down the chute onto Marv's face?",
+      "opzioni": [
+        "An iron",
+        "A brick",
+        "A bowling ball",
+        "A hammer"
+      ],
+      "giusta": 0,
+      "spiegazione": "He thought he was pulling a light cord.",
+      "img_domanda": "assets/bonus/home-alone-quiz/d25d.jpg",
+      "img_risposta": "assets/bonus/home-alone-quiz/d25r.jpg"
+    },
+    {
+      "q": "What sets Harry's head on fire?",
+      "opzioni": [
+        "A firework",
+        "A blowtorch",
+        "A candle",
+        "A toaster"
+      ],
+      "giusta": 1,
+      "spiegazione": "His hat does not survive!",
+      "img_domanda": "assets/bonus/home-alone-quiz/d26d.jpg",
+      "img_risposta": "assets/bonus/home-alone-quiz/d26r.jpg"
+    },
+    {
+      "q": "What does Marv step on with bare feet?",
+      "opzioni": [
+        "Toy cars",
+        "Marbles",
+        "Ice cubes",
+        "Christmas ornaments"
+      ],
+      "giusta": 3,
+      "spiegazione": "The stunt ones were harmless fakes.",
+      "img_domanda": "assets/bonus/home-alone-quiz/d27d.jpg",
+      "img_risposta": "assets/bonus/home-alone-quiz/d27r.jpg"
+    },
+    {
+      "q": "What sticks to Harry after the glue?",
+      "opzioni": [
+        "Snow",
+        "Glitter",
+        "Feathers",
+        "Confetti"
+      ],
+      "giusta": 2,
+      "spiegazione": "A fan blows them all over him.",
+      "img_domanda": "assets/bonus/home-alone-quiz/d28d.jpg",
+      "img_risposta": "assets/bonus/home-alone-quiz/d28r.jpg"
+    },
+    {
+      "q": "What swings down the stairs at the burglars?",
+      "opzioni": [
+        "Bowling balls",
+        "Paint cans",
+        "Boots",
+        "Flower pots"
+      ],
+      "giusta": 1,
+      "spiegazione": "Kevin hung them from the upper floor.",
+      "img_domanda": "assets/bonus/home-alone-quiz/d29d.jpg",
+      "img_risposta": "assets/bonus/home-alone-quiz/d29r.jpg"
+    },
+    {
+      "q": "What does Kevin drop on Marv's face?",
+      "opzioni": [
+        "A tarantula",
+        "A mouse",
+        "A snake",
+        "A crab"
+      ],
+      "giusta": 0,
+      "spiegazione": "The spider was real!",
+      "img_domanda": "assets/bonus/home-alone-quiz/d30d.jpg",
+      "img_risposta": "assets/bonus/home-alone-quiz/d30r.jpg"
+    },
+    {
+      "q": "Where does Kevin slide to on a rope?",
+      "opzioni": [
+        "The garage",
+        "The neighbor's roof",
+        "His tree house",
+        "The church"
+      ],
+      "giusta": 2,
+      "spiegazione": "Then he cuts the rope with the burglars on it!",
+      "img_domanda": "assets/bonus/home-alone-quiz/d31d.jpg",
+      "img_risposta": "assets/bonus/home-alone-quiz/d31r.jpg"
+    },
+    {
+      "q": "Who saves Kevin with a shovel?",
+      "opzioni": [
+        "Buzz",
+        "The police",
+        "His dad",
+        "Marley"
+      ],
+      "giusta": 3,
+      "spiegazione": "Nobody scared him after that.",
+      "img_domanda": "assets/bonus/home-alone-quiz/d32d.jpg",
+      "img_risposta": "assets/bonus/home-alone-quiz/d32r.jpg"
+    },
+    {
+      "q": "What kind of music does Gus's band play?",
+      "opzioni": [
+        "Jazz",
+        "Polka",
+        "Rock",
+        "Country"
+      ],
+      "giusta": 1,
+      "spiegazione": "John Candy filmed the whole part in a single day.",
+      "img_domanda": "assets/bonus/home-alone-quiz/d33d.jpg",
+      "img_risposta": "assets/bonus/home-alone-quiz/d33r.jpg"
+    },
+    {
+      "q": "What does Kevin's dad find on the floor at the end?",
+      "opzioni": [
+        "A gold tooth",
+        "A coin",
+        "A key",
+        "A ring"
+      ],
+      "giusta": 0,
+      "spiegazione": "Harry lost it in the fight.",
+      "img_domanda": "assets/bonus/home-alone-quiz/d34d.jpg",
+      "img_risposta": "assets/bonus/home-alone-quiz/d34r.jpg"
+    },
+    {
+      "q": "Where is the family going in Home Alone 2?",
+      "opzioni": [
+        "California",
+        "Florida",
+        "Hawaii",
+        "Texas"
+      ],
+      "giusta": 1,
+      "spiegazione": "Kevin hates it: no Christmas trees there!",
+      "img_domanda": "assets/bonus/home-alone-quiz/d35d.jpg",
+      "img_risposta": "assets/bonus/home-alone-quiz/d35r.jpg"
+    },
+    {
+      "q": "Where does Kevin land instead?",
+      "opzioni": [
+        "Boston",
+        "Chicago",
+        "New York",
+        "Las Vegas"
+      ],
+      "giusta": 2,
+      "spiegazione": "He followed a man with a coat just like his dad's.",
+      "img_domanda": "assets/bonus/home-alone-quiz/d36d.jpg",
+      "img_risposta": "assets/bonus/home-alone-quiz/d36r.jpg"
+    },
+    {
+      "q": "What is Kevin's voice recorder called?",
+      "opzioni": [
+        "Talkboy",
+        "Walkman",
+        "Voicebox",
+        "Game Boy"
+      ],
+      "giusta": 0,
+      "spiegazione": "It was a movie prop first, then a real toy.",
+      "img_domanda": "assets/bonus/home-alone-quiz/d37d.jpg",
+      "img_risposta": "assets/bonus/home-alone-quiz/d37d.jpg"
+    },
+    {
+      "q": "Which famous hotel does Kevin stay at?",
+      "opzioni": [
+        "The Ritz",
+        "The Waldorf",
+        "The Hilton",
+        "The Plaza"
+      ],
+      "giusta": 3,
+      "spiegazione": "It really exists, next to Central Park.",
+      "img_domanda": "assets/bonus/home-alone-quiz/d38d.jpg",
+      "img_risposta": "assets/bonus/home-alone-quiz/d38r.jpg"
+    },
+    {
+      "q": "How does Kevin pay for the hotel?",
+      "opzioni": [
+        "Cash",
+        "Dad's credit card",
+        "A gold coin",
+        "A check"
+      ],
+      "giusta": 1,
+      "spiegazione": "The bag on his shoulder was his dad's.",
+      "img_domanda": "assets/bonus/home-alone-quiz/d39d.jpg",
+      "img_risposta": "assets/bonus/home-alone-quiz/d39r.jpg"
+    },
+    {
+      "q": "What does Kevin trick Mr. Hector with in the shower?",
+      "opzioni": [
+        "An inflatable clown",
+        "A mannequin",
+        "A snowman",
+        "A robot"
+      ],
+      "giusta": 0,
+      "spiegazione": "It even dances to a song!",
+      "img_domanda": "assets/bonus/home-alone-quiz/d40d.jpg",
+      "img_risposta": "assets/bonus/home-alone-quiz/d40d.jpg"
+    },
+    {
+      "q": "What is the name of the toy store?",
+      "opzioni": [
+        "Toy Kingdom",
+        "Hamleys",
+        "Duncan's Toy Chest",
+        "Santa's Workshop"
+      ],
+      "giusta": 2,
+      "spiegazione": "It was inspired by the real FAO Schwarz store.",
+      "img_domanda": "assets/bonus/home-alone-quiz/d41d.jpg",
+      "img_risposta": "assets/bonus/home-alone-quiz/d41r.jpg"
+    },
+    {
+      "q": "Who will get the store's Christmas money?",
+      "opzioni": [
+        "An animal shelter",
+        "A children's hospital",
+        "The police",
+        "A school"
+      ],
+      "giusta": 1,
+      "spiegazione": "That is why Kevin decides to stop the robbery.",
+      "img_domanda": "assets/bonus/home-alone-quiz/d42d.jpg",
+      "img_risposta": "assets/bonus/home-alone-quiz/d42d.jpg"
+    },
+    {
+      "q": "What is the burglars' new name?",
+      "opzioni": [
+        "The Snow Bandits",
+        "The Dry Bandits",
+        "The New York Two",
+        "The Sticky Bandits"
+      ],
+      "giusta": 3,
+      "spiegazione": "Marv wraps his hand in sticky tape to steal coins.",
+      "img_domanda": "assets/bonus/home-alone-quiz/d43d.jpg",
+      "img_risposta": "assets/bonus/home-alone-quiz/d43d.jpg"
+    },
+    {
+      "q": "How do Harry and Marv get to New York?",
+      "opzioni": [
+        "By train",
+        "In a fish truck",
+        "In a police car",
+        "By bus"
+      ],
+      "giusta": 1,
+      "spiegazione": "You can almost smell it!",
+      "img_domanda": "assets/bonus/home-alone-quiz/d44d.jpg",
+      "img_risposta": "assets/bonus/home-alone-quiz/d44d.jpg"
+    },
+    {
+      "q": "Where does Kevin meet the Pigeon Lady?",
+      "opzioni": [
+        "Central Park",
+        "Times Square",
+        "Brooklyn",
+        "The subway"
+      ],
+      "giusta": 0,
+      "spiegazione": "Brenda Fricker, who plays her, won an Oscar in 1990.",
+      "img_domanda": "assets/bonus/home-alone-quiz/d45d.jpg",
+      "img_risposta": "assets/bonus/home-alone-quiz/d45r.jpg"
+    },
+    {
+      "q": "What does Kevin give her as a sign of friendship?",
+      "opzioni": [
+        "A ring",
+        "A scarf",
+        "A turtle dove",
+        "A star"
+      ],
+      "giusta": 2,
+      "spiegazione": "Each of them keeps one of the pair.",
+      "img_domanda": "assets/bonus/home-alone-quiz/d46d.jpg",
+      "img_risposta": "assets/bonus/home-alone-quiz/d46r.jpg"
+    },
+    {
+      "q": "What does Kevin throw at Marv from the roof?",
+      "opzioni": [
+        "Snowballs",
+        "Bricks",
+        "Tiles",
+        "Books"
+      ],
+      "giusta": 1,
+      "spiegazione": "Poor Marv catches every one with his head!",
+      "img_domanda": "assets/bonus/home-alone-quiz/d47d.jpg",
+      "img_risposta": "assets/bonus/home-alone-quiz/d47r.jpg"
+    },
+    {
+      "q": "Who composed the music for both movies?",
+      "opzioni": [
+        "Hans Zimmer",
+        "Danny Elfman",
+        "John Williams",
+        "Alan Silvestri"
+      ],
+      "giusta": 2,
+      "spiegazione": "The same man wrote Star Wars and Jaws!",
+      "img_domanda": "assets/bonus/home-alone-quiz/d48d.jpg",
+      "img_risposta": "assets/bonus/home-alone-quiz/d48d.jpg"
+    },
+    {
+      "q": "Who directed both movies?",
+      "opzioni": [
+        "Chris Columbus",
+        "Steven Spielberg",
+        "John Hughes",
+        "Tim Burton"
+      ],
+      "giusta": 0,
+      "spiegazione": "He later made the first two Harry Potter films.",
+      "img_domanda": "assets/bonus/home-alone-quiz/d49d.jpg",
+      "img_risposta": "assets/bonus/home-alone-quiz/d49d.jpg"
+    },
+    {
+      "q": "How much is Kevin's room service bill?",
+      "opzioni": [
+        "$325.18",
+        "$512.60",
+        "$1,245.90",
+        "$967.43"
+      ],
+      "giusta": 3,
+      "spiegazione": "Dad's scream can be heard all over New York!",
+      "img_domanda": "assets/bonus/home-alone-quiz/d50d.jpg",
+      "img_risposta": "assets/bonus/home-alone-quiz/d50r.jpg"
+    }
+  ],
+  "copertina": {
+    "numero": "50",
+    "riga": "QUESTIONS",
+    "sfida": "TRUE FANS ONLY!",
+    "domanda": 29
+  },
+  "copertine_film": [
+    {
+      "foto": "assets/bonus/home-alone-quiz/d11d.jpg",
+      "testo": "WHO IS THIS?",
+      "risposte": [
+        "Peter",
+        "Kevin",
+        "Fuller"
+      ],
+      "cx": 0.36,
+      "luce": 1.55,
+      "luci": true
+    },
+    {
+      "foto": "assets/bonus/home-alone-quiz/d30r.jpg",
+      "testo": "WHAT IS IT?",
+      "risposte": [
+        "A crab",
+        "A tarantula",
+        "A mouse"
+      ],
+      "cx": 0.5
+    }
+  ],
+  "gancio_scene": [
+    {
+      "foto": "assets/bonus/home-alone-quiz/d11d.jpg",
+      "testo": "HOME|ALONE|QUIZ!",
+      "luce": 1.6
+    },
+    {
+      "foto": "assets/bonus/home-alone-quiz/d24d.jpg",
+      "testo": "50 QUESTIONS",
+      "colore": "B"
+    },
+    {
+      "foto": "assets/bonus/home-alone-quiz/d05d.jpg",
+      "testo": "WHO IS HE?",
+      "opzioni": [
+        "Buzz",
+        "Fuller",
+        "Jeff"
+      ]
+    },
+    {
+      "foto": "assets/bonus/home-alone-quiz/d37d.jpg",
+      "testo": "TRUE FANS ONLY",
+      "colore": "B"
+    },
+    {
+      "foto": "assets/bonus/home-alone-quiz/d23d.jpg",
+      "testo": "READY? GO!"
+    }
+  ]
+}

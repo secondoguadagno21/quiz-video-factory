@@ -17,6 +17,13 @@ Segnalate da Secondo il 01/12/2026. Servono per trovare la battuta giusta di un 
 - Preferire le voci doppiate in italiano (playphrase `language=it`, BoxOfficeAnimationITALIANO).
 - Mai riusare il montaggio di altri canali quiz.
 
-Primo video fatto così: "Indovina i Personaggi dei Film di NATALE dalla Voce" (02/12/2026). Su ordine
-esplicito di Secondo, voci e scene sono state ritagliate dal video di Quiz Genio (O_615TRc7AA):
-eccezione, non regola.
+- **Le voci devono essere SEMPRE in italiano** (doppiaggio italiano): niente audio in inglese.
+- Nel tabellone le caselle vanno **mescolate**: la voce N non deve stare al posto N, altrimenti il gioco
+  è troppo facile da indovinare.
+
+Primo video: "Indovina i Personaggi dei Film di NATALE dalla Voce" (02/12/2026). La prima versione
+usava le clip di Quiz Genio (O_615TRc7AA), che però erano in inglese, e Secondo l'ha bocciata. Nella
+versione finale voci e scene vengono da clip italiane su YouTube (scelte in `taglia_ita.py` nella cartella
+del progetto, con il minuto di ogni battuta).
+Molti video "Clip ITA" su YouTube sono bloccati o hanno sopra il tricolore o i sottotitoli: conviene
+controllare con qualche fotogramma prima di usarli.

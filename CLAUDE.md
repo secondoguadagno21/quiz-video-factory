@@ -132,6 +132,24 @@ Valgono per OGNI video e OGNI sessione. Non si derogano senza un ordine esplicit
   Giovedì 24 ore 16:00 (uscita extra): quiz di Natale con le scene dei film (`quiz/natale-scene-film.json`, già montato; i cartoni animati restano un'idea per dopo). Venerdì 25 ore 18:00: cucina e
   dolci italiani. Sabato 26 ore 16:00: TV e spettacolo italiani dagli anni '60 ai '90. Si preparano in anticipo il 19, 21 e 23/12.
   Sono quiz per tutta la famiglia, NON "per bambini": l'impostazione YouTube resta "non per bambini". Il piano della settimana riporta questi temi.
+- **Idee di Secondo da fare (16/12/2026)**: hanno la precedenza sui temi scelti dal piano, anche se il tema è uscito da meno di 2 settimane.
+  1. **PRIORITÀ ALTA, lunedì 21/12 ore 18:00: quiz su "Mamma, ho perso l'aereo" (film 1 e 2).** Titolo proposto: "QUIZ MAMMA HO PERSO L'AEREO 🏠 50 Domande:
+     Solo i VERI FAN Sanno Rispondere a Tutte!". Riferimento: Guessr, youtu.be/LA_iNnv1Pdg (60 domande, 15:25, 24.000 visualizzazioni in 4 giorni, 589.000
+     iscritti). Da copiare solo la struttura: domande nell'ordine della storia (famiglia, desiderio e ladri, solo in casa, attori, trappole, New York, finale);
+     un'immagine del film in ogni domanda con cornice di lucine e neve; colore diverso a ogni domanda; qualche "completa la battuta"; numero dentro
+     un oggetto del film (il secchio di vernice); copertina con una domanda vera, "CHI È?", e 3 risposte. Domande, testi e grafica nostri, nomi e battute della versione
+     italiana. Immagini: regola e rischio Content ID scritti sopra; diverse dalle scene del quiz del 24/12. Non ripetere le domande del quiz del 19/12
+     (nome del bambino, volo per Parigi). Altri film di Natale famosi (Il Grinch, Una poltrona per due): stesso formato, solo se questo va bene.
+     **BASE GIÀ PRONTA (notte del 16/12/2026): `quiz/mamma-ho-perso-aereo.json`**. Domenica 20/12 NON scegliere un altro tema e NON riscrivere le domande. Restano: voce
+     (`importa_voce.py quiz/mamma-ho-perso-aereo.json --gemini --trascrivi`), montaggio con `build.py ... --formato youtube` (NON `fabbrica.py`: rifarebbe altre copertine), copertine già
+     fatte da `python copertina_film.py quiz/mamma-ho-perso-aereo.json` (`out/mamma-ho-perso-aereo-copertina-A/B.jpg`, la A è la scelta). NON lanciare `cerca_foto.py`: toglierebbe le scene.
+     Controllare con la voce vera il gancio (`gancio_scene`, 6-8 s, prima domanda entro 10 s). Trama, attori, battute e curiosità vengono da Wikipedia e Wikiquote
+     in italiano; i dettagli delle trappole (domande 3, 8-11, 24, 26, 29-31) e le curiosità 18, 35, 36, 38, 46 vanno ancora verificati sul web PRIMA della voce. Neve leggera con `crea_neve.py`, se il tempo basta. Poi la cartella in DA CONTROLLARE e l'ok di Secondo.
+  2. **Priorità medio-bassa, mercoledì 30/12 ore 18:00 o primo posto libero dopo le feste: 100 domande di cultura generale, circa 30 minuti.** Riferimento: Hero Quiz,
+     youtu.be/MTRum5bxEJo (100 domande, 29:51, 268.000 visualizzazioni in 2 mesi, 1.550.000 iscritti). Per Secondo il formato funziona con **100 domande e durata
+     vicina a 30 minuti**: eccezione al limite di 20 minuti. Circa 18 s a domanda tutto compreso, foto in ogni domanda, temi mescolati (geografia, bandiere,
+     storia, vero o falso, loghi, personaggi), copertina col "100" gigante. Domande diverse dai quiz già usciti. Verificare ogni risposta: nel loro video
+     il pianeta più vicino al Sole risulta Venere, ma è Mercurio.
 - **Regola della costanza (Secondo, 16/12/2026)**: conta pubblicare con regolarità, non il tema o l'orario esatto. Tema e orario li
   sceglie Claude senza chiedere; mai saltare un'uscita. Obiettivo: aumentare un po' alla volta fino a **1 quiz al giorno**. L'ok sul video
   finito resta obbligatorio. Prima di preparare un quiz guardare in `pubblicati.json` (`uscita`) e in DA CONTROLLARE se il posto di
